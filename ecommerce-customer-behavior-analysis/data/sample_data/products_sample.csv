@@ -1,0 +1,121 @@
+product_id,product_name,category,subcategory,price,brand
+PROD0001,Audio 1,Electronics,Audio,3391,Voltify
+PROD0002,Audio 2,Electronics,Audio,2666,EchoSphere
+PROD0003,Audio 3,Electronics,Audio,2498,NovaTech
+PROD0004,Audio 4,Electronics,Audio,2343,NovaTech
+PROD0005,Audio 5,Electronics,Audio,2532,Voltify
+PROD0006,Mobile Accessories 1,Electronics,Mobile Accessories,3191,EchoSphere
+PROD0007,Mobile Accessories 2,Electronics,Mobile Accessories,2635,Voltify
+PROD0008,Mobile Accessories 3,Electronics,Mobile Accessories,1595,NovaTech
+PROD0009,Mobile Accessories 4,Electronics,Mobile Accessories,3177,Voltify
+PROD0010,Mobile Accessories 5,Electronics,Mobile Accessories,3322,NovaTech
+PROD0011,Wearables 1,Electronics,Wearables,3721,Pulse
+PROD0012,Wearables 2,Electronics,Wearables,2083,Voltify
+PROD0013,Wearables 3,Electronics,Wearables,2788,NovaTech
+PROD0014,Wearables 4,Electronics,Wearables,2579,EchoSphere
+PROD0015,Wearables 5,Electronics,Wearables,2405,Voltify
+PROD0016,Smart Home 1,Electronics,Smart Home,3148,Voltify
+PROD0017,Smart Home 2,Electronics,Smart Home,2557,NovaTech
+PROD0018,Smart Home 3,Electronics,Smart Home,3119,Pulse
+PROD0019,Smart Home 4,Electronics,Smart Home,2262,NovaTech
+PROD0020,Smart Home 5,Electronics,Smart Home,2905,NovaTech
+PROD0021,Men 1,Fashion,Men,633,LoomLab
+PROD0022,Men 2,Fashion,Men,1354,StrideCo
+PROD0023,Men 3,Fashion,Men,1391,Velvet Bay
+PROD0024,Men 4,Fashion,Men,606,UrbanThread
+PROD0025,Men 5,Fashion,Men,1583,Velvet Bay
+PROD0026,Women 1,Fashion,Women,839,Velvet Bay
+PROD0027,Women 2,Fashion,Women,963,Velvet Bay
+PROD0028,Women 3,Fashion,Women,1403,StrideCo
+PROD0029,Women 4,Fashion,Women,1053,UrbanThread
+PROD0030,Women 5,Fashion,Women,662,Velvet Bay
+PROD0031,Footwear 1,Fashion,Footwear,887,LoomLab
+PROD0032,Footwear 2,Fashion,Footwear,930,LoomLab
+PROD0033,Footwear 3,Fashion,Footwear,1652,LoomLab
+PROD0034,Footwear 4,Fashion,Footwear,1270,Velvet Bay
+PROD0035,Footwear 5,Fashion,Footwear,1008,StrideCo
+PROD0036,Accessories 1,Fashion,Accessories,1342,Velvet Bay
+PROD0037,Accessories 2,Fashion,Accessories,731,LoomLab
+PROD0038,Accessories 3,Fashion,Accessories,1630,LoomLab
+PROD0039,Accessories 4,Fashion,Accessories,886,LoomLab
+PROD0040,Accessories 5,Fashion,Accessories,1203,UrbanThread
+PROD0041,Cookware 1,Home & Kitchen,Cookware,1927,CasaOne
+PROD0042,Cookware 2,Home & Kitchen,Cookware,1834,Homescape
+PROD0043,Cookware 3,Home & Kitchen,Cookware,2073,DailyNest
+PROD0044,Cookware 4,Home & Kitchen,Cookware,1743,CasaOne
+PROD0045,Cookware 5,Home & Kitchen,Cookware,1781,ChefGrid
+PROD0046,Decor 1,Home & Kitchen,Decor,1552,CasaOne
+PROD0047,Decor 2,Home & Kitchen,Decor,1204,Homescape
+PROD0048,Decor 3,Home & Kitchen,Decor,2284,DailyNest
+PROD0049,Decor 4,Home & Kitchen,Decor,1962,Homescape
+PROD0050,Decor 5,Home & Kitchen,Decor,3045,DailyNest
+PROD0051,Storage 1,Home & Kitchen,Storage,1148,ChefGrid
+PROD0052,Storage 2,Home & Kitchen,Storage,2354,CasaOne
+PROD0053,Storage 3,Home & Kitchen,Storage,1244,ChefGrid
+PROD0054,Storage 4,Home & Kitchen,Storage,1625,CasaOne
+PROD0055,Storage 5,Home & Kitchen,Storage,1486,ChefGrid
+PROD0056,Appliances 1,Home & Kitchen,Appliances,1999,CasaOne
+PROD0057,Appliances 2,Home & Kitchen,Appliances,1994,DailyNest
+PROD0058,Appliances 3,Home & Kitchen,Appliances,1059,DailyNest
+PROD0059,Appliances 4,Home & Kitchen,Appliances,1918,Homescape
+PROD0060,Appliances 5,Home & Kitchen,Appliances,2627,CasaOne
+PROD0061,Skincare 1,Beauty,Skincare,1324,AuraLeaf
+PROD0062,Skincare 2,Beauty,Skincare,688,GlowMint
+PROD0063,Skincare 3,Beauty,Skincare,1028,GlowMint
+PROD0064,Skincare 4,Beauty,Skincare,1070,GlowMint
+PROD0065,Skincare 5,Beauty,Skincare,820,AuraLeaf
+PROD0066,Haircare 1,Beauty,Haircare,900,SilkRoot
+PROD0067,Haircare 2,Beauty,Haircare,928,AuraLeaf
+PROD0068,Haircare 3,Beauty,Haircare,1045,AuraLeaf
+PROD0069,Haircare 4,Beauty,Haircare,841,GlowMint
+PROD0070,Haircare 5,Beauty,Haircare,952,Pure Canvas
+PROD0071,Makeup 1,Beauty,Makeup,940,GlowMint
+PROD0072,Makeup 2,Beauty,Makeup,1076,SilkRoot
+PROD0073,Makeup 3,Beauty,Makeup,855,Pure Canvas
+PROD0074,Makeup 4,Beauty,Makeup,1028,AuraLeaf
+PROD0075,Makeup 5,Beauty,Makeup,717,GlowMint
+PROD0076,Wellness 1,Beauty,Wellness,669,AuraLeaf
+PROD0077,Wellness 2,Beauty,Wellness,963,SilkRoot
+PROD0078,Wellness 3,Beauty,Wellness,420,SilkRoot
+PROD0079,Wellness 4,Beauty,Wellness,813,Pure Canvas
+PROD0080,Wellness 5,Beauty,Wellness,798,AuraLeaf
+PROD0081,Fitness 1,Sports,Fitness,1533,TrailPulse
+PROD0082,Fitness 2,Sports,Fitness,1918,PeakMove
+PROD0083,Fitness 3,Sports,Fitness,2008,ActiveForge
+PROD0084,Fitness 4,Sports,Fitness,2293,PeakMove
+PROD0085,Fitness 5,Sports,Fitness,1854,TrailPulse
+PROD0086,Outdoor 1,Sports,Outdoor,1287,PeakMove
+PROD0087,Outdoor 2,Sports,Outdoor,894,SprintGrid
+PROD0088,Outdoor 3,Sports,Outdoor,1489,PeakMove
+PROD0089,Outdoor 4,Sports,Outdoor,1861,ActiveForge
+PROD0090,Outdoor 5,Sports,Outdoor,1565,TrailPulse
+PROD0091,Cycling 1,Sports,Cycling,1503,SprintGrid
+PROD0092,Cycling 2,Sports,Cycling,1497,TrailPulse
+PROD0093,Cycling 3,Sports,Cycling,1464,TrailPulse
+PROD0094,Cycling 4,Sports,Cycling,2103,ActiveForge
+PROD0095,Cycling 5,Sports,Cycling,2033,PeakMove
+PROD0096,Athleisure 1,Sports,Athleisure,744,TrailPulse
+PROD0097,Athleisure 2,Sports,Athleisure,1540,PeakMove
+PROD0098,Athleisure 3,Sports,Athleisure,1548,ActiveForge
+PROD0099,Athleisure 4,Sports,Athleisure,1331,SprintGrid
+PROD0100,Athleisure 5,Sports,Athleisure,1184,PeakMove
+PROD0101,Fiction 1,Books,Fiction,339,InkHouse
+PROD0102,Fiction 2,Books,Fiction,378,ReadSphere
+PROD0103,Fiction 3,Books,Fiction,500,InkHouse
+PROD0104,Fiction 4,Books,Fiction,614,PageCraft
+PROD0105,Fiction 5,Books,Fiction,599,InkHouse
+PROD0106,Non-Fiction 1,Books,Non-Fiction,590,ReadSphere
+PROD0107,Non-Fiction 2,Books,Non-Fiction,671,ReadSphere
+PROD0108,Non-Fiction 3,Books,Non-Fiction,270,ReadSphere
+PROD0109,Non-Fiction 4,Books,Non-Fiction,433,ReadSphere
+PROD0110,Non-Fiction 5,Books,Non-Fiction,421,PageCraft
+PROD0111,Academic 1,Books,Academic,702,InkHouse
+PROD0112,Academic 2,Books,Academic,510,ReadSphere
+PROD0113,Academic 3,Books,Academic,640,ReadSphere
+PROD0114,Academic 4,Books,Academic,522,InkHouse
+PROD0115,Academic 5,Books,Academic,612,ReadSphere
+PROD0116,Children 1,Books,Children,464,InkHouse
+PROD0117,Children 2,Books,Children,603,InkHouse
+PROD0118,Children 3,Books,Children,683,PageCraft
+PROD0119,Children 4,Books,Children,303,PageCraft
+PROD0120,Children 5,Books,Children,596,InkHouse

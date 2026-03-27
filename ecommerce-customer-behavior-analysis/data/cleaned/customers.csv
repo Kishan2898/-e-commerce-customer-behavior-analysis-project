@@ -1,0 +1,2501 @@
+customer_id,gender,age,city,state,signup_date,acquisition_channel
+CUST00001,Female,23,Bengaluru,Karnataka,2025-05-25,Paid Search
+CUST00002,Male,28,Ahmedabad,Gujarat,2024-03-13,Email
+CUST00003,Male,35,Kolkata,West Bengal,2025-07-03,Organic Search
+CUST00004,Male,27,Chennai,Tamil Nadu,2024-03-19,Social Media
+CUST00005,Female,30,Chennai,Tamil Nadu,2024-02-07,Email
+CUST00006,Female,37,Jaipur,Rajasthan,2024-03-25,Email
+CUST00007,Male,30,Bengaluru,Karnataka,2024-12-01,Social Media
+CUST00008,Male,35,Kolkata,West Bengal,2025-03-28,Email
+CUST00009,Male,47,Delhi,Delhi,2024-10-24,Organic Search
+CUST00010,Male,31,Bengaluru,Karnataka,2024-03-30,Paid Search
+CUST00011,Female,44,Pune,Maharashtra,2024-05-25,Organic Search
+CUST00012,Female,38,Lucknow,Uttar Pradesh,2025-09-14,Email
+CUST00013,Female,20,Ahmedabad,Gujarat,2025-12-03,Email
+CUST00014,Female,23,Ahmedabad,Gujarat,2025-07-04,Organic Search
+CUST00015,Female,25,Ahmedabad,Gujarat,2024-03-16,Organic Search
+CUST00016,Male,25,Ahmedabad,Gujarat,2025-08-21,Paid Search
+CUST00017,Female,32,Pune,Maharashtra,2025-05-20,Paid Search
+CUST00018,Female,39,Mumbai,Maharashtra,2025-01-19,Affiliate
+CUST00019,Male,44,Jaipur,Rajasthan,2024-04-14,Organic Search
+CUST00020,Female,36,Chennai,Tamil Nadu,2025-12-28,Affiliate
+CUST00021,Female,29,Pune,Maharashtra,2024-11-19,Social Media
+CUST00022,Male,18,Hyderabad,Telangana,2024-02-02,Paid Search
+CUST00023,Female,34,Mumbai,Maharashtra,2024-06-02,Organic Search
+CUST00024,Male,33,Lucknow,Uttar Pradesh,2024-10-19,Email
+CUST00025,Male,35,Ahmedabad,Gujarat,2024-02-15,Social Media
+CUST00026,Female,52,Kolkata,West Bengal,2024-08-24,Paid Search
+CUST00027,Male,44,Chennai,Tamil Nadu,2024-12-07,Paid Search
+CUST00028,Male,40,Jaipur,Rajasthan,2025-11-23,Email
+CUST00029,Male,24,Pune,Maharashtra,2024-03-04,Affiliate
+CUST00030,Male,28,Chennai,Tamil Nadu,2025-02-25,Affiliate
+CUST00031,Male,32,Chennai,Tamil Nadu,2025-10-30,Social Media
+CUST00032,Male,26,Delhi,Delhi,2025-08-11,Email
+CUST00033,Male,38,Bengaluru,Karnataka,2025-11-06,Paid Search
+CUST00034,Female,36,Pune,Maharashtra,2024-05-04,Referral
+CUST00035,Male,23,Jaipur,Rajasthan,2025-08-07,Paid Search
+CUST00036,Male,44,Bengaluru,Karnataka,2025-12-15,Social Media
+CUST00037,Male,34,Jaipur,Rajasthan,2024-08-26,Email
+CUST00038,Female,18,Jaipur,Rajasthan,2024-12-30,Email
+CUST00039,Female,33,Delhi,Delhi,2025-01-22,Social Media
+CUST00040,Male,36,Kolkata,West Bengal,2024-12-26,Social Media
+CUST00041,Male,42,Mumbai,Maharashtra,2024-07-30,Email
+CUST00042,Female,30,Ahmedabad,Gujarat,2025-12-09,Email
+CUST00043,Female,40,Ahmedabad,Gujarat,2025-11-29,Referral
+CUST00044,Female,35,Hyderabad,Telangana,2024-10-04,Organic Search
+CUST00045,Male,21,Bengaluru,Karnataka,2025-08-10,Paid Search
+CUST00046,Female,20,Lucknow,Uttar Pradesh,2024-10-17,Email
+CUST00047,Non-Binary,43,Chennai,Tamil Nadu,2025-08-03,Referral
+CUST00048,Female,44,Jaipur,Rajasthan,2025-03-02,Referral
+CUST00049,Female,36,Kolkata,West Bengal,2024-12-09,Referral
+CUST00050,Female,46,Ahmedabad,Gujarat,2024-04-03,Paid Search
+CUST00051,Male,43,Ahmedabad,Gujarat,2025-04-22,Paid Search
+CUST00052,Male,39,Mumbai,Maharashtra,2024-08-22,Affiliate
+CUST00053,Male,25,Hyderabad,Telangana,2024-06-07,Paid Search
+CUST00054,Male,49,Chennai,Tamil Nadu,2024-05-21,Referral
+CUST00055,Female,38,Chennai,Tamil Nadu,2025-12-17,Referral
+CUST00056,Male,30,Bengaluru,Karnataka,2024-03-16,Affiliate
+CUST00057,Female,27,Pune,Maharashtra,2025-08-05,Paid Search
+CUST00058,Female,35,Mumbai,Maharashtra,2025-09-24,Referral
+CUST00059,Female,18,Ahmedabad,Gujarat,2024-01-23,Organic Search
+CUST00060,Female,39,Kolkata,West Bengal,2025-03-06,Organic Search
+CUST00061,Male,24,Lucknow,Uttar Pradesh,2025-02-25,Paid Search
+CUST00062,Male,36,Ahmedabad,Gujarat,2024-09-18,Organic Search
+CUST00063,Male,28,Hyderabad,Telangana,2025-05-01,Email
+CUST00064,Male,31,Lucknow,Uttar Pradesh,2024-10-25,Email
+CUST00065,Male,26,Chennai,Tamil Nadu,2024-11-16,Organic Search
+CUST00066,Female,32,Hyderabad,Telangana,2024-11-11,Affiliate
+CUST00067,Female,50,Lucknow,Uttar Pradesh,2025-08-07,Social Media
+CUST00068,Female,45,Hyderabad,Telangana,2025-04-07,Referral
+CUST00069,Male,36,Bengaluru,Karnataka,2024-10-03,Email
+CUST00070,Non-Binary,33,Chennai,Tamil Nadu,2025-11-07,Social Media
+CUST00071,Female,41,Ahmedabad,Gujarat,2025-08-08,Organic Search
+CUST00072,Male,43,Mumbai,Maharashtra,2025-11-11,Organic Search
+CUST00073,Male,26,Chennai,Tamil Nadu,2025-06-17,Social Media
+CUST00074,Male,32,Mumbai,Maharashtra,2024-10-12,Email
+CUST00075,Male,18,Kolkata,West Bengal,2025-07-18,Social Media
+CUST00076,Male,43,Chennai,Tamil Nadu,2024-08-28,Paid Search
+CUST00077,Male,52,Hyderabad,Telangana,2024-07-16,Organic Search
+CUST00078,Male,34,Delhi,Delhi,2024-11-25,Email
+CUST00079,Female,18,Pune,Maharashtra,2025-12-08,Paid Search
+CUST00080,Male,38,Kolkata,West Bengal,2025-02-18,Referral
+CUST00081,Female,25,Lucknow,Uttar Pradesh,2024-10-07,Referral
+CUST00082,Male,27,Chennai,Tamil Nadu,2024-12-03,Paid Search
+CUST00083,Female,39,Mumbai,Maharashtra,2024-07-31,Organic Search
+CUST00084,Female,35,Jaipur,Rajasthan,2025-04-25,Paid Search
+CUST00085,Female,29,Kolkata,West Bengal,2024-09-12,Paid Search
+CUST00086,Female,27,Ahmedabad,Gujarat,2025-02-08,Referral
+CUST00087,Female,34,Bengaluru,Karnataka,2024-09-26,Affiliate
+CUST00088,Female,29,Hyderabad,Telangana,2024-08-22,Organic Search
+CUST00089,Female,23,Ahmedabad,Gujarat,2025-12-09,Social Media
+CUST00090,Female,30,Jaipur,Rajasthan,2024-09-09,Organic Search
+CUST00091,Male,36,Chennai,Tamil Nadu,2024-02-21,Organic Search
+CUST00092,Male,31,Jaipur,Rajasthan,2024-10-03,Referral
+CUST00093,Male,20,Jaipur,Rajasthan,2025-01-23,Affiliate
+CUST00094,Female,42,Hyderabad,Telangana,2024-03-10,Referral
+CUST00095,Female,18,Jaipur,Rajasthan,2024-08-11,Organic Search
+CUST00096,Male,29,Delhi,Delhi,2024-05-01,Social Media
+CUST00097,Female,27,Delhi,Delhi,2024-12-31,Paid Search
+CUST00098,Female,34,Kolkata,West Bengal,2025-06-11,Email
+CUST00099,Male,38,Kolkata,West Bengal,2025-12-07,Social Media
+CUST00100,Male,43,Mumbai,Maharashtra,2024-10-11,Email
+CUST00101,Female,27,Jaipur,Rajasthan,2025-09-22,Organic Search
+CUST00102,Male,38,Mumbai,Maharashtra,2024-06-05,Social Media
+CUST00103,Female,35,Jaipur,Rajasthan,2025-07-23,Referral
+CUST00104,Male,18,Bengaluru,Karnataka,2025-02-14,Paid Search
+CUST00105,Female,50,Ahmedabad,Gujarat,2025-07-07,Social Media
+CUST00106,Female,20,Ahmedabad,Gujarat,2025-07-05,Social Media
+CUST00107,Male,37,Ahmedabad,Gujarat,2025-01-23,Email
+CUST00108,Female,37,Kolkata,West Bengal,2024-07-06,Organic Search
+CUST00109,Male,35,Chennai,Tamil Nadu,2025-01-19,Email
+CUST00110,Female,29,Ahmedabad,Gujarat,2025-08-26,Paid Search
+CUST00111,Male,40,Delhi,Delhi,2025-12-09,Social Media
+CUST00112,Male,19,Ahmedabad,Gujarat,2025-11-08,Social Media
+CUST00113,Male,32,Pune,Maharashtra,2024-05-12,Paid Search
+CUST00114,Male,28,Chennai,Tamil Nadu,2025-03-12,Email
+CUST00115,Female,27,Pune,Maharashtra,2024-03-17,Email
+CUST00116,Male,37,Pune,Maharashtra,2025-05-03,Email
+CUST00117,Female,43,Bengaluru,Karnataka,2025-12-25,Email
+CUST00118,Male,30,Mumbai,Maharashtra,2024-02-08,Referral
+CUST00119,Male,40,Delhi,Delhi,2025-04-24,Social Media
+CUST00120,Male,33,Mumbai,Maharashtra,2025-11-21,Affiliate
+CUST00121,Male,25,Chennai,Tamil Nadu,2025-09-10,Organic Search
+CUST00122,Male,31,Kolkata,West Bengal,2024-10-13,Affiliate
+CUST00123,Female,30,Kolkata,West Bengal,2024-03-16,Social Media
+CUST00124,Male,27,Chennai,Tamil Nadu,2025-11-05,Referral
+CUST00125,Male,37,Jaipur,Rajasthan,2025-11-03,Paid Search
+CUST00126,Female,35,Pune,Maharashtra,2025-02-26,Paid Search
+CUST00127,Male,19,Bengaluru,Karnataka,2025-12-15,Organic Search
+CUST00128,Female,18,Ahmedabad,Gujarat,2024-01-04,Paid Search
+CUST00129,Female,37,Pune,Maharashtra,2025-03-26,Paid Search
+CUST00130,Female,26,Kolkata,West Bengal,2024-01-29,Organic Search
+CUST00131,Female,36,Pune,Maharashtra,2025-11-14,Organic Search
+CUST00132,Male,40,Pune,Maharashtra,2025-05-11,Social Media
+CUST00133,Male,22,Bengaluru,Karnataka,2025-10-28,Paid Search
+CUST00134,Male,20,Pune,Maharashtra,2025-02-14,Affiliate
+CUST00135,Male,48,Ahmedabad,Gujarat,2024-03-01,Organic Search
+CUST00136,Female,36,Hyderabad,Telangana,2024-01-20,Social Media
+CUST00137,Female,29,Kolkata,West Bengal,2024-09-01,Organic Search
+CUST00138,Female,25,Bengaluru,Karnataka,2025-06-26,Social Media
+CUST00139,Male,28,Hyderabad,Telangana,2024-04-20,Social Media
+CUST00140,Female,22,Chennai,Tamil Nadu,2025-09-14,Social Media
+CUST00141,Male,41,Lucknow,Uttar Pradesh,2024-06-23,Paid Search
+CUST00142,Male,26,Delhi,Delhi,2024-12-28,Social Media
+CUST00143,Male,43,Delhi,Delhi,2024-05-28,Organic Search
+CUST00144,Male,29,Chennai,Tamil Nadu,2024-12-06,Social Media
+CUST00145,Female,24,Lucknow,Uttar Pradesh,2024-11-26,Paid Search
+CUST00146,Male,29,Jaipur,Rajasthan,2024-01-04,Referral
+CUST00147,Male,18,Bengaluru,Karnataka,2025-02-18,Paid Search
+CUST00148,Male,32,Delhi,Delhi,2025-07-28,Referral
+CUST00149,Male,31,Jaipur,Rajasthan,2025-11-14,Paid Search
+CUST00150,Male,40,Bengaluru,Karnataka,2024-08-29,Organic Search
+CUST00151,Non-Binary,18,Jaipur,Rajasthan,2025-10-04,Paid Search
+CUST00152,Female,43,Delhi,Delhi,2025-10-03,Organic Search
+CUST00153,Male,40,Lucknow,Uttar Pradesh,2025-12-22,Social Media
+CUST00154,Male,44,Delhi,Delhi,2024-09-29,Affiliate
+CUST00155,Female,33,Chennai,Tamil Nadu,2025-09-13,Referral
+CUST00156,Male,42,Kolkata,West Bengal,2025-02-16,Paid Search
+CUST00157,Female,20,Mumbai,Maharashtra,2024-02-12,Organic Search
+CUST00158,Male,39,Pune,Maharashtra,2024-07-16,Affiliate
+CUST00159,Female,26,Pune,Maharashtra,2025-05-05,Organic Search
+CUST00160,Female,18,Ahmedabad,Gujarat,2024-04-27,Paid Search
+CUST00161,Male,23,Lucknow,Uttar Pradesh,2024-11-13,Affiliate
+CUST00162,Female,33,Kolkata,West Bengal,2025-07-19,Paid Search
+CUST00163,Female,26,Chennai,Tamil Nadu,2024-04-19,Organic Search
+CUST00164,Female,36,Chennai,Tamil Nadu,2024-12-28,Paid Search
+CUST00165,Male,18,Chennai,Tamil Nadu,2024-06-05,Social Media
+CUST00166,Male,18,Jaipur,Rajasthan,2025-01-26,Organic Search
+CUST00167,Male,45,Hyderabad,Telangana,2024-06-24,Social Media
+CUST00168,Female,41,Mumbai,Maharashtra,2025-12-05,Paid Search
+CUST00169,Male,24,Hyderabad,Telangana,2024-02-25,Paid Search
+CUST00170,Female,33,Bengaluru,Karnataka,2025-12-04,Organic Search
+CUST00171,Male,42,Mumbai,Maharashtra,2025-08-01,Affiliate
+CUST00172,Female,37,Bengaluru,Karnataka,2025-09-16,Paid Search
+CUST00173,Female,34,Ahmedabad,Gujarat,2025-09-13,Referral
+CUST00174,Male,43,Ahmedabad,Gujarat,2024-05-16,Social Media
+CUST00175,Male,26,Kolkata,West Bengal,2025-11-10,Organic Search
+CUST00176,Male,33,Chennai,Tamil Nadu,2025-03-09,Social Media
+CUST00177,Male,33,Ahmedabad,Gujarat,2025-12-03,Social Media
+CUST00178,Male,31,Mumbai,Maharashtra,2025-10-03,Social Media
+CUST00179,Male,29,Lucknow,Uttar Pradesh,2025-02-27,Affiliate
+CUST00180,Female,34,Pune,Maharashtra,2024-09-30,Email
+CUST00181,Male,33,Lucknow,Uttar Pradesh,2024-03-26,Referral
+CUST00182,Male,24,Mumbai,Maharashtra,2024-03-14,Social Media
+CUST00183,Female,40,Chennai,Tamil Nadu,2024-10-11,Social Media
+CUST00184,Male,24,Kolkata,West Bengal,2025-08-15,Social Media
+CUST00185,Female,31,Chennai,Tamil Nadu,2025-01-03,Paid Search
+CUST00186,Male,30,Chennai,Tamil Nadu,2024-12-17,Affiliate
+CUST00187,Female,36,Mumbai,Maharashtra,2024-06-27,Affiliate
+CUST00188,Male,18,Hyderabad,Telangana,2025-02-16,Paid Search
+CUST00189,Female,41,Delhi,Delhi,2025-04-10,Email
+CUST00190,Male,27,Hyderabad,Telangana,2025-12-17,Affiliate
+CUST00191,Male,44,Kolkata,West Bengal,2025-06-16,Paid Search
+CUST00192,Female,29,Kolkata,West Bengal,2025-03-19,Email
+CUST00193,Male,33,Kolkata,West Bengal,2025-10-26,Organic Search
+CUST00194,Non-Binary,50,Hyderabad,Telangana,2024-11-06,Organic Search
+CUST00195,Male,31,Lucknow,Uttar Pradesh,2025-11-13,Paid Search
+CUST00196,Female,44,Bengaluru,Karnataka,2024-09-27,Social Media
+CUST00197,Male,33,Hyderabad,Telangana,2024-04-03,Paid Search
+CUST00198,Female,37,Mumbai,Maharashtra,2024-10-31,Email
+CUST00199,Female,34,Hyderabad,Telangana,2024-04-03,Paid Search
+CUST00200,Male,41,Lucknow,Uttar Pradesh,2024-03-27,Paid Search
+CUST00201,Male,27,Hyderabad,Telangana,2025-10-05,Social Media
+CUST00202,Male,24,Lucknow,Uttar Pradesh,2025-08-03,Organic Search
+CUST00203,Female,27,Chennai,Tamil Nadu,2024-06-10,Referral
+CUST00204,Male,34,Kolkata,West Bengal,2025-09-03,Paid Search
+CUST00205,Male,31,Chennai,Tamil Nadu,2024-02-20,Email
+CUST00206,Female,39,Delhi,Delhi,2024-07-26,Referral
+CUST00207,Male,45,Ahmedabad,Gujarat,2025-05-30,Organic Search
+CUST00208,Female,24,Lucknow,Uttar Pradesh,2024-08-09,Organic Search
+CUST00209,Female,26,Delhi,Delhi,2025-06-17,Organic Search
+CUST00210,Male,20,Ahmedabad,Gujarat,2025-09-30,Email
+CUST00211,Non-Binary,51,Delhi,Delhi,2024-02-18,Referral
+CUST00212,Female,36,Ahmedabad,Gujarat,2024-01-18,Paid Search
+CUST00213,Female,37,Ahmedabad,Gujarat,2025-11-17,Organic Search
+CUST00214,Female,21,Chennai,Tamil Nadu,2025-01-14,Email
+CUST00215,Male,33,Ahmedabad,Gujarat,2025-01-04,Organic Search
+CUST00216,Female,38,Delhi,Delhi,2024-12-04,Referral
+CUST00217,Male,31,Bengaluru,Karnataka,2024-11-12,Referral
+CUST00218,Non-Binary,43,Bengaluru,Karnataka,2025-05-18,Paid Search
+CUST00219,Female,54,Chennai,Tamil Nadu,2025-02-27,Social Media
+CUST00220,Male,24,Lucknow,Uttar Pradesh,2024-04-29,Organic Search
+CUST00221,Male,24,Mumbai,Maharashtra,2025-04-02,Paid Search
+CUST00222,Male,25,Chennai,Tamil Nadu,2025-05-02,Email
+CUST00223,Female,47,Ahmedabad,Gujarat,2024-03-23,Referral
+CUST00224,Female,42,Delhi,Delhi,2024-10-02,Affiliate
+CUST00225,Female,32,Ahmedabad,Gujarat,2025-07-31,Social Media
+CUST00226,Male,33,Hyderabad,Telangana,2025-03-27,Organic Search
+CUST00227,Male,26,Jaipur,Rajasthan,2024-04-09,Referral
+CUST00228,Female,41,Pune,Maharashtra,2024-01-30,Social Media
+CUST00229,Female,30,Pune,Maharashtra,2025-02-28,Organic Search
+CUST00230,Male,31,Mumbai,Maharashtra,2024-12-03,Paid Search
+CUST00231,Female,38,Chennai,Tamil Nadu,2025-12-02,Social Media
+CUST00232,Female,31,Jaipur,Rajasthan,2025-01-16,Referral
+CUST00233,Male,31,Bengaluru,Karnataka,2025-11-10,Organic Search
+CUST00234,Female,33,Ahmedabad,Gujarat,2024-06-05,Email
+CUST00235,Female,40,Chennai,Tamil Nadu,2024-11-22,Paid Search
+CUST00236,Female,48,Ahmedabad,Gujarat,2024-04-11,Paid Search
+CUST00237,Female,38,Kolkata,West Bengal,2025-02-23,Organic Search
+CUST00238,Male,40,Chennai,Tamil Nadu,2024-05-17,Affiliate
+CUST00239,Male,31,Hyderabad,Telangana,2024-12-25,Paid Search
+CUST00240,Male,27,Kolkata,West Bengal,2024-09-08,Social Media
+CUST00241,Female,39,Mumbai,Maharashtra,2024-05-15,Organic Search
+CUST00242,Male,35,Pune,Maharashtra,2024-03-11,Referral
+CUST00243,Female,20,Bengaluru,Karnataka,2025-01-08,Referral
+CUST00244,Male,30,Kolkata,West Bengal,2025-11-22,Paid Search
+CUST00245,Female,32,Kolkata,West Bengal,2024-05-25,Email
+CUST00246,Male,28,Bengaluru,Karnataka,2024-10-22,Organic Search
+CUST00247,Female,46,Ahmedabad,Gujarat,2024-06-12,Organic Search
+CUST00248,Female,37,Chennai,Tamil Nadu,2025-08-13,Social Media
+CUST00249,Male,45,Ahmedabad,Gujarat,2024-10-29,Referral
+CUST00250,Female,35,Bengaluru,Karnataka,2025-12-12,Paid Search
+CUST00251,Female,34,Mumbai,Maharashtra,2024-06-27,Social Media
+CUST00252,Male,25,Chennai,Tamil Nadu,2024-02-28,Paid Search
+CUST00253,Male,33,Mumbai,Maharashtra,2025-03-01,Social Media
+CUST00254,Female,33,Hyderabad,Telangana,2025-04-20,Social Media
+CUST00255,Male,21,Kolkata,West Bengal,2025-12-24,Email
+CUST00256,Male,28,Mumbai,Maharashtra,2025-09-28,Social Media
+CUST00257,Male,30,Kolkata,West Bengal,2025-10-07,Social Media
+CUST00258,Male,37,Mumbai,Maharashtra,2025-04-07,Social Media
+CUST00259,Male,37,Mumbai,Maharashtra,2024-09-19,Paid Search
+CUST00260,Male,28,Pune,Maharashtra,2024-11-09,Paid Search
+CUST00261,Male,37,Ahmedabad,Gujarat,2024-04-07,Email
+CUST00262,Male,31,Mumbai,Maharashtra,2024-11-10,Organic Search
+CUST00263,Female,18,Delhi,Delhi,2024-09-23,Affiliate
+CUST00264,Female,29,Lucknow,Uttar Pradesh,2024-01-27,Organic Search
+CUST00265,Female,43,Lucknow,Uttar Pradesh,2024-05-29,Affiliate
+CUST00266,Male,18,Pune,Maharashtra,2025-01-25,Organic Search
+CUST00267,Female,34,Chennai,Tamil Nadu,2024-09-26,Email
+CUST00268,Male,47,Hyderabad,Telangana,2025-12-26,Referral
+CUST00269,Male,26,Kolkata,West Bengal,2024-12-15,Organic Search
+CUST00270,Non-Binary,33,Pune,Maharashtra,2025-11-30,Referral
+CUST00271,Female,21,Delhi,Delhi,2025-04-27,Social Media
+CUST00272,Male,48,Bengaluru,Karnataka,2024-01-30,Paid Search
+CUST00273,Male,32,Mumbai,Maharashtra,2024-05-28,Paid Search
+CUST00274,Female,33,Lucknow,Uttar Pradesh,2025-05-30,Referral
+CUST00275,Male,45,Chennai,Tamil Nadu,2025-02-01,Referral
+CUST00276,Female,39,Chennai,Tamil Nadu,2024-08-08,Paid Search
+CUST00277,Male,25,Chennai,Tamil Nadu,2025-01-16,Email
+CUST00278,Male,27,Ahmedabad,Gujarat,2025-10-21,Paid Search
+CUST00279,Female,37,Bengaluru,Karnataka,2024-10-10,Organic Search
+CUST00280,Female,27,Bengaluru,Karnataka,2024-02-02,Social Media
+CUST00281,Female,18,Delhi,Delhi,2024-08-15,Organic Search
+CUST00282,Female,33,Chennai,Tamil Nadu,2025-11-14,Paid Search
+CUST00283,Male,20,Kolkata,West Bengal,2025-07-10,Social Media
+CUST00284,Female,48,Chennai,Tamil Nadu,2025-09-03,Paid Search
+CUST00285,Female,35,Chennai,Tamil Nadu,2025-10-27,Organic Search
+CUST00286,Male,25,Lucknow,Uttar Pradesh,2024-03-26,Referral
+CUST00287,Male,27,Mumbai,Maharashtra,2024-07-25,Social Media
+CUST00288,Male,18,Pune,Maharashtra,2024-02-13,Affiliate
+CUST00289,Male,23,Pune,Maharashtra,2024-01-04,Social Media
+CUST00290,Female,42,Chennai,Tamil Nadu,2025-09-01,Social Media
+CUST00291,Male,53,Jaipur,Rajasthan,2025-11-14,Paid Search
+CUST00292,Female,40,Delhi,Delhi,2024-04-23,Affiliate
+CUST00293,Male,32,Lucknow,Uttar Pradesh,2025-06-11,Organic Search
+CUST00294,Non-Binary,29,Hyderabad,Telangana,2025-01-25,Organic Search
+CUST00295,Male,24,Pune,Maharashtra,2024-02-20,Affiliate
+CUST00296,Male,52,Pune,Maharashtra,2025-10-30,Referral
+CUST00297,Male,31,Jaipur,Rajasthan,2025-09-28,Social Media
+CUST00298,Female,52,Chennai,Tamil Nadu,2025-02-18,Organic Search
+CUST00299,Male,46,Delhi,Delhi,2025-05-31,Organic Search
+CUST00300,Male,18,Bengaluru,Karnataka,2024-10-16,Social Media
+CUST00301,Non-Binary,27,Hyderabad,Telangana,2025-08-01,Referral
+CUST00302,Male,27,Jaipur,Rajasthan,2024-11-20,Social Media
+CUST00303,Female,32,Bengaluru,Karnataka,2025-12-23,Organic Search
+CUST00304,Male,32,Jaipur,Rajasthan,2024-02-16,Organic Search
+CUST00305,Female,60,Pune,Maharashtra,2024-05-05,Social Media
+CUST00306,Female,23,Mumbai,Maharashtra,2025-12-08,Referral
+CUST00307,Female,35,Hyderabad,Telangana,2024-07-29,Organic Search
+CUST00308,Male,39,Pune,Maharashtra,2024-08-14,Organic Search
+CUST00309,Female,33,Hyderabad,Telangana,2025-07-31,Paid Search
+CUST00310,Female,34,Mumbai,Maharashtra,2024-05-18,Organic Search
+CUST00311,Female,24,Kolkata,West Bengal,2025-01-09,Social Media
+CUST00312,Male,34,Kolkata,West Bengal,2024-07-27,Organic Search
+CUST00313,Male,38,Mumbai,Maharashtra,2024-05-24,Social Media
+CUST00314,Female,36,Delhi,Delhi,2025-12-04,Referral
+CUST00315,Female,38,Delhi,Delhi,2024-05-25,Email
+CUST00316,Male,46,Kolkata,West Bengal,2024-03-09,Email
+CUST00317,Female,41,Ahmedabad,Gujarat,2025-05-06,Paid Search
+CUST00318,Male,34,Ahmedabad,Gujarat,2025-09-25,Organic Search
+CUST00319,Female,22,Lucknow,Uttar Pradesh,2024-04-03,Paid Search
+CUST00320,Male,28,Ahmedabad,Gujarat,2025-05-31,Referral
+CUST00321,Female,31,Hyderabad,Telangana,2025-01-29,Organic Search
+CUST00322,Male,35,Mumbai,Maharashtra,2025-08-28,Paid Search
+CUST00323,Female,29,Kolkata,West Bengal,2024-04-02,Paid Search
+CUST00324,Male,25,Lucknow,Uttar Pradesh,2025-12-13,Organic Search
+CUST00325,Non-Binary,22,Lucknow,Uttar Pradesh,2025-03-27,Referral
+CUST00326,Male,18,Delhi,Delhi,2025-09-06,Social Media
+CUST00327,Female,31,Delhi,Delhi,2024-09-21,Social Media
+CUST00328,Female,20,Bengaluru,Karnataka,2025-11-19,Email
+CUST00329,Male,24,Mumbai,Maharashtra,2025-04-02,Organic Search
+CUST00330,Male,29,Pune,Maharashtra,2024-04-02,Organic Search
+CUST00331,Female,21,Pune,Maharashtra,2025-11-04,Paid Search
+CUST00332,Female,36,Hyderabad,Telangana,2025-08-03,Social Media
+CUST00333,Female,40,Hyderabad,Telangana,2024-08-07,Social Media
+CUST00334,Male,28,Jaipur,Rajasthan,2025-02-02,Organic Search
+CUST00335,Male,29,Chennai,Tamil Nadu,2024-10-10,Email
+CUST00336,Male,38,Jaipur,Rajasthan,2025-01-31,Paid Search
+CUST00337,Male,27,Lucknow,Uttar Pradesh,2025-12-05,Paid Search
+CUST00338,Female,26,Hyderabad,Telangana,2025-10-18,Social Media
+CUST00339,Female,44,Delhi,Delhi,2024-06-06,Email
+CUST00340,Female,41,Lucknow,Uttar Pradesh,2025-12-10,Referral
+CUST00341,Male,38,Kolkata,West Bengal,2024-11-15,Email
+CUST00342,Female,41,Delhi,Delhi,2025-05-29,Organic Search
+CUST00343,Female,18,Kolkata,West Bengal,2025-07-11,Social Media
+CUST00344,Female,45,Pune,Maharashtra,2024-12-18,Affiliate
+CUST00345,Female,37,Lucknow,Uttar Pradesh,2024-11-29,Social Media
+CUST00346,Male,42,Delhi,Delhi,2024-11-29,Paid Search
+CUST00347,Female,36,Lucknow,Uttar Pradesh,2025-09-21,Email
+CUST00348,Female,33,Lucknow,Uttar Pradesh,2024-10-09,Organic Search
+CUST00349,Male,31,Mumbai,Maharashtra,2024-07-23,Paid Search
+CUST00350,Female,36,Mumbai,Maharashtra,2024-09-20,Email
+CUST00351,Female,30,Pune,Maharashtra,2024-05-22,Email
+CUST00352,Female,41,Bengaluru,Karnataka,2024-10-12,Email
+CUST00353,Male,19,Delhi,Delhi,2024-03-24,Email
+CUST00354,Female,28,Chennai,Tamil Nadu,2024-03-06,Organic Search
+CUST00355,Male,51,Lucknow,Uttar Pradesh,2025-06-12,Email
+CUST00356,Male,27,Lucknow,Uttar Pradesh,2024-02-26,Paid Search
+CUST00357,Male,31,Mumbai,Maharashtra,2025-02-18,Social Media
+CUST00358,Female,25,Jaipur,Rajasthan,2025-07-23,Paid Search
+CUST00359,Male,36,Bengaluru,Karnataka,2025-06-12,Affiliate
+CUST00360,Female,26,Ahmedabad,Gujarat,2024-11-21,Social Media
+CUST00361,Female,31,Jaipur,Rajasthan,2024-05-21,Affiliate
+CUST00362,Male,41,Jaipur,Rajasthan,2025-11-10,Organic Search
+CUST00363,Female,27,Delhi,Delhi,2025-09-01,Organic Search
+CUST00364,Female,40,Jaipur,Rajasthan,2025-03-22,Social Media
+CUST00365,Female,40,Mumbai,Maharashtra,2024-03-04,Organic Search
+CUST00366,Female,42,Pune,Maharashtra,2024-01-26,Referral
+CUST00367,Female,34,Chennai,Tamil Nadu,2024-08-18,Paid Search
+CUST00368,Male,62,Hyderabad,Telangana,2024-04-24,Social Media
+CUST00369,Male,42,Bengaluru,Karnataka,2025-09-20,Organic Search
+CUST00370,Female,36,Ahmedabad,Gujarat,2024-05-30,Organic Search
+CUST00371,Male,25,Hyderabad,Telangana,2024-07-25,Social Media
+CUST00372,Female,32,Kolkata,West Bengal,2025-12-13,Paid Search
+CUST00373,Female,46,Chennai,Tamil Nadu,2025-08-20,Organic Search
+CUST00374,Female,48,Hyderabad,Telangana,2024-06-08,Organic Search
+CUST00375,Female,46,Jaipur,Rajasthan,2024-10-06,Organic Search
+CUST00376,Female,40,Bengaluru,Karnataka,2025-01-11,Social Media
+CUST00377,Female,22,Ahmedabad,Gujarat,2025-04-29,Organic Search
+CUST00378,Female,37,Ahmedabad,Gujarat,2025-11-14,Paid Search
+CUST00379,Male,22,Hyderabad,Telangana,2025-09-27,Referral
+CUST00380,Female,20,Delhi,Delhi,2025-12-14,Social Media
+CUST00381,Female,35,Bengaluru,Karnataka,2024-01-30,Social Media
+CUST00382,Female,38,Lucknow,Uttar Pradesh,2024-06-21,Paid Search
+CUST00383,Male,41,Lucknow,Uttar Pradesh,2025-02-14,Email
+CUST00384,Female,37,Delhi,Delhi,2024-02-05,Paid Search
+CUST00385,Male,38,Bengaluru,Karnataka,2024-09-16,Paid Search
+CUST00386,Female,24,Mumbai,Maharashtra,2024-04-22,Email
+CUST00387,Female,32,Bengaluru,Karnataka,2025-11-12,Social Media
+CUST00388,Male,19,Jaipur,Rajasthan,2024-02-16,Social Media
+CUST00389,Female,18,Jaipur,Rajasthan,2024-04-18,Email
+CUST00390,Female,40,Mumbai,Maharashtra,2024-05-22,Organic Search
+CUST00391,Female,26,Ahmedabad,Gujarat,2024-04-18,Affiliate
+CUST00392,Non-Binary,41,Mumbai,Maharashtra,2025-02-19,Referral
+CUST00393,Male,43,Hyderabad,Telangana,2024-09-22,Paid Search
+CUST00394,Male,27,Pune,Maharashtra,2025-10-28,Paid Search
+CUST00395,Non-Binary,38,Ahmedabad,Gujarat,2024-07-09,Organic Search
+CUST00396,Female,27,Jaipur,Rajasthan,2025-01-27,Email
+CUST00397,Non-Binary,18,Bengaluru,Karnataka,2025-04-26,Organic Search
+CUST00398,Female,34,Mumbai,Maharashtra,2025-04-01,Paid Search
+CUST00399,Male,29,Delhi,Delhi,2025-08-04,Referral
+CUST00400,Female,29,Hyderabad,Telangana,2024-05-27,Referral
+CUST00401,Female,51,Lucknow,Uttar Pradesh,2025-01-05,Organic Search
+CUST00402,Male,19,Ahmedabad,Gujarat,2025-08-07,Affiliate
+CUST00403,Female,36,Hyderabad,Telangana,2025-09-22,Social Media
+CUST00404,Non-Binary,24,Lucknow,Uttar Pradesh,2025-03-26,Affiliate
+CUST00405,Female,41,Chennai,Tamil Nadu,2025-04-20,Organic Search
+CUST00406,Male,36,Pune,Maharashtra,2025-09-22,Organic Search
+CUST00407,Non-Binary,36,Chennai,Tamil Nadu,2025-04-01,Social Media
+CUST00408,Female,24,Mumbai,Maharashtra,2025-11-23,Organic Search
+CUST00409,Male,26,Lucknow,Uttar Pradesh,2024-04-03,Social Media
+CUST00410,Male,41,Bengaluru,Karnataka,2024-09-10,Organic Search
+CUST00411,Male,49,Mumbai,Maharashtra,2024-03-22,Referral
+CUST00412,Female,37,Delhi,Delhi,2024-03-07,Email
+CUST00413,Male,25,Delhi,Delhi,2024-12-10,Affiliate
+CUST00414,Male,36,Mumbai,Maharashtra,2024-06-13,Email
+CUST00415,Female,55,Bengaluru,Karnataka,2024-10-24,Email
+CUST00416,Female,34,Kolkata,West Bengal,2024-11-15,Social Media
+CUST00417,Female,46,Lucknow,Uttar Pradesh,2025-03-29,Paid Search
+CUST00418,Male,26,Mumbai,Maharashtra,2025-11-21,Email
+CUST00419,Female,33,Delhi,Delhi,2025-09-12,Email
+CUST00420,Male,39,Pune,Maharashtra,2024-10-03,Email
+CUST00421,Non-Binary,37,Lucknow,Uttar Pradesh,2024-08-25,Referral
+CUST00422,Female,26,Kolkata,West Bengal,2025-07-16,Organic Search
+CUST00423,Female,26,Ahmedabad,Gujarat,2024-03-31,Email
+CUST00424,Male,42,Pune,Maharashtra,2025-01-29,Email
+CUST00425,Female,44,Chennai,Tamil Nadu,2024-11-04,Referral
+CUST00426,Male,47,Mumbai,Maharashtra,2024-05-13,Affiliate
+CUST00427,Male,49,Jaipur,Rajasthan,2025-03-26,Social Media
+CUST00428,Male,34,Jaipur,Rajasthan,2024-08-22,Email
+CUST00429,Female,30,Bengaluru,Karnataka,2024-05-15,Organic Search
+CUST00430,Male,45,Ahmedabad,Gujarat,2025-04-21,Affiliate
+CUST00431,Male,39,Bengaluru,Karnataka,2024-05-07,Organic Search
+CUST00432,Female,24,Ahmedabad,Gujarat,2025-05-06,Paid Search
+CUST00433,Male,24,Jaipur,Rajasthan,2024-04-28,Organic Search
+CUST00434,Male,37,Mumbai,Maharashtra,2024-11-13,Social Media
+CUST00435,Male,31,Chennai,Tamil Nadu,2025-08-12,Organic Search
+CUST00436,Male,33,Mumbai,Maharashtra,2024-06-15,Email
+CUST00437,Female,43,Pune,Maharashtra,2025-07-14,Social Media
+CUST00438,Female,40,Lucknow,Uttar Pradesh,2025-06-10,Email
+CUST00439,Female,45,Bengaluru,Karnataka,2025-10-20,Paid Search
+CUST00440,Female,18,Hyderabad,Telangana,2024-05-03,Organic Search
+CUST00441,Non-Binary,35,Lucknow,Uttar Pradesh,2025-06-06,Referral
+CUST00442,Female,39,Hyderabad,Telangana,2025-11-14,Referral
+CUST00443,Male,19,Mumbai,Maharashtra,2025-07-11,Social Media
+CUST00444,Female,27,Chennai,Tamil Nadu,2024-05-17,Affiliate
+CUST00445,Female,25,Pune,Maharashtra,2025-08-23,Affiliate
+CUST00446,Female,33,Kolkata,West Bengal,2024-03-19,Social Media
+CUST00447,Female,48,Hyderabad,Telangana,2025-03-05,Email
+CUST00448,Male,51,Lucknow,Uttar Pradesh,2024-12-29,Referral
+CUST00449,Male,26,Pune,Maharashtra,2025-01-22,Referral
+CUST00450,Male,38,Delhi,Delhi,2025-01-14,Paid Search
+CUST00451,Female,38,Lucknow,Uttar Pradesh,2024-01-23,Organic Search
+CUST00452,Male,36,Lucknow,Uttar Pradesh,2025-01-05,Organic Search
+CUST00453,Female,37,Chennai,Tamil Nadu,2025-11-14,Referral
+CUST00454,Male,36,Bengaluru,Karnataka,2024-11-14,Referral
+CUST00455,Male,48,Pune,Maharashtra,2024-07-21,Paid Search
+CUST00456,Female,43,Pune,Maharashtra,2025-12-27,Social Media
+CUST00457,Female,23,Mumbai,Maharashtra,2024-03-13,Organic Search
+CUST00458,Female,40,Kolkata,West Bengal,2024-12-20,Paid Search
+CUST00459,Female,41,Jaipur,Rajasthan,2025-01-09,Email
+CUST00460,Male,36,Mumbai,Maharashtra,2024-12-14,Paid Search
+CUST00461,Male,43,Ahmedabad,Gujarat,2025-11-03,Organic Search
+CUST00462,Non-Binary,35,Mumbai,Maharashtra,2024-11-03,Social Media
+CUST00463,Female,35,Ahmedabad,Gujarat,2025-12-11,Paid Search
+CUST00464,Male,34,Chennai,Tamil Nadu,2024-02-18,Referral
+CUST00465,Female,18,Bengaluru,Karnataka,2025-06-19,Email
+CUST00466,Male,32,Lucknow,Uttar Pradesh,2025-03-08,Social Media
+CUST00467,Female,27,Mumbai,Maharashtra,2024-06-24,Social Media
+CUST00468,Female,22,Pune,Maharashtra,2024-06-15,Paid Search
+CUST00469,Male,46,Mumbai,Maharashtra,2025-06-09,Social Media
+CUST00470,Female,38,Lucknow,Uttar Pradesh,2025-04-10,Paid Search
+CUST00471,Female,33,Ahmedabad,Gujarat,2025-03-22,Organic Search
+CUST00472,Male,28,Jaipur,Rajasthan,2024-02-07,Affiliate
+CUST00473,Female,36,Chennai,Tamil Nadu,2025-03-12,Paid Search
+CUST00474,Male,42,Chennai,Tamil Nadu,2025-12-17,Social Media
+CUST00475,Male,26,Kolkata,West Bengal,2024-01-13,Organic Search
+CUST00476,Male,33,Ahmedabad,Gujarat,2024-12-08,Affiliate
+CUST00477,Male,41,Jaipur,Rajasthan,2024-12-26,Organic Search
+CUST00478,Male,18,Bengaluru,Karnataka,2025-10-16,Paid Search
+CUST00479,Male,32,Kolkata,West Bengal,2024-07-25,Affiliate
+CUST00480,Male,29,Mumbai,Maharashtra,2024-12-13,Social Media
+CUST00481,Male,32,Delhi,Delhi,2025-06-07,Email
+CUST00482,Female,28,Jaipur,Rajasthan,2024-02-14,Organic Search
+CUST00483,Female,34,Delhi,Delhi,2025-08-07,Referral
+CUST00484,Male,50,Ahmedabad,Gujarat,2025-08-23,Email
+CUST00485,Female,30,Chennai,Tamil Nadu,2025-06-09,Social Media
+CUST00486,Female,36,Delhi,Delhi,2025-04-18,Referral
+CUST00487,Female,51,Hyderabad,Telangana,2025-06-29,Paid Search
+CUST00488,Male,28,Pune,Maharashtra,2025-07-24,Referral
+CUST00489,Female,49,Ahmedabad,Gujarat,2025-10-21,Email
+CUST00490,Male,33,Kolkata,West Bengal,2024-11-08,Referral
+CUST00491,Male,49,Lucknow,Uttar Pradesh,2024-11-28,Email
+CUST00492,Male,40,Jaipur,Rajasthan,2025-04-10,Social Media
+CUST00493,Female,36,Ahmedabad,Gujarat,2024-05-20,Social Media
+CUST00494,Male,32,Kolkata,West Bengal,2025-09-17,Paid Search
+CUST00495,Male,27,Delhi,Delhi,2025-07-16,Referral
+CUST00496,Male,34,Chennai,Tamil Nadu,2025-04-05,Email
+CUST00497,Male,41,Mumbai,Maharashtra,2024-08-08,Social Media
+CUST00498,Female,33,Hyderabad,Telangana,2024-09-10,Organic Search
+CUST00499,Non-Binary,30,Lucknow,Uttar Pradesh,2024-11-13,Social Media
+CUST00500,Female,31,Chennai,Tamil Nadu,2025-04-28,Referral
+CUST00501,Male,42,Mumbai,Maharashtra,2025-07-21,Email
+CUST00502,Male,44,Kolkata,West Bengal,2025-05-05,Organic Search
+CUST00503,Female,27,Lucknow,Uttar Pradesh,2025-11-09,Organic Search
+CUST00504,Male,27,Jaipur,Rajasthan,2025-12-02,Paid Search
+CUST00505,Female,36,Delhi,Delhi,2025-05-29,Organic Search
+CUST00506,Male,47,Chennai,Tamil Nadu,2024-09-27,Email
+CUST00507,Male,43,Pune,Maharashtra,2025-03-13,Paid Search
+CUST00508,Female,22,Delhi,Delhi,2024-11-06,Social Media
+CUST00509,Female,31,Delhi,Delhi,2025-04-04,Organic Search
+CUST00510,Male,25,Delhi,Delhi,2025-08-15,Social Media
+CUST00511,Female,31,Lucknow,Uttar Pradesh,2024-09-26,Email
+CUST00512,Male,47,Ahmedabad,Gujarat,2025-01-04,Social Media
+CUST00513,Male,20,Jaipur,Rajasthan,2024-02-03,Organic Search
+CUST00514,Male,18,Jaipur,Rajasthan,2025-06-21,Organic Search
+CUST00515,Female,26,Lucknow,Uttar Pradesh,2024-12-23,Email
+CUST00516,Male,36,Mumbai,Maharashtra,2024-12-01,Email
+CUST00517,Male,39,Jaipur,Rajasthan,2025-01-23,Organic Search
+CUST00518,Female,37,Bengaluru,Karnataka,2024-06-06,Social Media
+CUST00519,Female,44,Chennai,Tamil Nadu,2025-03-12,Organic Search
+CUST00520,Female,18,Pune,Maharashtra,2025-06-27,Social Media
+CUST00521,Female,44,Hyderabad,Telangana,2024-09-12,Organic Search
+CUST00522,Male,30,Mumbai,Maharashtra,2024-04-05,Affiliate
+CUST00523,Male,40,Mumbai,Maharashtra,2024-10-09,Email
+CUST00524,Male,21,Jaipur,Rajasthan,2024-05-24,Organic Search
+CUST00525,Female,33,Hyderabad,Telangana,2024-09-29,Social Media
+CUST00526,Female,35,Hyderabad,Telangana,2025-04-02,Organic Search
+CUST00527,Female,43,Lucknow,Uttar Pradesh,2024-03-23,Paid Search
+CUST00528,Male,19,Mumbai,Maharashtra,2025-06-29,Organic Search
+CUST00529,Male,33,Lucknow,Uttar Pradesh,2024-06-12,Paid Search
+CUST00530,Female,23,Lucknow,Uttar Pradesh,2025-10-15,Email
+CUST00531,Male,38,Pune,Maharashtra,2025-06-18,Organic Search
+CUST00532,Female,40,Mumbai,Maharashtra,2024-07-17,Affiliate
+CUST00533,Female,45,Mumbai,Maharashtra,2025-02-15,Organic Search
+CUST00534,Female,28,Delhi,Delhi,2024-03-21,Social Media
+CUST00535,Non-Binary,41,Pune,Maharashtra,2024-03-13,Social Media
+CUST00536,Male,45,Mumbai,Maharashtra,2025-11-28,Email
+CUST00537,Male,18,Chennai,Tamil Nadu,2025-08-08,Organic Search
+CUST00538,Female,39,Mumbai,Maharashtra,2024-04-22,Organic Search
+CUST00539,Female,42,Pune,Maharashtra,2024-07-25,Referral
+CUST00540,Male,31,Bengaluru,Karnataka,2024-05-24,Referral
+CUST00541,Female,22,Ahmedabad,Gujarat,2024-10-15,Referral
+CUST00542,Male,41,Bengaluru,Karnataka,2024-07-31,Organic Search
+CUST00543,Male,22,Mumbai,Maharashtra,2024-08-27,Paid Search
+CUST00544,Female,31,Mumbai,Maharashtra,2025-01-21,Affiliate
+CUST00545,Male,33,Jaipur,Rajasthan,2024-05-18,Social Media
+CUST00546,Non-Binary,39,Bengaluru,Karnataka,2025-10-06,Social Media
+CUST00547,Female,27,Chennai,Tamil Nadu,2025-06-15,Paid Search
+CUST00548,Male,27,Pune,Maharashtra,2025-07-09,Paid Search
+CUST00549,Male,34,Pune,Maharashtra,2024-05-03,Email
+CUST00550,Female,42,Kolkata,West Bengal,2025-05-31,Referral
+CUST00551,Male,54,Jaipur,Rajasthan,2025-09-02,Organic Search
+CUST00552,Female,19,Hyderabad,Telangana,2024-05-07,Email
+CUST00553,Male,36,Jaipur,Rajasthan,2025-07-02,Social Media
+CUST00554,Male,23,Hyderabad,Telangana,2024-09-18,Paid Search
+CUST00555,Male,42,Lucknow,Uttar Pradesh,2025-07-28,Paid Search
+CUST00556,Male,25,Pune,Maharashtra,2024-12-15,Referral
+CUST00557,Male,27,Ahmedabad,Gujarat,2025-08-08,Paid Search
+CUST00558,Female,28,Jaipur,Rajasthan,2024-04-17,Social Media
+CUST00559,Female,32,Ahmedabad,Gujarat,2024-10-11,Referral
+CUST00560,Female,36,Jaipur,Rajasthan,2024-07-18,Organic Search
+CUST00561,Male,37,Pune,Maharashtra,2024-06-30,Email
+CUST00562,Female,33,Bengaluru,Karnataka,2024-08-13,Paid Search
+CUST00563,Female,21,Chennai,Tamil Nadu,2024-10-06,Paid Search
+CUST00564,Male,40,Mumbai,Maharashtra,2024-04-02,Referral
+CUST00565,Female,33,Jaipur,Rajasthan,2025-05-31,Social Media
+CUST00566,Female,43,Delhi,Delhi,2025-02-05,Social Media
+CUST00567,Female,27,Delhi,Delhi,2025-08-28,Social Media
+CUST00568,Female,19,Delhi,Delhi,2025-05-29,Email
+CUST00569,Male,33,Kolkata,West Bengal,2024-04-18,Affiliate
+CUST00570,Female,45,Pune,Maharashtra,2024-02-21,Affiliate
+CUST00571,Female,34,Lucknow,Uttar Pradesh,2024-11-04,Paid Search
+CUST00572,Non-Binary,31,Chennai,Tamil Nadu,2024-12-17,Paid Search
+CUST00573,Male,25,Delhi,Delhi,2024-06-24,Social Media
+CUST00574,Male,49,Bengaluru,Karnataka,2025-07-25,Organic Search
+CUST00575,Male,24,Bengaluru,Karnataka,2025-02-28,Referral
+CUST00576,Male,26,Hyderabad,Telangana,2025-06-30,Paid Search
+CUST00577,Female,38,Lucknow,Uttar Pradesh,2024-03-20,Paid Search
+CUST00578,Male,18,Pune,Maharashtra,2025-08-18,Paid Search
+CUST00579,Male,44,Jaipur,Rajasthan,2024-05-30,Paid Search
+CUST00580,Female,39,Mumbai,Maharashtra,2024-11-23,Paid Search
+CUST00581,Female,41,Bengaluru,Karnataka,2024-11-16,Social Media
+CUST00582,Female,38,Jaipur,Rajasthan,2025-08-22,Social Media
+CUST00583,Male,32,Mumbai,Maharashtra,2024-07-21,Paid Search
+CUST00584,Male,23,Bengaluru,Karnataka,2024-06-24,Organic Search
+CUST00585,Male,32,Chennai,Tamil Nadu,2024-09-04,Affiliate
+CUST00586,Female,24,Lucknow,Uttar Pradesh,2024-09-20,Organic Search
+CUST00587,Female,37,Kolkata,West Bengal,2024-05-12,Social Media
+CUST00588,Female,40,Bengaluru,Karnataka,2024-05-08,Social Media
+CUST00589,Male,46,Jaipur,Rajasthan,2024-06-17,Social Media
+CUST00590,Male,36,Jaipur,Rajasthan,2024-12-07,Email
+CUST00591,Male,41,Jaipur,Rajasthan,2024-09-07,Social Media
+CUST00592,Male,30,Lucknow,Uttar Pradesh,2024-10-13,Email
+CUST00593,Male,29,Delhi,Delhi,2025-06-08,Email
+CUST00594,Non-Binary,37,Lucknow,Uttar Pradesh,2024-06-24,Organic Search
+CUST00595,Female,30,Hyderabad,Telangana,2025-10-26,Organic Search
+CUST00596,Female,35,Jaipur,Rajasthan,2025-07-02,Paid Search
+CUST00597,Female,23,Pune,Maharashtra,2024-05-07,Paid Search
+CUST00598,Female,25,Ahmedabad,Gujarat,2024-08-17,Social Media
+CUST00599,Female,39,Kolkata,West Bengal,2024-05-13,Organic Search
+CUST00600,Female,41,Kolkata,West Bengal,2024-07-18,Organic Search
+CUST00601,Male,24,Kolkata,West Bengal,2024-09-23,Paid Search
+CUST00602,Female,39,Ahmedabad,Gujarat,2024-04-05,Referral
+CUST00603,Male,28,Ahmedabad,Gujarat,2024-01-11,Referral
+CUST00604,Male,33,Mumbai,Maharashtra,2024-11-16,Email
+CUST00605,Male,46,Jaipur,Rajasthan,2025-05-26,Organic Search
+CUST00606,Male,40,Pune,Maharashtra,2024-08-09,Paid Search
+CUST00607,Female,40,Hyderabad,Telangana,2025-09-20,Email
+CUST00608,Male,50,Pune,Maharashtra,2024-09-26,Referral
+CUST00609,Female,27,Lucknow,Uttar Pradesh,2025-10-19,Social Media
+CUST00610,Male,24,Jaipur,Rajasthan,2024-06-21,Social Media
+CUST00611,Female,27,Jaipur,Rajasthan,2025-01-28,Organic Search
+CUST00612,Female,31,Chennai,Tamil Nadu,2025-07-11,Email
+CUST00613,Male,18,Ahmedabad,Gujarat,2024-02-13,Social Media
+CUST00614,Male,31,Hyderabad,Telangana,2025-11-09,Social Media
+CUST00615,Female,28,Kolkata,West Bengal,2024-09-23,Social Media
+CUST00616,Male,40,Kolkata,West Bengal,2024-12-29,Paid Search
+CUST00617,Female,36,Delhi,Delhi,2025-04-03,Paid Search
+CUST00618,Male,28,Delhi,Delhi,2025-04-14,Referral
+CUST00619,Female,38,Bengaluru,Karnataka,2024-01-18,Social Media
+CUST00620,Female,40,Mumbai,Maharashtra,2025-09-25,Organic Search
+CUST00621,Female,26,Chennai,Tamil Nadu,2025-03-31,Paid Search
+CUST00622,Female,29,Chennai,Tamil Nadu,2025-12-30,Email
+CUST00623,Female,18,Mumbai,Maharashtra,2024-12-10,Paid Search
+CUST00624,Female,23,Chennai,Tamil Nadu,2025-03-23,Paid Search
+CUST00625,Female,26,Kolkata,West Bengal,2024-11-17,Social Media
+CUST00626,Female,34,Delhi,Delhi,2025-10-11,Affiliate
+CUST00627,Male,24,Hyderabad,Telangana,2025-08-30,Referral
+CUST00628,Female,28,Hyderabad,Telangana,2025-10-25,Affiliate
+CUST00629,Male,22,Pune,Maharashtra,2025-01-03,Organic Search
+CUST00630,Male,35,Hyderabad,Telangana,2025-07-31,Email
+CUST00631,Female,37,Ahmedabad,Gujarat,2024-09-18,Email
+CUST00632,Male,37,Hyderabad,Telangana,2024-12-02,Social Media
+CUST00633,Female,33,Chennai,Tamil Nadu,2025-07-08,Social Media
+CUST00634,Female,19,Hyderabad,Telangana,2024-02-29,Organic Search
+CUST00635,Male,27,Mumbai,Maharashtra,2025-06-02,Social Media
+CUST00636,Male,29,Kolkata,West Bengal,2024-01-12,Organic Search
+CUST00637,Male,29,Delhi,Delhi,2025-02-27,Organic Search
+CUST00638,Female,34,Delhi,Delhi,2024-12-14,Email
+CUST00639,Male,46,Ahmedabad,Gujarat,2024-12-08,Paid Search
+CUST00640,Female,40,Lucknow,Uttar Pradesh,2024-12-26,Social Media
+CUST00641,Female,24,Kolkata,West Bengal,2024-12-25,Paid Search
+CUST00642,Female,39,Lucknow,Uttar Pradesh,2024-10-24,Paid Search
+CUST00643,Non-Binary,39,Jaipur,Rajasthan,2024-11-25,Paid Search
+CUST00644,Female,26,Chennai,Tamil Nadu,2025-02-18,Paid Search
+CUST00645,Male,41,Ahmedabad,Gujarat,2025-07-11,Social Media
+CUST00646,Male,32,Hyderabad,Telangana,2025-02-07,Email
+CUST00647,Male,20,Chennai,Tamil Nadu,2025-04-14,Paid Search
+CUST00648,Male,37,Pune,Maharashtra,2025-09-02,Email
+CUST00649,Male,35,Lucknow,Uttar Pradesh,2025-12-23,Referral
+CUST00650,Female,31,Jaipur,Rajasthan,2024-03-20,Social Media
+CUST00651,Female,33,Chennai,Tamil Nadu,2025-06-04,Organic Search
+CUST00652,Male,27,Kolkata,West Bengal,2024-06-13,Organic Search
+CUST00653,Female,38,Delhi,Delhi,2024-05-23,Affiliate
+CUST00654,Female,33,Jaipur,Rajasthan,2025-08-01,Social Media
+CUST00655,Female,34,Pune,Maharashtra,2024-02-20,Paid Search
+CUST00656,Female,36,Pune,Maharashtra,2025-09-10,Affiliate
+CUST00657,Female,23,Ahmedabad,Gujarat,2025-07-16,Paid Search
+CUST00658,Female,25,Kolkata,West Bengal,2025-12-27,Referral
+CUST00659,Male,18,Bengaluru,Karnataka,2025-05-02,Paid Search
+CUST00660,Female,38,Delhi,Delhi,2025-09-29,Email
+CUST00661,Non-Binary,22,Mumbai,Maharashtra,2024-03-27,Paid Search
+CUST00662,Non-Binary,34,Ahmedabad,Gujarat,2025-10-11,Organic Search
+CUST00663,Female,36,Bengaluru,Karnataka,2024-04-27,Referral
+CUST00664,Male,38,Delhi,Delhi,2024-08-17,Organic Search
+CUST00665,Male,22,Pune,Maharashtra,2024-04-03,Email
+CUST00666,Male,32,Kolkata,West Bengal,2024-10-20,Social Media
+CUST00667,Female,48,Pune,Maharashtra,2025-06-30,Organic Search
+CUST00668,Female,48,Jaipur,Rajasthan,2024-07-14,Organic Search
+CUST00669,Female,42,Lucknow,Uttar Pradesh,2025-08-23,Email
+CUST00670,Male,36,Mumbai,Maharashtra,2025-03-18,Social Media
+CUST00671,Non-Binary,24,Lucknow,Uttar Pradesh,2025-04-04,Email
+CUST00672,Male,39,Kolkata,West Bengal,2025-11-16,Organic Search
+CUST00673,Male,32,Kolkata,West Bengal,2024-11-11,Email
+CUST00674,Non-Binary,38,Bengaluru,Karnataka,2024-09-08,Social Media
+CUST00675,Male,27,Kolkata,West Bengal,2025-12-27,Referral
+CUST00676,Female,31,Ahmedabad,Gujarat,2025-02-10,Paid Search
+CUST00677,Male,34,Pune,Maharashtra,2025-03-24,Organic Search
+CUST00678,Female,35,Bengaluru,Karnataka,2024-08-04,Email
+CUST00679,Female,37,Pune,Maharashtra,2024-06-06,Email
+CUST00680,Male,28,Lucknow,Uttar Pradesh,2024-05-03,Paid Search
+CUST00681,Male,21,Ahmedabad,Gujarat,2024-06-12,Email
+CUST00682,Female,48,Mumbai,Maharashtra,2024-05-22,Organic Search
+CUST00683,Male,55,Lucknow,Uttar Pradesh,2025-06-29,Organic Search
+CUST00684,Female,37,Lucknow,Uttar Pradesh,2024-02-12,Organic Search
+CUST00685,Female,21,Mumbai,Maharashtra,2025-04-04,Paid Search
+CUST00686,Female,26,Jaipur,Rajasthan,2025-11-23,Organic Search
+CUST00687,Male,38,Chennai,Tamil Nadu,2025-07-12,Paid Search
+CUST00688,Male,45,Pune,Maharashtra,2024-10-21,Organic Search
+CUST00689,Female,22,Chennai,Tamil Nadu,2024-02-13,Referral
+CUST00690,Female,32,Ahmedabad,Gujarat,2025-08-31,Affiliate
+CUST00691,Female,35,Lucknow,Uttar Pradesh,2024-01-03,Referral
+CUST00692,Female,41,Ahmedabad,Gujarat,2025-05-12,Organic Search
+CUST00693,Male,30,Lucknow,Uttar Pradesh,2025-05-04,Referral
+CUST00694,Male,19,Lucknow,Uttar Pradesh,2024-05-20,Organic Search
+CUST00695,Male,39,Bengaluru,Karnataka,2025-06-24,Referral
+CUST00696,Female,43,Delhi,Delhi,2024-05-08,Social Media
+CUST00697,Male,32,Ahmedabad,Gujarat,2024-06-13,Paid Search
+CUST00698,Female,37,Pune,Maharashtra,2025-08-15,Organic Search
+CUST00699,Female,29,Bengaluru,Karnataka,2025-12-15,Affiliate
+CUST00700,Male,25,Bengaluru,Karnataka,2024-07-12,Email
+CUST00701,Male,42,Pune,Maharashtra,2025-11-03,Referral
+CUST00702,Male,36,Kolkata,West Bengal,2025-10-28,Email
+CUST00703,Male,37,Mumbai,Maharashtra,2025-07-15,Email
+CUST00704,Male,47,Mumbai,Maharashtra,2024-04-12,Organic Search
+CUST00705,Male,24,Mumbai,Maharashtra,2024-08-06,Referral
+CUST00706,Female,28,Pune,Maharashtra,2025-05-09,Paid Search
+CUST00707,Female,34,Bengaluru,Karnataka,2025-12-30,Social Media
+CUST00708,Female,28,Pune,Maharashtra,2025-08-17,Organic Search
+CUST00709,Female,40,Chennai,Tamil Nadu,2024-11-02,Email
+CUST00710,Female,31,Chennai,Tamil Nadu,2024-06-20,Referral
+CUST00711,Female,24,Kolkata,West Bengal,2025-12-02,Paid Search
+CUST00712,Male,34,Pune,Maharashtra,2024-07-20,Paid Search
+CUST00713,Male,35,Ahmedabad,Gujarat,2024-09-06,Paid Search
+CUST00714,Male,41,Ahmedabad,Gujarat,2025-12-05,Referral
+CUST00715,Female,37,Lucknow,Uttar Pradesh,2025-02-14,Email
+CUST00716,Male,37,Ahmedabad,Gujarat,2024-07-12,Paid Search
+CUST00717,Female,36,Pune,Maharashtra,2024-01-04,Social Media
+CUST00718,Female,31,Chennai,Tamil Nadu,2024-11-09,Social Media
+CUST00719,Female,27,Delhi,Delhi,2025-12-20,Paid Search
+CUST00720,Female,36,Pune,Maharashtra,2024-11-11,Social Media
+CUST00721,Female,30,Mumbai,Maharashtra,2025-05-25,Organic Search
+CUST00722,Male,48,Lucknow,Uttar Pradesh,2024-07-03,Organic Search
+CUST00723,Male,45,Jaipur,Rajasthan,2025-07-20,Paid Search
+CUST00724,Male,39,Mumbai,Maharashtra,2025-07-20,Email
+CUST00725,Female,36,Ahmedabad,Gujarat,2025-03-20,Paid Search
+CUST00726,Male,32,Mumbai,Maharashtra,2025-07-17,Organic Search
+CUST00727,Male,22,Ahmedabad,Gujarat,2025-02-26,Referral
+CUST00728,Female,31,Bengaluru,Karnataka,2024-10-03,Email
+CUST00729,Male,34,Chennai,Tamil Nadu,2025-06-22,Social Media
+CUST00730,Male,35,Kolkata,West Bengal,2025-09-01,Organic Search
+CUST00731,Female,37,Ahmedabad,Gujarat,2025-09-05,Referral
+CUST00732,Female,41,Chennai,Tamil Nadu,2024-06-04,Paid Search
+CUST00733,Male,27,Lucknow,Uttar Pradesh,2025-05-08,Referral
+CUST00734,Female,27,Ahmedabad,Gujarat,2024-01-04,Paid Search
+CUST00735,Female,46,Delhi,Delhi,2025-02-21,Organic Search
+CUST00736,Female,40,Kolkata,West Bengal,2025-02-20,Paid Search
+CUST00737,Male,29,Ahmedabad,Gujarat,2024-09-22,Referral
+CUST00738,Female,32,Hyderabad,Telangana,2025-12-26,Paid Search
+CUST00739,Female,32,Ahmedabad,Gujarat,2025-10-06,Organic Search
+CUST00740,Female,33,Jaipur,Rajasthan,2024-01-29,Social Media
+CUST00741,Male,37,Jaipur,Rajasthan,2024-06-01,Referral
+CUST00742,Male,56,Ahmedabad,Gujarat,2024-05-31,Organic Search
+CUST00743,Male,35,Kolkata,West Bengal,2025-10-17,Referral
+CUST00744,Female,39,Delhi,Delhi,2025-01-13,Referral
+CUST00745,Female,18,Ahmedabad,Gujarat,2025-06-16,Paid Search
+CUST00746,Male,29,Hyderabad,Telangana,2025-08-14,Email
+CUST00747,Female,44,Pune,Maharashtra,2025-07-14,Email
+CUST00748,Male,37,Hyderabad,Telangana,2024-03-06,Paid Search
+CUST00749,Male,18,Hyderabad,Telangana,2024-04-12,Organic Search
+CUST00750,Male,39,Mumbai,Maharashtra,2024-10-15,Paid Search
+CUST00751,Non-Binary,50,Lucknow,Uttar Pradesh,2024-09-04,Organic Search
+CUST00752,Male,18,Mumbai,Maharashtra,2025-06-29,Social Media
+CUST00753,Female,47,Bengaluru,Karnataka,2024-04-24,Email
+CUST00754,Male,18,Lucknow,Uttar Pradesh,2024-09-28,Email
+CUST00755,Female,41,Pune,Maharashtra,2024-06-21,Paid Search
+CUST00756,Male,33,Chennai,Tamil Nadu,2024-05-17,Paid Search
+CUST00757,Female,18,Ahmedabad,Gujarat,2024-05-06,Organic Search
+CUST00758,Female,37,Hyderabad,Telangana,2024-05-22,Social Media
+CUST00759,Male,43,Mumbai,Maharashtra,2025-02-15,Organic Search
+CUST00760,Female,36,Ahmedabad,Gujarat,2024-10-26,Email
+CUST00761,Female,38,Mumbai,Maharashtra,2024-11-13,Affiliate
+CUST00762,Male,29,Pune,Maharashtra,2024-12-15,Organic Search
+CUST00763,Female,18,Lucknow,Uttar Pradesh,2025-06-24,Referral
+CUST00764,Male,39,Lucknow,Uttar Pradesh,2025-09-21,Social Media
+CUST00765,Female,49,Hyderabad,Telangana,2025-01-19,Affiliate
+CUST00766,Female,43,Ahmedabad,Gujarat,2025-04-13,Social Media
+CUST00767,Female,18,Kolkata,West Bengal,2025-06-23,Organic Search
+CUST00768,Male,19,Chennai,Tamil Nadu,2025-05-18,Social Media
+CUST00769,Male,25,Mumbai,Maharashtra,2024-04-08,Organic Search
+CUST00770,Female,19,Hyderabad,Telangana,2025-12-18,Social Media
+CUST00771,Male,33,Kolkata,West Bengal,2024-04-30,Organic Search
+CUST00772,Male,37,Lucknow,Uttar Pradesh,2024-10-27,Referral
+CUST00773,Male,20,Bengaluru,Karnataka,2025-04-21,Affiliate
+CUST00774,Male,40,Ahmedabad,Gujarat,2024-10-21,Organic Search
+CUST00775,Male,38,Jaipur,Rajasthan,2024-06-26,Paid Search
+CUST00776,Male,28,Lucknow,Uttar Pradesh,2025-11-05,Referral
+CUST00777,Male,31,Chennai,Tamil Nadu,2024-02-22,Organic Search
+CUST00778,Male,18,Mumbai,Maharashtra,2024-06-28,Social Media
+CUST00779,Female,30,Delhi,Delhi,2025-12-25,Referral
+CUST00780,Female,33,Jaipur,Rajasthan,2025-06-16,Paid Search
+CUST00781,Male,35,Jaipur,Rajasthan,2024-03-04,Affiliate
+CUST00782,Female,36,Kolkata,West Bengal,2025-07-04,Social Media
+CUST00783,Female,35,Mumbai,Maharashtra,2025-12-08,Social Media
+CUST00784,Female,31,Mumbai,Maharashtra,2024-03-12,Organic Search
+CUST00785,Female,36,Chennai,Tamil Nadu,2024-10-29,Organic Search
+CUST00786,Male,42,Pune,Maharashtra,2024-12-07,Organic Search
+CUST00787,Male,32,Bengaluru,Karnataka,2024-04-05,Email
+CUST00788,Female,36,Kolkata,West Bengal,2024-05-26,Email
+CUST00789,Female,31,Pune,Maharashtra,2024-05-06,Affiliate
+CUST00790,Female,27,Bengaluru,Karnataka,2024-05-15,Organic Search
+CUST00791,Female,38,Bengaluru,Karnataka,2024-10-21,Social Media
+CUST00792,Male,28,Chennai,Tamil Nadu,2024-12-04,Affiliate
+CUST00793,Male,36,Ahmedabad,Gujarat,2024-06-22,Referral
+CUST00794,Male,33,Jaipur,Rajasthan,2024-07-30,Organic Search
+CUST00795,Male,30,Chennai,Tamil Nadu,2024-05-20,Email
+CUST00796,Non-Binary,30,Delhi,Delhi,2025-08-04,Organic Search
+CUST00797,Male,28,Lucknow,Uttar Pradesh,2024-06-03,Organic Search
+CUST00798,Male,18,Chennai,Tamil Nadu,2025-10-24,Email
+CUST00799,Male,36,Hyderabad,Telangana,2025-01-28,Social Media
+CUST00800,Female,35,Chennai,Tamil Nadu,2025-08-08,Paid Search
+CUST00801,Male,41,Bengaluru,Karnataka,2025-04-09,Social Media
+CUST00802,Female,28,Hyderabad,Telangana,2024-07-13,Email
+CUST00803,Female,50,Pune,Maharashtra,2025-03-14,Organic Search
+CUST00804,Non-Binary,30,Lucknow,Uttar Pradesh,2024-07-19,Referral
+CUST00805,Male,25,Ahmedabad,Gujarat,2024-03-27,Paid Search
+CUST00806,Female,24,Ahmedabad,Gujarat,2024-07-04,Organic Search
+CUST00807,Female,18,Pune,Maharashtra,2024-07-20,Paid Search
+CUST00808,Female,47,Mumbai,Maharashtra,2024-04-08,Social Media
+CUST00809,Male,45,Hyderabad,Telangana,2024-01-18,Organic Search
+CUST00810,Female,38,Lucknow,Uttar Pradesh,2025-11-19,Paid Search
+CUST00811,Male,25,Bengaluru,Karnataka,2025-01-09,Social Media
+CUST00812,Male,49,Jaipur,Rajasthan,2024-10-20,Social Media
+CUST00813,Male,30,Kolkata,West Bengal,2025-11-09,Referral
+CUST00814,Male,31,Delhi,Delhi,2024-06-13,Affiliate
+CUST00815,Female,46,Ahmedabad,Gujarat,2024-10-21,Paid Search
+CUST00816,Female,39,Jaipur,Rajasthan,2025-09-10,Paid Search
+CUST00817,Male,53,Bengaluru,Karnataka,2025-04-06,Social Media
+CUST00818,Female,35,Mumbai,Maharashtra,2024-10-18,Social Media
+CUST00819,Female,29,Kolkata,West Bengal,2024-07-05,Organic Search
+CUST00820,Female,27,Lucknow,Uttar Pradesh,2024-01-26,Paid Search
+CUST00821,Female,18,Bengaluru,Karnataka,2024-03-03,Organic Search
+CUST00822,Female,30,Kolkata,West Bengal,2024-04-28,Paid Search
+CUST00823,Male,43,Mumbai,Maharashtra,2025-07-28,Email
+CUST00824,Male,38,Kolkata,West Bengal,2025-04-11,Social Media
+CUST00825,Male,33,Kolkata,West Bengal,2024-11-12,Paid Search
+CUST00826,Male,24,Bengaluru,Karnataka,2025-07-25,Social Media
+CUST00827,Female,35,Kolkata,West Bengal,2024-04-27,Referral
+CUST00828,Male,42,Jaipur,Rajasthan,2024-06-02,Paid Search
+CUST00829,Male,37,Jaipur,Rajasthan,2024-10-13,Social Media
+CUST00830,Female,35,Bengaluru,Karnataka,2025-10-31,Referral
+CUST00831,Male,26,Delhi,Delhi,2025-03-24,Organic Search
+CUST00832,Female,41,Delhi,Delhi,2025-09-13,Social Media
+CUST00833,Female,18,Chennai,Tamil Nadu,2024-06-30,Social Media
+CUST00834,Female,36,Mumbai,Maharashtra,2025-09-11,Referral
+CUST00835,Female,56,Jaipur,Rajasthan,2024-02-22,Email
+CUST00836,Female,19,Ahmedabad,Gujarat,2024-06-15,Affiliate
+CUST00837,Male,31,Jaipur,Rajasthan,2025-01-16,Social Media
+CUST00838,Male,33,Mumbai,Maharashtra,2024-02-06,Organic Search
+CUST00839,Female,29,Bengaluru,Karnataka,2025-09-18,Social Media
+CUST00840,Male,42,Lucknow,Uttar Pradesh,2025-09-25,Affiliate
+CUST00841,Female,37,Delhi,Delhi,2025-01-30,Email
+CUST00842,Male,34,Kolkata,West Bengal,2024-08-11,Affiliate
+CUST00843,Female,40,Lucknow,Uttar Pradesh,2024-03-13,Organic Search
+CUST00844,Female,33,Bengaluru,Karnataka,2025-03-27,Referral
+CUST00845,Male,62,Bengaluru,Karnataka,2025-01-27,Email
+CUST00846,Male,34,Bengaluru,Karnataka,2025-07-08,Referral
+CUST00847,Male,35,Mumbai,Maharashtra,2025-03-15,Referral
+CUST00848,Male,18,Bengaluru,Karnataka,2024-04-03,Social Media
+CUST00849,Male,28,Jaipur,Rajasthan,2024-03-29,Social Media
+CUST00850,Female,43,Kolkata,West Bengal,2025-07-24,Paid Search
+CUST00851,Female,21,Lucknow,Uttar Pradesh,2024-04-26,Organic Search
+CUST00852,Female,18,Jaipur,Rajasthan,2025-11-16,Affiliate
+CUST00853,Female,33,Lucknow,Uttar Pradesh,2024-03-18,Email
+CUST00854,Female,45,Delhi,Delhi,2025-06-15,Affiliate
+CUST00855,Male,33,Delhi,Delhi,2025-12-12,Paid Search
+CUST00856,Female,30,Jaipur,Rajasthan,2024-11-18,Organic Search
+CUST00857,Male,18,Delhi,Delhi,2024-02-11,Paid Search
+CUST00858,Male,37,Bengaluru,Karnataka,2025-10-01,Affiliate
+CUST00859,Male,39,Kolkata,West Bengal,2024-05-16,Social Media
+CUST00860,Male,18,Jaipur,Rajasthan,2025-01-20,Email
+CUST00861,Female,43,Lucknow,Uttar Pradesh,2025-12-19,Paid Search
+CUST00862,Female,40,Lucknow,Uttar Pradesh,2025-06-27,Social Media
+CUST00863,Male,43,Mumbai,Maharashtra,2024-02-03,Affiliate
+CUST00864,Male,38,Ahmedabad,Gujarat,2025-08-21,Organic Search
+CUST00865,Female,39,Jaipur,Rajasthan,2024-04-27,Email
+CUST00866,Female,38,Kolkata,West Bengal,2025-07-01,Social Media
+CUST00867,Male,41,Jaipur,Rajasthan,2025-03-29,Organic Search
+CUST00868,Male,18,Jaipur,Rajasthan,2024-07-29,Organic Search
+CUST00869,Female,19,Chennai,Tamil Nadu,2024-11-05,Email
+CUST00870,Female,26,Bengaluru,Karnataka,2024-03-27,Social Media
+CUST00871,Male,32,Chennai,Tamil Nadu,2025-12-21,Referral
+CUST00872,Female,36,Delhi,Delhi,2024-06-22,Referral
+CUST00873,Male,36,Mumbai,Maharashtra,2024-08-13,Paid Search
+CUST00874,Female,43,Mumbai,Maharashtra,2025-01-02,Affiliate
+CUST00875,Male,43,Kolkata,West Bengal,2025-05-05,Email
+CUST00876,Female,25,Pune,Maharashtra,2025-01-03,Organic Search
+CUST00877,Female,35,Pune,Maharashtra,2025-01-03,Referral
+CUST00878,Male,25,Ahmedabad,Gujarat,2025-03-01,Paid Search
+CUST00879,Female,31,Pune,Maharashtra,2025-09-18,Paid Search
+CUST00880,Male,36,Kolkata,West Bengal,2024-10-15,Paid Search
+CUST00881,Female,18,Bengaluru,Karnataka,2025-08-30,Affiliate
+CUST00882,Male,55,Jaipur,Rajasthan,2025-07-28,Organic Search
+CUST00883,Male,38,Chennai,Tamil Nadu,2025-12-02,Paid Search
+CUST00884,Male,28,Mumbai,Maharashtra,2025-10-28,Referral
+CUST00885,Female,50,Jaipur,Rajasthan,2025-08-05,Organic Search
+CUST00886,Male,30,Ahmedabad,Gujarat,2024-06-29,Affiliate
+CUST00887,Male,34,Bengaluru,Karnataka,2025-07-19,Email
+CUST00888,Male,29,Mumbai,Maharashtra,2025-06-21,Organic Search
+CUST00889,Female,48,Bengaluru,Karnataka,2024-07-30,Organic Search
+CUST00890,Female,32,Delhi,Delhi,2025-05-09,Email
+CUST00891,Female,34,Bengaluru,Karnataka,2024-07-03,Organic Search
+CUST00892,Male,44,Ahmedabad,Gujarat,2025-01-16,Organic Search
+CUST00893,Non-Binary,38,Pune,Maharashtra,2025-08-04,Email
+CUST00894,Female,33,Lucknow,Uttar Pradesh,2024-05-17,Email
+CUST00895,Male,43,Ahmedabad,Gujarat,2024-09-02,Social Media
+CUST00896,Male,56,Kolkata,West Bengal,2025-08-03,Social Media
+CUST00897,Female,36,Pune,Maharashtra,2024-11-27,Email
+CUST00898,Female,34,Bengaluru,Karnataka,2025-12-02,Social Media
+CUST00899,Male,35,Bengaluru,Karnataka,2024-01-06,Social Media
+CUST00900,Male,45,Kolkata,West Bengal,2025-06-10,Affiliate
+CUST00901,Female,28,Bengaluru,Karnataka,2025-08-17,Social Media
+CUST00902,Male,30,Bengaluru,Karnataka,2025-11-01,Social Media
+CUST00903,Male,19,Delhi,Delhi,2024-04-24,Paid Search
+CUST00904,Male,22,Jaipur,Rajasthan,2025-12-19,Social Media
+CUST00905,Male,28,Chennai,Tamil Nadu,2024-10-13,Social Media
+CUST00906,Male,32,Ahmedabad,Gujarat,2024-09-13,Paid Search
+CUST00907,Male,49,Chennai,Tamil Nadu,2024-09-16,Social Media
+CUST00908,Female,38,Mumbai,Maharashtra,2025-04-10,Affiliate
+CUST00909,Male,25,Hyderabad,Telangana,2025-04-26,Paid Search
+CUST00910,Female,26,Bengaluru,Karnataka,2024-12-11,Organic Search
+CUST00911,Male,45,Ahmedabad,Gujarat,2024-02-21,Paid Search
+CUST00912,Female,43,Mumbai,Maharashtra,2025-12-21,Organic Search
+CUST00913,Male,33,Hyderabad,Telangana,2024-06-11,Affiliate
+CUST00914,Female,29,Lucknow,Uttar Pradesh,2024-03-09,Social Media
+CUST00915,Female,43,Pune,Maharashtra,2025-03-12,Paid Search
+CUST00916,Female,24,Chennai,Tamil Nadu,2024-10-28,Affiliate
+CUST00917,Male,37,Pune,Maharashtra,2025-03-25,Organic Search
+CUST00918,Male,53,Ahmedabad,Gujarat,2025-10-01,Organic Search
+CUST00919,Female,35,Delhi,Delhi,2024-03-12,Affiliate
+CUST00920,Male,26,Kolkata,West Bengal,2024-07-26,Social Media
+CUST00921,Male,37,Jaipur,Rajasthan,2025-01-12,Referral
+CUST00922,Female,29,Pune,Maharashtra,2025-07-29,Affiliate
+CUST00923,Male,20,Chennai,Tamil Nadu,2025-03-14,Email
+CUST00924,Female,39,Mumbai,Maharashtra,2024-10-06,Organic Search
+CUST00925,Female,43,Delhi,Delhi,2025-03-21,Affiliate
+CUST00926,Male,30,Lucknow,Uttar Pradesh,2025-12-16,Referral
+CUST00927,Female,30,Pune,Maharashtra,2024-12-16,Organic Search
+CUST00928,Male,24,Hyderabad,Telangana,2025-10-06,Email
+CUST00929,Male,32,Chennai,Tamil Nadu,2025-07-23,Paid Search
+CUST00930,Male,28,Pune,Maharashtra,2024-08-07,Email
+CUST00931,Male,24,Pune,Maharashtra,2024-07-01,Social Media
+CUST00932,Male,50,Kolkata,West Bengal,2025-07-16,Social Media
+CUST00933,Non-Binary,37,Delhi,Delhi,2024-05-31,Organic Search
+CUST00934,Female,38,Kolkata,West Bengal,2024-09-02,Email
+CUST00935,Female,41,Chennai,Tamil Nadu,2024-06-20,Social Media
+CUST00936,Male,40,Lucknow,Uttar Pradesh,2025-03-18,Organic Search
+CUST00937,Female,29,Mumbai,Maharashtra,2024-08-02,Organic Search
+CUST00938,Female,35,Mumbai,Maharashtra,2025-04-25,Referral
+CUST00939,Female,31,Chennai,Tamil Nadu,2025-11-13,Organic Search
+CUST00940,Male,37,Pune,Maharashtra,2025-08-28,Social Media
+CUST00941,Female,36,Kolkata,West Bengal,2025-11-23,Referral
+CUST00942,Female,30,Chennai,Tamil Nadu,2024-01-18,Paid Search
+CUST00943,Female,21,Lucknow,Uttar Pradesh,2024-11-28,Social Media
+CUST00944,Female,34,Chennai,Tamil Nadu,2024-06-09,Organic Search
+CUST00945,Male,31,Mumbai,Maharashtra,2025-11-01,Email
+CUST00946,Female,18,Mumbai,Maharashtra,2025-06-03,Affiliate
+CUST00947,Male,38,Lucknow,Uttar Pradesh,2024-08-21,Paid Search
+CUST00948,Male,42,Mumbai,Maharashtra,2025-02-15,Social Media
+CUST00949,Female,56,Lucknow,Uttar Pradesh,2025-03-17,Social Media
+CUST00950,Male,29,Delhi,Delhi,2024-12-27,Email
+CUST00951,Male,28,Bengaluru,Karnataka,2024-12-12,Paid Search
+CUST00952,Male,23,Hyderabad,Telangana,2024-02-10,Social Media
+CUST00953,Female,35,Kolkata,West Bengal,2024-11-26,Email
+CUST00954,Female,35,Chennai,Tamil Nadu,2024-09-11,Organic Search
+CUST00955,Non-Binary,26,Ahmedabad,Gujarat,2025-08-20,Social Media
+CUST00956,Male,31,Kolkata,West Bengal,2025-09-23,Organic Search
+CUST00957,Male,18,Chennai,Tamil Nadu,2025-07-01,Social Media
+CUST00958,Male,41,Kolkata,West Bengal,2024-01-23,Paid Search
+CUST00959,Female,26,Lucknow,Uttar Pradesh,2025-09-06,Email
+CUST00960,Male,33,Chennai,Tamil Nadu,2024-10-16,Paid Search
+CUST00961,Female,20,Mumbai,Maharashtra,2024-10-30,Organic Search
+CUST00962,Male,28,Chennai,Tamil Nadu,2025-11-20,Affiliate
+CUST00963,Female,30,Jaipur,Rajasthan,2025-09-25,Affiliate
+CUST00964,Female,33,Delhi,Delhi,2024-02-07,Referral
+CUST00965,Male,37,Lucknow,Uttar Pradesh,2024-09-19,Referral
+CUST00966,Male,46,Pune,Maharashtra,2025-07-01,Paid Search
+CUST00967,Male,40,Kolkata,West Bengal,2025-01-28,Social Media
+CUST00968,Female,42,Hyderabad,Telangana,2024-07-07,Organic Search
+CUST00969,Female,46,Lucknow,Uttar Pradesh,2025-01-18,Organic Search
+CUST00970,Non-Binary,38,Bengaluru,Karnataka,2025-09-24,Email
+CUST00971,Female,33,Delhi,Delhi,2024-06-12,Referral
+CUST00972,Female,42,Chennai,Tamil Nadu,2025-06-28,Organic Search
+CUST00973,Male,43,Chennai,Tamil Nadu,2025-06-20,Organic Search
+CUST00974,Female,39,Chennai,Tamil Nadu,2025-10-08,Email
+CUST00975,Male,20,Mumbai,Maharashtra,2024-08-05,Organic Search
+CUST00976,Female,25,Delhi,Delhi,2024-06-06,Paid Search
+CUST00977,Male,31,Bengaluru,Karnataka,2025-02-03,Organic Search
+CUST00978,Male,40,Pune,Maharashtra,2025-01-22,Organic Search
+CUST00979,Male,33,Hyderabad,Telangana,2024-10-25,Paid Search
+CUST00980,Male,43,Pune,Maharashtra,2025-07-22,Email
+CUST00981,Female,45,Pune,Maharashtra,2025-08-06,Paid Search
+CUST00982,Male,44,Ahmedabad,Gujarat,2024-06-28,Social Media
+CUST00983,Male,44,Pune,Maharashtra,2025-08-03,Referral
+CUST00984,Male,24,Kolkata,West Bengal,2024-06-17,Social Media
+CUST00985,Male,37,Pune,Maharashtra,2024-10-24,Referral
+CUST00986,Male,28,Kolkata,West Bengal,2024-01-20,Referral
+CUST00987,Male,18,Kolkata,West Bengal,2024-09-05,Social Media
+CUST00988,Male,30,Hyderabad,Telangana,2025-11-30,Social Media
+CUST00989,Female,45,Delhi,Delhi,2024-11-19,Affiliate
+CUST00990,Male,37,Ahmedabad,Gujarat,2025-06-02,Referral
+CUST00991,Male,51,Hyderabad,Telangana,2024-03-19,Affiliate
+CUST00992,Female,35,Pune,Maharashtra,2025-04-08,Organic Search
+CUST00993,Male,55,Mumbai,Maharashtra,2024-09-28,Referral
+CUST00994,Male,35,Chennai,Tamil Nadu,2025-06-27,Referral
+CUST00995,Female,33,Pune,Maharashtra,2025-11-08,Paid Search
+CUST00996,Male,21,Kolkata,West Bengal,2025-01-23,Email
+CUST00997,Male,43,Pune,Maharashtra,2024-03-16,Paid Search
+CUST00998,Male,28,Hyderabad,Telangana,2024-12-13,Organic Search
+CUST00999,Female,27,Lucknow,Uttar Pradesh,2024-03-30,Affiliate
+CUST01000,Male,45,Pune,Maharashtra,2024-11-24,Organic Search
+CUST01001,Female,43,Jaipur,Rajasthan,2024-02-14,Paid Search
+CUST01002,Male,43,Ahmedabad,Gujarat,2025-04-12,Paid Search
+CUST01003,Female,30,Pune,Maharashtra,2024-08-14,Email
+CUST01004,Male,33,Jaipur,Rajasthan,2024-05-27,Social Media
+CUST01005,Male,32,Mumbai,Maharashtra,2024-01-13,Referral
+CUST01006,Male,40,Lucknow,Uttar Pradesh,2025-10-10,Affiliate
+CUST01007,Male,47,Jaipur,Rajasthan,2025-09-03,Social Media
+CUST01008,Male,36,Pune,Maharashtra,2025-08-15,Email
+CUST01009,Male,51,Ahmedabad,Gujarat,2024-02-12,Affiliate
+CUST01010,Female,41,Pune,Maharashtra,2024-09-12,Paid Search
+CUST01011,Male,31,Delhi,Delhi,2025-12-10,Email
+CUST01012,Male,40,Ahmedabad,Gujarat,2025-02-26,Social Media
+CUST01013,Non-Binary,48,Delhi,Delhi,2024-04-03,Organic Search
+CUST01014,Non-Binary,51,Hyderabad,Telangana,2024-04-12,Paid Search
+CUST01015,Male,44,Pune,Maharashtra,2024-07-11,Social Media
+CUST01016,Male,33,Jaipur,Rajasthan,2025-12-10,Organic Search
+CUST01017,Male,31,Hyderabad,Telangana,2024-05-03,Social Media
+CUST01018,Female,38,Chennai,Tamil Nadu,2025-10-21,Paid Search
+CUST01019,Male,48,Bengaluru,Karnataka,2025-05-09,Social Media
+CUST01020,Male,37,Mumbai,Maharashtra,2025-11-03,Organic Search
+CUST01021,Male,37,Bengaluru,Karnataka,2025-08-25,Affiliate
+CUST01022,Male,33,Bengaluru,Karnataka,2024-08-30,Paid Search
+CUST01023,Female,30,Jaipur,Rajasthan,2025-08-27,Organic Search
+CUST01024,Female,32,Jaipur,Rajasthan,2024-05-03,Paid Search
+CUST01025,Male,34,Jaipur,Rajasthan,2024-07-31,Social Media
+CUST01026,Female,48,Bengaluru,Karnataka,2024-06-03,Social Media
+CUST01027,Female,31,Bengaluru,Karnataka,2024-04-07,Social Media
+CUST01028,Female,33,Delhi,Delhi,2024-03-06,Organic Search
+CUST01029,Male,25,Pune,Maharashtra,2024-05-16,Email
+CUST01030,Male,39,Hyderabad,Telangana,2024-03-28,Social Media
+CUST01031,Female,45,Chennai,Tamil Nadu,2024-10-04,Organic Search
+CUST01032,Female,48,Mumbai,Maharashtra,2024-02-22,Referral
+CUST01033,Male,35,Ahmedabad,Gujarat,2024-02-14,Referral
+CUST01034,Female,38,Hyderabad,Telangana,2025-12-23,Social Media
+CUST01035,Male,32,Bengaluru,Karnataka,2024-03-05,Paid Search
+CUST01036,Male,38,Ahmedabad,Gujarat,2024-02-24,Paid Search
+CUST01037,Female,36,Lucknow,Uttar Pradesh,2024-01-22,Social Media
+CUST01038,Male,34,Bengaluru,Karnataka,2024-04-06,Organic Search
+CUST01039,Female,34,Chennai,Tamil Nadu,2025-01-20,Paid Search
+CUST01040,Female,37,Jaipur,Rajasthan,2025-08-26,Email
+CUST01041,Male,30,Ahmedabad,Gujarat,2025-06-20,Referral
+CUST01042,Male,31,Jaipur,Rajasthan,2025-02-27,Paid Search
+CUST01043,Male,48,Chennai,Tamil Nadu,2024-03-03,Organic Search
+CUST01044,Female,57,Hyderabad,Telangana,2025-07-19,Referral
+CUST01045,Female,22,Ahmedabad,Gujarat,2024-01-28,Paid Search
+CUST01046,Male,22,Mumbai,Maharashtra,2025-04-05,Organic Search
+CUST01047,Male,24,Delhi,Delhi,2024-10-25,Organic Search
+CUST01048,Non-Binary,32,Kolkata,West Bengal,2025-10-05,Referral
+CUST01049,Female,41,Kolkata,West Bengal,2024-08-12,Social Media
+CUST01050,Male,38,Mumbai,Maharashtra,2025-04-11,Organic Search
+CUST01051,Male,35,Pune,Maharashtra,2024-11-17,Organic Search
+CUST01052,Male,38,Hyderabad,Telangana,2025-01-16,Social Media
+CUST01053,Female,27,Pune,Maharashtra,2025-11-16,Social Media
+CUST01054,Male,31,Lucknow,Uttar Pradesh,2025-06-04,Referral
+CUST01055,Female,33,Bengaluru,Karnataka,2024-10-29,Organic Search
+CUST01056,Male,19,Lucknow,Uttar Pradesh,2024-11-22,Referral
+CUST01057,Male,23,Chennai,Tamil Nadu,2025-05-29,Email
+CUST01058,Male,23,Ahmedabad,Gujarat,2024-09-09,Social Media
+CUST01059,Male,40,Chennai,Tamil Nadu,2024-05-02,Organic Search
+CUST01060,Male,35,Hyderabad,Telangana,2024-12-07,Referral
+CUST01061,Male,38,Ahmedabad,Gujarat,2024-02-19,Paid Search
+CUST01062,Male,18,Kolkata,West Bengal,2024-05-03,Organic Search
+CUST01063,Male,20,Mumbai,Maharashtra,2024-11-03,Paid Search
+CUST01064,Female,39,Ahmedabad,Gujarat,2025-08-04,Email
+CUST01065,Non-Binary,18,Ahmedabad,Gujarat,2025-07-24,Paid Search
+CUST01066,Male,44,Hyderabad,Telangana,2024-07-09,Affiliate
+CUST01067,Male,18,Lucknow,Uttar Pradesh,2024-11-04,Social Media
+CUST01068,Male,41,Kolkata,West Bengal,2024-04-22,Social Media
+CUST01069,Male,25,Hyderabad,Telangana,2025-07-05,Organic Search
+CUST01070,Female,42,Bengaluru,Karnataka,2024-06-28,Social Media
+CUST01071,Male,62,Kolkata,West Bengal,2025-08-06,Organic Search
+CUST01072,Female,18,Delhi,Delhi,2025-09-06,Social Media
+CUST01073,Female,39,Ahmedabad,Gujarat,2025-05-18,Paid Search
+CUST01074,Female,18,Pune,Maharashtra,2024-08-29,Paid Search
+CUST01075,Female,37,Chennai,Tamil Nadu,2025-11-26,Social Media
+CUST01076,Female,31,Mumbai,Maharashtra,2025-05-15,Organic Search
+CUST01077,Male,34,Ahmedabad,Gujarat,2025-04-16,Paid Search
+CUST01078,Female,25,Mumbai,Maharashtra,2025-09-17,Email
+CUST01079,Male,40,Chennai,Tamil Nadu,2025-10-05,Organic Search
+CUST01080,Female,20,Jaipur,Rajasthan,2024-02-26,Paid Search
+CUST01081,Male,44,Lucknow,Uttar Pradesh,2025-10-05,Paid Search
+CUST01082,Male,29,Lucknow,Uttar Pradesh,2025-07-12,Paid Search
+CUST01083,Female,20,Lucknow,Uttar Pradesh,2024-05-30,Referral
+CUST01084,Male,47,Pune,Maharashtra,2024-08-12,Organic Search
+CUST01085,Male,32,Delhi,Delhi,2025-07-03,Social Media
+CUST01086,Male,50,Jaipur,Rajasthan,2024-06-07,Social Media
+CUST01087,Female,44,Jaipur,Rajasthan,2024-11-26,Paid Search
+CUST01088,Male,26,Lucknow,Uttar Pradesh,2025-05-17,Email
+CUST01089,Male,32,Kolkata,West Bengal,2025-04-19,Email
+CUST01090,Female,34,Mumbai,Maharashtra,2025-10-26,Organic Search
+CUST01091,Male,47,Pune,Maharashtra,2024-03-22,Paid Search
+CUST01092,Female,37,Chennai,Tamil Nadu,2024-08-03,Organic Search
+CUST01093,Male,35,Jaipur,Rajasthan,2025-12-19,Organic Search
+CUST01094,Female,31,Hyderabad,Telangana,2025-02-19,Social Media
+CUST01095,Female,33,Hyderabad,Telangana,2024-06-30,Social Media
+CUST01096,Non-Binary,45,Bengaluru,Karnataka,2024-07-30,Paid Search
+CUST01097,Male,33,Jaipur,Rajasthan,2024-09-04,Paid Search
+CUST01098,Male,29,Ahmedabad,Gujarat,2025-02-08,Paid Search
+CUST01099,Male,28,Bengaluru,Karnataka,2024-07-26,Email
+CUST01100,Female,28,Chennai,Tamil Nadu,2025-03-29,Email
+CUST01101,Female,20,Chennai,Tamil Nadu,2024-11-21,Organic Search
+CUST01102,Female,26,Chennai,Tamil Nadu,2025-03-21,Social Media
+CUST01103,Male,46,Lucknow,Uttar Pradesh,2024-04-23,Social Media
+CUST01104,Female,31,Mumbai,Maharashtra,2025-03-31,Referral
+CUST01105,Male,39,Hyderabad,Telangana,2025-11-06,Social Media
+CUST01106,Female,18,Mumbai,Maharashtra,2024-04-08,Email
+CUST01107,Female,38,Delhi,Delhi,2024-08-27,Organic Search
+CUST01108,Female,32,Lucknow,Uttar Pradesh,2025-05-21,Paid Search
+CUST01109,Female,29,Lucknow,Uttar Pradesh,2025-03-26,Email
+CUST01110,Female,35,Bengaluru,Karnataka,2025-05-07,Organic Search
+CUST01111,Male,29,Kolkata,West Bengal,2025-02-12,Organic Search
+CUST01112,Female,18,Delhi,Delhi,2025-05-13,Referral
+CUST01113,Male,41,Mumbai,Maharashtra,2025-03-20,Referral
+CUST01114,Male,35,Delhi,Delhi,2024-02-24,Referral
+CUST01115,Male,30,Mumbai,Maharashtra,2025-07-02,Referral
+CUST01116,Male,24,Chennai,Tamil Nadu,2024-11-22,Referral
+CUST01117,Female,20,Lucknow,Uttar Pradesh,2024-02-07,Organic Search
+CUST01118,Female,35,Pune,Maharashtra,2024-10-25,Social Media
+CUST01119,Female,48,Ahmedabad,Gujarat,2024-11-13,Referral
+CUST01120,Non-Binary,35,Chennai,Tamil Nadu,2024-03-04,Affiliate
+CUST01121,Male,21,Bengaluru,Karnataka,2025-12-28,Organic Search
+CUST01122,Female,35,Bengaluru,Karnataka,2024-06-11,Organic Search
+CUST01123,Female,33,Delhi,Delhi,2024-08-29,Referral
+CUST01124,Male,41,Delhi,Delhi,2024-11-17,Paid Search
+CUST01125,Male,38,Jaipur,Rajasthan,2025-08-30,Organic Search
+CUST01126,Male,18,Jaipur,Rajasthan,2025-06-26,Affiliate
+CUST01127,Male,38,Jaipur,Rajasthan,2025-07-16,Social Media
+CUST01128,Male,24,Kolkata,West Bengal,2024-06-22,Paid Search
+CUST01129,Male,20,Pune,Maharashtra,2025-09-09,Organic Search
+CUST01130,Female,31,Kolkata,West Bengal,2025-08-28,Organic Search
+CUST01131,Female,37,Chennai,Tamil Nadu,2024-12-04,Affiliate
+CUST01132,Non-Binary,18,Kolkata,West Bengal,2025-02-02,Social Media
+CUST01133,Male,39,Ahmedabad,Gujarat,2024-01-28,Organic Search
+CUST01134,Female,40,Ahmedabad,Gujarat,2025-07-09,Paid Search
+CUST01135,Male,33,Kolkata,West Bengal,2025-12-02,Organic Search
+CUST01136,Female,25,Bengaluru,Karnataka,2024-12-10,Organic Search
+CUST01137,Male,24,Ahmedabad,Gujarat,2025-01-29,Paid Search
+CUST01138,Female,42,Hyderabad,Telangana,2024-12-30,Social Media
+CUST01139,Male,19,Ahmedabad,Gujarat,2024-03-01,Organic Search
+CUST01140,Male,43,Pune,Maharashtra,2025-03-28,Paid Search
+CUST01141,Female,32,Jaipur,Rajasthan,2025-06-10,Social Media
+CUST01142,Female,32,Hyderabad,Telangana,2025-11-08,Paid Search
+CUST01143,Male,18,Lucknow,Uttar Pradesh,2025-11-09,Organic Search
+CUST01144,Female,32,Jaipur,Rajasthan,2024-12-25,Organic Search
+CUST01145,Female,39,Hyderabad,Telangana,2025-12-01,Organic Search
+CUST01146,Male,21,Chennai,Tamil Nadu,2025-01-20,Paid Search
+CUST01147,Female,37,Pune,Maharashtra,2025-04-13,Referral
+CUST01148,Female,34,Ahmedabad,Gujarat,2025-03-15,Organic Search
+CUST01149,Female,27,Kolkata,West Bengal,2025-12-30,Referral
+CUST01150,Male,41,Jaipur,Rajasthan,2025-06-22,Referral
+CUST01151,Female,18,Hyderabad,Telangana,2024-03-28,Organic Search
+CUST01152,Female,36,Pune,Maharashtra,2024-02-22,Organic Search
+CUST01153,Female,48,Chennai,Tamil Nadu,2024-10-26,Organic Search
+CUST01154,Female,46,Lucknow,Uttar Pradesh,2025-01-11,Organic Search
+CUST01155,Female,37,Hyderabad,Telangana,2025-05-03,Social Media
+CUST01156,Female,30,Pune,Maharashtra,2024-12-17,Organic Search
+CUST01157,Female,27,Mumbai,Maharashtra,2025-01-10,Affiliate
+CUST01158,Female,30,Jaipur,Rajasthan,2025-11-03,Social Media
+CUST01159,Male,38,Hyderabad,Telangana,2024-09-01,Referral
+CUST01160,Female,26,Hyderabad,Telangana,2024-12-26,Referral
+CUST01161,Female,40,Pune,Maharashtra,2025-02-10,Social Media
+CUST01162,Male,52,Chennai,Tamil Nadu,2024-12-07,Email
+CUST01163,Male,32,Jaipur,Rajasthan,2025-12-07,Email
+CUST01164,Male,21,Pune,Maharashtra,2025-12-03,Paid Search
+CUST01165,Female,21,Pune,Maharashtra,2025-01-09,Organic Search
+CUST01166,Female,40,Mumbai,Maharashtra,2024-11-24,Paid Search
+CUST01167,Female,32,Bengaluru,Karnataka,2025-03-05,Organic Search
+CUST01168,Female,41,Hyderabad,Telangana,2024-05-12,Social Media
+CUST01169,Female,28,Lucknow,Uttar Pradesh,2024-11-06,Paid Search
+CUST01170,Male,40,Lucknow,Uttar Pradesh,2024-06-07,Social Media
+CUST01171,Female,32,Kolkata,West Bengal,2024-04-15,Referral
+CUST01172,Male,26,Kolkata,West Bengal,2024-03-10,Paid Search
+CUST01173,Female,29,Hyderabad,Telangana,2025-03-04,Social Media
+CUST01174,Female,22,Mumbai,Maharashtra,2024-01-01,Paid Search
+CUST01175,Male,51,Bengaluru,Karnataka,2025-04-16,Referral
+CUST01176,Male,32,Hyderabad,Telangana,2024-11-11,Social Media
+CUST01177,Female,39,Hyderabad,Telangana,2024-09-24,Organic Search
+CUST01178,Male,28,Mumbai,Maharashtra,2025-07-15,Referral
+CUST01179,Female,24,Delhi,Delhi,2025-01-28,Organic Search
+CUST01180,Female,31,Bengaluru,Karnataka,2025-06-19,Referral
+CUST01181,Male,43,Kolkata,West Bengal,2025-06-01,Social Media
+CUST01182,Female,28,Lucknow,Uttar Pradesh,2024-01-24,Paid Search
+CUST01183,Female,25,Kolkata,West Bengal,2024-06-06,Referral
+CUST01184,Male,34,Chennai,Tamil Nadu,2025-02-20,Affiliate
+CUST01185,Female,37,Chennai,Tamil Nadu,2025-12-13,Referral
+CUST01186,Female,48,Hyderabad,Telangana,2024-04-22,Social Media
+CUST01187,Female,36,Mumbai,Maharashtra,2024-03-18,Referral
+CUST01188,Male,39,Pune,Maharashtra,2025-11-17,Paid Search
+CUST01189,Male,39,Pune,Maharashtra,2025-12-06,Referral
+CUST01190,Female,23,Bengaluru,Karnataka,2024-05-02,Affiliate
+CUST01191,Female,24,Chennai,Tamil Nadu,2024-10-20,Organic Search
+CUST01192,Male,23,Delhi,Delhi,2025-04-02,Organic Search
+CUST01193,Female,21,Mumbai,Maharashtra,2024-05-22,Paid Search
+CUST01194,Male,40,Ahmedabad,Gujarat,2024-08-26,Organic Search
+CUST01195,Male,36,Pune,Maharashtra,2024-10-15,Paid Search
+CUST01196,Female,34,Kolkata,West Bengal,2025-04-13,Organic Search
+CUST01197,Female,18,Ahmedabad,Gujarat,2024-08-12,Social Media
+CUST01198,Female,51,Lucknow,Uttar Pradesh,2024-10-27,Organic Search
+CUST01199,Female,25,Jaipur,Rajasthan,2024-07-30,Paid Search
+CUST01200,Female,51,Kolkata,West Bengal,2025-07-08,Referral
+CUST01201,Male,20,Jaipur,Rajasthan,2024-04-21,Paid Search
+CUST01202,Female,26,Chennai,Tamil Nadu,2024-06-17,Paid Search
+CUST01203,Male,18,Lucknow,Uttar Pradesh,2024-07-01,Affiliate
+CUST01204,Male,36,Ahmedabad,Gujarat,2025-10-23,Email
+CUST01205,Female,23,Kolkata,West Bengal,2025-11-20,Social Media
+CUST01206,Female,23,Lucknow,Uttar Pradesh,2024-12-31,Organic Search
+CUST01207,Female,21,Pune,Maharashtra,2024-04-24,Organic Search
+CUST01208,Male,40,Ahmedabad,Gujarat,2025-07-05,Email
+CUST01209,Female,39,Delhi,Delhi,2024-12-25,Referral
+CUST01210,Male,49,Lucknow,Uttar Pradesh,2025-09-12,Referral
+CUST01211,Male,27,Kolkata,West Bengal,2024-09-19,Referral
+CUST01212,Male,35,Ahmedabad,Gujarat,2025-12-30,Organic Search
+CUST01213,Non-Binary,21,Chennai,Tamil Nadu,2025-08-12,Social Media
+CUST01214,Male,30,Jaipur,Rajasthan,2024-06-12,Affiliate
+CUST01215,Male,28,Bengaluru,Karnataka,2025-06-13,Affiliate
+CUST01216,Male,37,Mumbai,Maharashtra,2024-07-28,Organic Search
+CUST01217,Male,42,Pune,Maharashtra,2024-09-12,Social Media
+CUST01218,Male,42,Ahmedabad,Gujarat,2024-07-01,Organic Search
+CUST01219,Male,25,Jaipur,Rajasthan,2025-05-13,Email
+CUST01220,Male,42,Chennai,Tamil Nadu,2024-07-10,Paid Search
+CUST01221,Male,33,Kolkata,West Bengal,2025-04-11,Referral
+CUST01222,Male,30,Pune,Maharashtra,2025-03-01,Organic Search
+CUST01223,Male,27,Lucknow,Uttar Pradesh,2025-07-02,Social Media
+CUST01224,Female,28,Kolkata,West Bengal,2025-12-26,Social Media
+CUST01225,Male,49,Chennai,Tamil Nadu,2024-01-07,Paid Search
+CUST01226,Male,36,Lucknow,Uttar Pradesh,2025-12-23,Affiliate
+CUST01227,Non-Binary,35,Mumbai,Maharashtra,2024-03-20,Email
+CUST01228,Female,31,Lucknow,Uttar Pradesh,2025-01-19,Affiliate
+CUST01229,Male,55,Mumbai,Maharashtra,2024-09-05,Paid Search
+CUST01230,Male,45,Delhi,Delhi,2025-04-11,Referral
+CUST01231,Male,27,Jaipur,Rajasthan,2025-06-10,Social Media
+CUST01232,Male,31,Ahmedabad,Gujarat,2025-09-19,Social Media
+CUST01233,Male,31,Lucknow,Uttar Pradesh,2024-10-20,Social Media
+CUST01234,Male,34,Ahmedabad,Gujarat,2025-11-12,Social Media
+CUST01235,Female,27,Kolkata,West Bengal,2024-08-23,Organic Search
+CUST01236,Non-Binary,37,Hyderabad,Telangana,2024-05-28,Paid Search
+CUST01237,Female,46,Bengaluru,Karnataka,2024-10-03,Organic Search
+CUST01238,Male,21,Mumbai,Maharashtra,2025-01-20,Paid Search
+CUST01239,Male,23,Delhi,Delhi,2025-05-02,Organic Search
+CUST01240,Female,29,Bengaluru,Karnataka,2025-08-30,Organic Search
+CUST01241,Female,29,Pune,Maharashtra,2024-06-13,Referral
+CUST01242,Female,51,Ahmedabad,Gujarat,2024-08-09,Social Media
+CUST01243,Male,42,Lucknow,Uttar Pradesh,2025-11-16,Organic Search
+CUST01244,Male,41,Chennai,Tamil Nadu,2024-11-17,Referral
+CUST01245,Female,31,Jaipur,Rajasthan,2024-06-25,Email
+CUST01246,Male,30,Lucknow,Uttar Pradesh,2025-12-20,Email
+CUST01247,Female,20,Jaipur,Rajasthan,2024-11-23,Affiliate
+CUST01248,Male,40,Chennai,Tamil Nadu,2025-12-20,Email
+CUST01249,Female,37,Hyderabad,Telangana,2025-11-02,Social Media
+CUST01250,Female,45,Lucknow,Uttar Pradesh,2025-10-23,Email
+CUST01251,Female,31,Delhi,Delhi,2025-02-28,Email
+CUST01252,Male,32,Chennai,Tamil Nadu,2025-08-05,Paid Search
+CUST01253,Female,35,Bengaluru,Karnataka,2025-12-02,Affiliate
+CUST01254,Male,41,Ahmedabad,Gujarat,2024-07-15,Affiliate
+CUST01255,Female,20,Kolkata,West Bengal,2024-01-28,Referral
+CUST01256,Female,40,Bengaluru,Karnataka,2024-08-22,Email
+CUST01257,Female,33,Delhi,Delhi,2025-04-09,Paid Search
+CUST01258,Female,23,Pune,Maharashtra,2025-02-03,Paid Search
+CUST01259,Male,18,Pune,Maharashtra,2024-02-28,Social Media
+CUST01260,Female,32,Jaipur,Rajasthan,2025-02-13,Referral
+CUST01261,Non-Binary,46,Delhi,Delhi,2024-05-07,Email
+CUST01262,Female,48,Lucknow,Uttar Pradesh,2025-01-04,Email
+CUST01263,Female,36,Chennai,Tamil Nadu,2025-02-24,Referral
+CUST01264,Female,51,Jaipur,Rajasthan,2025-04-09,Email
+CUST01265,Female,33,Delhi,Delhi,2024-10-28,Organic Search
+CUST01266,Male,42,Bengaluru,Karnataka,2024-10-25,Email
+CUST01267,Male,29,Bengaluru,Karnataka,2025-05-10,Organic Search
+CUST01268,Female,28,Hyderabad,Telangana,2025-06-30,Social Media
+CUST01269,Male,27,Lucknow,Uttar Pradesh,2025-08-12,Organic Search
+CUST01270,Male,18,Bengaluru,Karnataka,2024-08-31,Social Media
+CUST01271,Male,45,Hyderabad,Telangana,2024-11-05,Paid Search
+CUST01272,Non-Binary,27,Mumbai,Maharashtra,2024-08-29,Organic Search
+CUST01273,Male,26,Lucknow,Uttar Pradesh,2025-01-20,Social Media
+CUST01274,Male,22,Kolkata,West Bengal,2024-04-02,Referral
+CUST01275,Male,31,Ahmedabad,Gujarat,2024-11-09,Organic Search
+CUST01276,Male,49,Ahmedabad,Gujarat,2024-05-17,Referral
+CUST01277,Male,52,Kolkata,West Bengal,2025-01-23,Organic Search
+CUST01278,Female,18,Ahmedabad,Gujarat,2025-09-12,Organic Search
+CUST01279,Male,30,Bengaluru,Karnataka,2025-12-20,Organic Search
+CUST01280,Non-Binary,24,Jaipur,Rajasthan,2024-11-21,Social Media
+CUST01281,Female,42,Ahmedabad,Gujarat,2024-02-11,Referral
+CUST01282,Male,36,Ahmedabad,Gujarat,2024-06-15,Social Media
+CUST01283,Male,27,Hyderabad,Telangana,2024-03-17,Affiliate
+CUST01284,Female,34,Jaipur,Rajasthan,2025-07-08,Social Media
+CUST01285,Male,29,Hyderabad,Telangana,2025-12-19,Affiliate
+CUST01286,Male,48,Bengaluru,Karnataka,2025-02-08,Email
+CUST01287,Non-Binary,38,Lucknow,Uttar Pradesh,2024-05-09,Paid Search
+CUST01288,Female,39,Delhi,Delhi,2024-01-16,Organic Search
+CUST01289,Female,18,Mumbai,Maharashtra,2025-12-13,Organic Search
+CUST01290,Male,32,Kolkata,West Bengal,2024-08-18,Social Media
+CUST01291,Female,52,Delhi,Delhi,2024-03-22,Social Media
+CUST01292,Female,45,Jaipur,Rajasthan,2024-05-09,Organic Search
+CUST01293,Female,18,Chennai,Tamil Nadu,2024-07-05,Email
+CUST01294,Female,30,Bengaluru,Karnataka,2025-04-23,Email
+CUST01295,Male,22,Lucknow,Uttar Pradesh,2025-10-13,Paid Search
+CUST01296,Male,48,Pune,Maharashtra,2024-07-19,Organic Search
+CUST01297,Male,35,Delhi,Delhi,2025-05-16,Organic Search
+CUST01298,Male,26,Kolkata,West Bengal,2024-02-17,Paid Search
+CUST01299,Female,33,Pune,Maharashtra,2024-01-08,Affiliate
+CUST01300,Female,18,Bengaluru,Karnataka,2024-02-10,Social Media
+CUST01301,Female,23,Ahmedabad,Gujarat,2025-11-04,Organic Search
+CUST01302,Female,33,Chennai,Tamil Nadu,2025-02-28,Social Media
+CUST01303,Female,41,Kolkata,West Bengal,2025-08-10,Organic Search
+CUST01304,Female,18,Jaipur,Rajasthan,2024-01-16,Paid Search
+CUST01305,Female,30,Kolkata,West Bengal,2024-01-17,Paid Search
+CUST01306,Female,42,Kolkata,West Bengal,2025-09-11,Social Media
+CUST01307,Male,20,Delhi,Delhi,2024-03-15,Social Media
+CUST01308,Male,35,Delhi,Delhi,2024-04-23,Email
+CUST01309,Male,34,Chennai,Tamil Nadu,2025-01-13,Organic Search
+CUST01310,Male,48,Jaipur,Rajasthan,2025-03-18,Referral
+CUST01311,Male,31,Pune,Maharashtra,2024-06-16,Organic Search
+CUST01312,Female,31,Hyderabad,Telangana,2024-11-20,Paid Search
+CUST01313,Male,41,Ahmedabad,Gujarat,2025-05-07,Email
+CUST01314,Female,21,Jaipur,Rajasthan,2024-11-19,Referral
+CUST01315,Female,31,Lucknow,Uttar Pradesh,2024-10-06,Organic Search
+CUST01316,Female,29,Delhi,Delhi,2024-02-22,Social Media
+CUST01317,Female,32,Ahmedabad,Gujarat,2024-11-25,Referral
+CUST01318,Female,41,Pune,Maharashtra,2025-08-09,Email
+CUST01319,Male,38,Chennai,Tamil Nadu,2025-04-02,Social Media
+CUST01320,Male,26,Hyderabad,Telangana,2025-10-13,Organic Search
+CUST01321,Male,34,Mumbai,Maharashtra,2024-04-02,Social Media
+CUST01322,Male,46,Delhi,Delhi,2024-01-09,Organic Search
+CUST01323,Male,26,Pune,Maharashtra,2025-02-04,Organic Search
+CUST01324,Female,34,Jaipur,Rajasthan,2024-05-10,Social Media
+CUST01325,Male,31,Jaipur,Rajasthan,2025-03-09,Referral
+CUST01326,Male,32,Mumbai,Maharashtra,2025-10-21,Organic Search
+CUST01327,Female,18,Kolkata,West Bengal,2024-09-03,Referral
+CUST01328,Female,46,Bengaluru,Karnataka,2025-02-05,Referral
+CUST01329,Male,26,Kolkata,West Bengal,2025-05-12,Referral
+CUST01330,Male,42,Hyderabad,Telangana,2024-04-19,Organic Search
+CUST01331,Male,27,Chennai,Tamil Nadu,2025-10-17,Paid Search
+CUST01332,Male,27,Ahmedabad,Gujarat,2024-05-28,Organic Search
+CUST01333,Female,44,Chennai,Tamil Nadu,2025-08-13,Organic Search
+CUST01334,Male,42,Jaipur,Rajasthan,2025-04-26,Paid Search
+CUST01335,Female,35,Pune,Maharashtra,2024-04-12,Paid Search
+CUST01336,Female,40,Lucknow,Uttar Pradesh,2025-06-13,Organic Search
+CUST01337,Male,30,Kolkata,West Bengal,2024-05-23,Organic Search
+CUST01338,Female,33,Delhi,Delhi,2025-03-13,Email
+CUST01339,Male,27,Ahmedabad,Gujarat,2025-12-01,Referral
+CUST01340,Female,41,Chennai,Tamil Nadu,2025-11-26,Paid Search
+CUST01341,Male,27,Pune,Maharashtra,2025-09-28,Email
+CUST01342,Male,46,Mumbai,Maharashtra,2024-12-26,Organic Search
+CUST01343,Male,30,Mumbai,Maharashtra,2025-02-12,Paid Search
+CUST01344,Male,33,Pune,Maharashtra,2024-08-07,Affiliate
+CUST01345,Male,40,Mumbai,Maharashtra,2025-11-03,Social Media
+CUST01346,Male,33,Lucknow,Uttar Pradesh,2024-12-14,Organic Search
+CUST01347,Male,30,Jaipur,Rajasthan,2025-07-17,Paid Search
+CUST01348,Male,33,Ahmedabad,Gujarat,2024-09-19,Social Media
+CUST01349,Female,41,Ahmedabad,Gujarat,2025-06-24,Social Media
+CUST01350,Female,27,Pune,Maharashtra,2024-06-12,Paid Search
+CUST01351,Female,32,Bengaluru,Karnataka,2025-06-19,Paid Search
+CUST01352,Female,33,Hyderabad,Telangana,2024-02-03,Paid Search
+CUST01353,Female,41,Chennai,Tamil Nadu,2024-03-17,Social Media
+CUST01354,Female,32,Lucknow,Uttar Pradesh,2024-09-14,Organic Search
+CUST01355,Male,49,Delhi,Delhi,2024-12-17,Affiliate
+CUST01356,Female,32,Chennai,Tamil Nadu,2025-06-03,Referral
+CUST01357,Male,31,Hyderabad,Telangana,2024-09-19,Paid Search
+CUST01358,Female,31,Mumbai,Maharashtra,2024-01-14,Referral
+CUST01359,Male,21,Mumbai,Maharashtra,2024-08-25,Organic Search
+CUST01360,Female,24,Hyderabad,Telangana,2024-11-16,Paid Search
+CUST01361,Female,28,Bengaluru,Karnataka,2025-01-31,Social Media
+CUST01362,Female,43,Bengaluru,Karnataka,2025-04-15,Social Media
+CUST01363,Male,33,Hyderabad,Telangana,2024-06-29,Referral
+CUST01364,Female,29,Delhi,Delhi,2025-03-21,Email
+CUST01365,Male,44,Pune,Maharashtra,2025-04-06,Paid Search
+CUST01366,Female,47,Bengaluru,Karnataka,2025-07-20,Paid Search
+CUST01367,Male,44,Hyderabad,Telangana,2025-01-16,Social Media
+CUST01368,Female,25,Chennai,Tamil Nadu,2025-08-14,Paid Search
+CUST01369,Male,29,Lucknow,Uttar Pradesh,2024-06-10,Organic Search
+CUST01370,Female,49,Kolkata,West Bengal,2025-06-03,Email
+CUST01371,Female,35,Jaipur,Rajasthan,2024-02-03,Affiliate
+CUST01372,Female,31,Hyderabad,Telangana,2024-03-16,Email
+CUST01373,Female,39,Chennai,Tamil Nadu,2025-09-23,Organic Search
+CUST01374,Female,42,Chennai,Tamil Nadu,2024-12-12,Organic Search
+CUST01375,Non-Binary,28,Jaipur,Rajasthan,2025-03-29,Paid Search
+CUST01376,Female,35,Lucknow,Uttar Pradesh,2025-03-16,Email
+CUST01377,Female,41,Lucknow,Uttar Pradesh,2025-05-22,Organic Search
+CUST01378,Male,23,Ahmedabad,Gujarat,2024-06-28,Organic Search
+CUST01379,Female,33,Pune,Maharashtra,2024-05-10,Organic Search
+CUST01380,Female,23,Pune,Maharashtra,2024-02-01,Referral
+CUST01381,Male,24,Lucknow,Uttar Pradesh,2025-09-23,Referral
+CUST01382,Male,28,Delhi,Delhi,2024-06-12,Referral
+CUST01383,Male,37,Hyderabad,Telangana,2025-02-23,Organic Search
+CUST01384,Female,30,Jaipur,Rajasthan,2024-11-28,Referral
+CUST01385,Non-Binary,27,Hyderabad,Telangana,2024-04-28,Social Media
+CUST01386,Female,33,Delhi,Delhi,2024-10-29,Organic Search
+CUST01387,Non-Binary,23,Pune,Maharashtra,2024-03-01,Paid Search
+CUST01388,Male,37,Hyderabad,Telangana,2024-05-08,Social Media
+CUST01389,Male,43,Jaipur,Rajasthan,2024-04-11,Paid Search
+CUST01390,Female,32,Lucknow,Uttar Pradesh,2025-08-24,Email
+CUST01391,Female,31,Hyderabad,Telangana,2025-02-18,Social Media
+CUST01392,Male,36,Pune,Maharashtra,2025-11-06,Paid Search
+CUST01393,Male,18,Lucknow,Uttar Pradesh,2024-11-14,Referral
+CUST01394,Male,38,Ahmedabad,Gujarat,2024-05-26,Social Media
+CUST01395,Male,61,Delhi,Delhi,2025-03-20,Organic Search
+CUST01396,Male,32,Pune,Maharashtra,2025-11-09,Social Media
+CUST01397,Female,32,Kolkata,West Bengal,2025-01-23,Organic Search
+CUST01398,Female,40,Kolkata,West Bengal,2024-01-14,Paid Search
+CUST01399,Female,48,Bengaluru,Karnataka,2024-08-09,Referral
+CUST01400,Female,42,Delhi,Delhi,2025-11-06,Social Media
+CUST01401,Female,18,Jaipur,Rajasthan,2025-01-13,Paid Search
+CUST01402,Male,38,Delhi,Delhi,2025-11-25,Organic Search
+CUST01403,Male,56,Delhi,Delhi,2025-01-06,Social Media
+CUST01404,Male,39,Hyderabad,Telangana,2024-01-09,Paid Search
+CUST01405,Female,23,Mumbai,Maharashtra,2025-09-29,Email
+CUST01406,Male,36,Mumbai,Maharashtra,2025-07-11,Social Media
+CUST01407,Male,21,Hyderabad,Telangana,2025-06-06,Affiliate
+CUST01408,Male,44,Jaipur,Rajasthan,2025-12-09,Paid Search
+CUST01409,Male,24,Bengaluru,Karnataka,2024-05-23,Affiliate
+CUST01410,Male,34,Delhi,Delhi,2025-10-23,Organic Search
+CUST01411,Male,25,Bengaluru,Karnataka,2024-06-18,Paid Search
+CUST01412,Male,28,Pune,Maharashtra,2025-12-09,Organic Search
+CUST01413,Male,46,Delhi,Delhi,2024-05-19,Organic Search
+CUST01414,Female,34,Ahmedabad,Gujarat,2025-02-05,Email
+CUST01415,Female,28,Pune,Maharashtra,2025-07-30,Referral
+CUST01416,Female,23,Ahmedabad,Gujarat,2024-02-27,Social Media
+CUST01417,Male,18,Kolkata,West Bengal,2024-02-18,Social Media
+CUST01418,Male,22,Chennai,Tamil Nadu,2025-09-12,Social Media
+CUST01419,Male,34,Jaipur,Rajasthan,2024-02-14,Social Media
+CUST01420,Female,42,Chennai,Tamil Nadu,2025-03-24,Affiliate
+CUST01421,Female,28,Lucknow,Uttar Pradesh,2025-11-15,Social Media
+CUST01422,Male,47,Lucknow,Uttar Pradesh,2025-03-24,Referral
+CUST01423,Female,27,Pune,Maharashtra,2024-12-17,Paid Search
+CUST01424,Male,31,Kolkata,West Bengal,2024-10-31,Email
+CUST01425,Female,23,Delhi,Delhi,2025-04-10,Organic Search
+CUST01426,Male,42,Jaipur,Rajasthan,2025-02-21,Paid Search
+CUST01427,Male,52,Kolkata,West Bengal,2025-01-01,Email
+CUST01428,Male,18,Lucknow,Uttar Pradesh,2024-04-22,Organic Search
+CUST01429,Female,30,Delhi,Delhi,2025-04-28,Organic Search
+CUST01430,Male,44,Ahmedabad,Gujarat,2025-06-24,Paid Search
+CUST01431,Male,20,Chennai,Tamil Nadu,2025-06-01,Paid Search
+CUST01432,Male,38,Mumbai,Maharashtra,2024-02-24,Email
+CUST01433,Male,44,Mumbai,Maharashtra,2025-05-28,Affiliate
+CUST01434,Female,34,Pune,Maharashtra,2025-06-16,Social Media
+CUST01435,Male,38,Hyderabad,Telangana,2024-05-13,Email
+CUST01436,Female,49,Mumbai,Maharashtra,2025-09-11,Social Media
+CUST01437,Female,51,Chennai,Tamil Nadu,2025-01-17,Email
+CUST01438,Male,32,Kolkata,West Bengal,2024-12-10,Organic Search
+CUST01439,Male,28,Hyderabad,Telangana,2025-06-11,Social Media
+CUST01440,Female,25,Lucknow,Uttar Pradesh,2025-01-07,Organic Search
+CUST01441,Female,42,Ahmedabad,Gujarat,2025-02-01,Organic Search
+CUST01442,Female,21,Pune,Maharashtra,2024-08-15,Referral
+CUST01443,Female,31,Lucknow,Uttar Pradesh,2025-11-08,Organic Search
+CUST01444,Male,34,Chennai,Tamil Nadu,2025-12-08,Social Media
+CUST01445,Female,28,Mumbai,Maharashtra,2024-04-05,Referral
+CUST01446,Male,36,Bengaluru,Karnataka,2025-06-19,Organic Search
+CUST01447,Female,56,Lucknow,Uttar Pradesh,2024-01-18,Social Media
+CUST01448,Female,32,Lucknow,Uttar Pradesh,2024-09-26,Referral
+CUST01449,Male,29,Ahmedabad,Gujarat,2025-12-09,Email
+CUST01450,Female,42,Mumbai,Maharashtra,2024-05-07,Paid Search
+CUST01451,Female,35,Delhi,Delhi,2024-10-02,Email
+CUST01452,Male,46,Bengaluru,Karnataka,2024-06-09,Affiliate
+CUST01453,Male,34,Bengaluru,Karnataka,2025-06-15,Social Media
+CUST01454,Male,31,Delhi,Delhi,2024-12-04,Paid Search
+CUST01455,Female,18,Pune,Maharashtra,2025-03-08,Referral
+CUST01456,Male,18,Bengaluru,Karnataka,2025-11-19,Affiliate
+CUST01457,Non-Binary,18,Lucknow,Uttar Pradesh,2025-01-15,Paid Search
+CUST01458,Male,36,Chennai,Tamil Nadu,2025-06-19,Email
+CUST01459,Female,21,Delhi,Delhi,2024-03-12,Email
+CUST01460,Female,44,Pune,Maharashtra,2024-06-06,Social Media
+CUST01461,Female,33,Ahmedabad,Gujarat,2025-11-22,Referral
+CUST01462,Female,31,Hyderabad,Telangana,2025-09-19,Social Media
+CUST01463,Male,25,Bengaluru,Karnataka,2025-04-24,Referral
+CUST01464,Female,39,Bengaluru,Karnataka,2024-10-03,Affiliate
+CUST01465,Female,26,Jaipur,Rajasthan,2024-05-25,Organic Search
+CUST01466,Female,24,Mumbai,Maharashtra,2025-09-13,Organic Search
+CUST01467,Male,44,Kolkata,West Bengal,2025-07-27,Paid Search
+CUST01468,Female,36,Hyderabad,Telangana,2024-06-25,Email
+CUST01469,Female,31,Ahmedabad,Gujarat,2025-03-06,Paid Search
+CUST01470,Female,39,Bengaluru,Karnataka,2025-03-27,Email
+CUST01471,Male,33,Jaipur,Rajasthan,2024-12-14,Social Media
+CUST01472,Female,36,Kolkata,West Bengal,2025-11-07,Paid Search
+CUST01473,Male,26,Chennai,Tamil Nadu,2024-03-31,Email
+CUST01474,Female,52,Delhi,Delhi,2024-07-07,Social Media
+CUST01475,Female,28,Lucknow,Uttar Pradesh,2024-03-10,Paid Search
+CUST01476,Female,47,Hyderabad,Telangana,2025-05-20,Organic Search
+CUST01477,Female,31,Chennai,Tamil Nadu,2025-04-15,Organic Search
+CUST01478,Female,40,Hyderabad,Telangana,2025-12-21,Organic Search
+CUST01479,Male,40,Delhi,Delhi,2025-01-30,Paid Search
+CUST01480,Male,43,Chennai,Tamil Nadu,2024-04-19,Social Media
+CUST01481,Female,25,Mumbai,Maharashtra,2024-11-25,Paid Search
+CUST01482,Female,43,Bengaluru,Karnataka,2024-03-05,Organic Search
+CUST01483,Male,50,Delhi,Delhi,2025-05-04,Paid Search
+CUST01484,Female,31,Mumbai,Maharashtra,2025-05-07,Paid Search
+CUST01485,Female,33,Chennai,Tamil Nadu,2025-09-18,Email
+CUST01486,Female,28,Jaipur,Rajasthan,2024-09-05,Paid Search
+CUST01487,Female,30,Mumbai,Maharashtra,2024-08-14,Organic Search
+CUST01488,Female,48,Bengaluru,Karnataka,2024-02-22,Social Media
+CUST01489,Non-Binary,24,Mumbai,Maharashtra,2024-10-30,Email
+CUST01490,Non-Binary,25,Pune,Maharashtra,2024-12-12,Referral
+CUST01491,Non-Binary,47,Delhi,Delhi,2025-07-04,Affiliate
+CUST01492,Female,39,Chennai,Tamil Nadu,2025-07-04,Email
+CUST01493,Female,52,Bengaluru,Karnataka,2024-04-12,Social Media
+CUST01494,Female,29,Hyderabad,Telangana,2024-07-27,Email
+CUST01495,Female,34,Chennai,Tamil Nadu,2025-01-08,Organic Search
+CUST01496,Female,27,Chennai,Tamil Nadu,2024-09-01,Affiliate
+CUST01497,Female,34,Pune,Maharashtra,2024-01-19,Affiliate
+CUST01498,Female,18,Ahmedabad,Gujarat,2025-09-09,Email
+CUST01499,Female,39,Chennai,Tamil Nadu,2025-06-17,Social Media
+CUST01500,Female,36,Jaipur,Rajasthan,2025-01-14,Referral
+CUST01501,Male,32,Pune,Maharashtra,2024-08-19,Organic Search
+CUST01502,Female,29,Delhi,Delhi,2025-09-07,Social Media
+CUST01503,Male,25,Delhi,Delhi,2024-01-26,Paid Search
+CUST01504,Female,40,Hyderabad,Telangana,2024-11-21,Social Media
+CUST01505,Male,22,Pune,Maharashtra,2025-08-07,Referral
+CUST01506,Female,38,Delhi,Delhi,2025-11-26,Paid Search
+CUST01507,Male,52,Lucknow,Uttar Pradesh,2024-07-02,Organic Search
+CUST01508,Female,46,Chennai,Tamil Nadu,2025-04-20,Paid Search
+CUST01509,Female,19,Jaipur,Rajasthan,2024-05-18,Referral
+CUST01510,Male,28,Kolkata,West Bengal,2024-03-25,Referral
+CUST01511,Female,37,Hyderabad,Telangana,2024-09-14,Referral
+CUST01512,Female,32,Delhi,Delhi,2025-10-08,Organic Search
+CUST01513,Male,20,Ahmedabad,Gujarat,2025-05-18,Affiliate
+CUST01514,Female,36,Hyderabad,Telangana,2024-12-23,Referral
+CUST01515,Male,33,Delhi,Delhi,2024-07-25,Organic Search
+CUST01516,Male,50,Lucknow,Uttar Pradesh,2024-04-13,Paid Search
+CUST01517,Female,31,Chennai,Tamil Nadu,2024-07-16,Social Media
+CUST01518,Female,44,Bengaluru,Karnataka,2024-04-21,Paid Search
+CUST01519,Female,22,Chennai,Tamil Nadu,2024-05-16,Organic Search
+CUST01520,Male,24,Chennai,Tamil Nadu,2025-05-16,Organic Search
+CUST01521,Female,39,Jaipur,Rajasthan,2024-04-06,Organic Search
+CUST01522,Female,43,Ahmedabad,Gujarat,2024-02-04,Organic Search
+CUST01523,Female,24,Mumbai,Maharashtra,2025-01-30,Paid Search
+CUST01524,Male,33,Mumbai,Maharashtra,2024-07-28,Affiliate
+CUST01525,Male,21,Kolkata,West Bengal,2024-11-27,Social Media
+CUST01526,Male,31,Bengaluru,Karnataka,2024-04-12,Paid Search
+CUST01527,Male,41,Hyderabad,Telangana,2024-06-02,Referral
+CUST01528,Male,29,Mumbai,Maharashtra,2024-11-17,Social Media
+CUST01529,Male,31,Bengaluru,Karnataka,2025-05-18,Organic Search
+CUST01530,Male,23,Lucknow,Uttar Pradesh,2024-10-29,Organic Search
+CUST01531,Male,27,Bengaluru,Karnataka,2025-01-30,Organic Search
+CUST01532,Female,49,Bengaluru,Karnataka,2025-01-15,Social Media
+CUST01533,Male,34,Lucknow,Uttar Pradesh,2024-07-15,Social Media
+CUST01534,Male,24,Mumbai,Maharashtra,2024-07-23,Paid Search
+CUST01535,Female,30,Jaipur,Rajasthan,2024-11-06,Social Media
+CUST01536,Female,19,Bengaluru,Karnataka,2024-01-24,Email
+CUST01537,Female,24,Mumbai,Maharashtra,2025-05-15,Paid Search
+CUST01538,Male,45,Mumbai,Maharashtra,2025-03-24,Social Media
+CUST01539,Female,32,Ahmedabad,Gujarat,2024-08-11,Social Media
+CUST01540,Male,50,Kolkata,West Bengal,2024-09-29,Referral
+CUST01541,Female,32,Chennai,Tamil Nadu,2024-08-27,Referral
+CUST01542,Male,33,Delhi,Delhi,2025-04-20,Referral
+CUST01543,Female,39,Bengaluru,Karnataka,2025-07-08,Organic Search
+CUST01544,Male,18,Pune,Maharashtra,2024-03-20,Social Media
+CUST01545,Male,35,Delhi,Delhi,2024-10-28,Affiliate
+CUST01546,Female,33,Pune,Maharashtra,2024-01-11,Paid Search
+CUST01547,Female,46,Kolkata,West Bengal,2024-11-26,Email
+CUST01548,Female,42,Jaipur,Rajasthan,2024-06-30,Paid Search
+CUST01549,Female,23,Chennai,Tamil Nadu,2024-09-02,Social Media
+CUST01550,Male,44,Bengaluru,Karnataka,2024-11-29,Social Media
+CUST01551,Male,31,Delhi,Delhi,2024-08-24,Paid Search
+CUST01552,Male,25,Jaipur,Rajasthan,2024-10-14,Affiliate
+CUST01553,Male,35,Pune,Maharashtra,2025-07-12,Organic Search
+CUST01554,Female,31,Kolkata,West Bengal,2025-08-14,Social Media
+CUST01555,Male,47,Chennai,Tamil Nadu,2024-01-05,Social Media
+CUST01556,Male,36,Mumbai,Maharashtra,2024-10-02,Affiliate
+CUST01557,Female,35,Jaipur,Rajasthan,2025-09-10,Social Media
+CUST01558,Male,41,Ahmedabad,Gujarat,2025-01-22,Email
+CUST01559,Female,43,Lucknow,Uttar Pradesh,2024-05-29,Email
+CUST01560,Male,40,Jaipur,Rajasthan,2025-03-09,Paid Search
+CUST01561,Non-Binary,46,Delhi,Delhi,2024-04-15,Affiliate
+CUST01562,Male,38,Delhi,Delhi,2024-01-16,Email
+CUST01563,Female,35,Delhi,Delhi,2025-04-06,Paid Search
+CUST01564,Male,44,Lucknow,Uttar Pradesh,2025-01-11,Social Media
+CUST01565,Female,32,Pune,Maharashtra,2025-07-06,Paid Search
+CUST01566,Male,33,Chennai,Tamil Nadu,2024-09-08,Social Media
+CUST01567,Female,48,Lucknow,Uttar Pradesh,2025-09-15,Organic Search
+CUST01568,Male,48,Kolkata,West Bengal,2024-11-03,Referral
+CUST01569,Male,33,Lucknow,Uttar Pradesh,2025-06-22,Paid Search
+CUST01570,Female,29,Lucknow,Uttar Pradesh,2024-03-14,Social Media
+CUST01571,Female,46,Bengaluru,Karnataka,2024-03-11,Organic Search
+CUST01572,Male,40,Hyderabad,Telangana,2025-07-25,Referral
+CUST01573,Female,36,Ahmedabad,Gujarat,2025-08-31,Social Media
+CUST01574,Female,30,Jaipur,Rajasthan,2025-11-18,Social Media
+CUST01575,Female,36,Mumbai,Maharashtra,2024-08-24,Paid Search
+CUST01576,Female,33,Hyderabad,Telangana,2024-01-17,Organic Search
+CUST01577,Male,27,Pune,Maharashtra,2025-12-16,Paid Search
+CUST01578,Male,34,Ahmedabad,Gujarat,2025-03-15,Email
+CUST01579,Female,35,Mumbai,Maharashtra,2024-06-29,Organic Search
+CUST01580,Female,30,Kolkata,West Bengal,2025-07-11,Referral
+CUST01581,Female,41,Delhi,Delhi,2025-10-21,Organic Search
+CUST01582,Female,45,Delhi,Delhi,2024-07-26,Referral
+CUST01583,Male,42,Pune,Maharashtra,2025-07-15,Organic Search
+CUST01584,Female,31,Chennai,Tamil Nadu,2025-07-28,Social Media
+CUST01585,Male,40,Kolkata,West Bengal,2025-01-01,Paid Search
+CUST01586,Male,34,Hyderabad,Telangana,2025-04-06,Organic Search
+CUST01587,Male,22,Jaipur,Rajasthan,2024-07-15,Paid Search
+CUST01588,Male,39,Bengaluru,Karnataka,2025-11-09,Paid Search
+CUST01589,Female,34,Jaipur,Rajasthan,2025-12-18,Social Media
+CUST01590,Female,56,Bengaluru,Karnataka,2025-12-17,Email
+CUST01591,Female,46,Ahmedabad,Gujarat,2025-06-22,Social Media
+CUST01592,Male,39,Hyderabad,Telangana,2024-01-31,Email
+CUST01593,Male,35,Hyderabad,Telangana,2024-09-24,Social Media
+CUST01594,Female,34,Bengaluru,Karnataka,2024-11-20,Organic Search
+CUST01595,Female,24,Ahmedabad,Gujarat,2025-12-01,Organic Search
+CUST01596,Female,18,Mumbai,Maharashtra,2025-02-03,Paid Search
+CUST01597,Male,25,Kolkata,West Bengal,2025-01-26,Paid Search
+CUST01598,Male,33,Ahmedabad,Gujarat,2024-04-17,Affiliate
+CUST01599,Male,18,Jaipur,Rajasthan,2025-08-02,Referral
+CUST01600,Male,28,Ahmedabad,Gujarat,2024-09-02,Social Media
+CUST01601,Female,31,Hyderabad,Telangana,2024-03-08,Social Media
+CUST01602,Male,31,Ahmedabad,Gujarat,2025-12-21,Paid Search
+CUST01603,Male,27,Jaipur,Rajasthan,2024-05-18,Social Media
+CUST01604,Female,30,Hyderabad,Telangana,2024-01-12,Organic Search
+CUST01605,Male,49,Mumbai,Maharashtra,2024-02-26,Organic Search
+CUST01606,Female,39,Jaipur,Rajasthan,2024-11-26,Paid Search
+CUST01607,Male,28,Mumbai,Maharashtra,2024-03-16,Organic Search
+CUST01608,Male,32,Pune,Maharashtra,2025-09-07,Referral
+CUST01609,Male,33,Delhi,Delhi,2025-01-09,Organic Search
+CUST01610,Male,26,Mumbai,Maharashtra,2024-08-24,Organic Search
+CUST01611,Female,26,Ahmedabad,Gujarat,2024-01-03,Email
+CUST01612,Male,42,Mumbai,Maharashtra,2024-12-16,Email
+CUST01613,Male,29,Kolkata,West Bengal,2024-04-20,Social Media
+CUST01614,Male,23,Kolkata,West Bengal,2025-12-14,Social Media
+CUST01615,Male,33,Bengaluru,Karnataka,2024-07-31,Referral
+CUST01616,Female,34,Mumbai,Maharashtra,2024-12-12,Organic Search
+CUST01617,Male,18,Ahmedabad,Gujarat,2024-01-14,Paid Search
+CUST01618,Male,33,Pune,Maharashtra,2024-04-05,Organic Search
+CUST01619,Female,41,Mumbai,Maharashtra,2024-05-31,Paid Search
+CUST01620,Male,37,Lucknow,Uttar Pradesh,2024-02-07,Email
+CUST01621,Male,53,Delhi,Delhi,2025-06-13,Referral
+CUST01622,Male,44,Bengaluru,Karnataka,2025-11-21,Email
+CUST01623,Male,46,Lucknow,Uttar Pradesh,2025-12-20,Referral
+CUST01624,Female,58,Bengaluru,Karnataka,2024-07-13,Social Media
+CUST01625,Non-Binary,40,Pune,Maharashtra,2025-07-29,Referral
+CUST01626,Female,34,Lucknow,Uttar Pradesh,2025-01-02,Social Media
+CUST01627,Male,42,Pune,Maharashtra,2024-02-03,Social Media
+CUST01628,Male,28,Pune,Maharashtra,2024-03-07,Paid Search
+CUST01629,Male,34,Hyderabad,Telangana,2025-02-03,Social Media
+CUST01630,Male,27,Mumbai,Maharashtra,2024-11-05,Paid Search
+CUST01631,Male,37,Pune,Maharashtra,2024-01-07,Social Media
+CUST01632,Male,27,Jaipur,Rajasthan,2025-11-09,Organic Search
+CUST01633,Female,27,Bengaluru,Karnataka,2025-06-17,Social Media
+CUST01634,Male,37,Jaipur,Rajasthan,2025-01-01,Organic Search
+CUST01635,Male,32,Chennai,Tamil Nadu,2025-12-21,Paid Search
+CUST01636,Female,18,Pune,Maharashtra,2025-12-09,Social Media
+CUST01637,Male,20,Mumbai,Maharashtra,2025-12-11,Organic Search
+CUST01638,Male,23,Kolkata,West Bengal,2024-07-07,Email
+CUST01639,Male,25,Mumbai,Maharashtra,2025-10-05,Social Media
+CUST01640,Male,37,Delhi,Delhi,2025-01-03,Paid Search
+CUST01641,Female,35,Ahmedabad,Gujarat,2025-06-14,Organic Search
+CUST01642,Male,43,Bengaluru,Karnataka,2025-09-19,Affiliate
+CUST01643,Female,40,Chennai,Tamil Nadu,2024-04-29,Social Media
+CUST01644,Female,43,Pune,Maharashtra,2024-11-23,Paid Search
+CUST01645,Male,38,Mumbai,Maharashtra,2024-04-04,Organic Search
+CUST01646,Female,35,Delhi,Delhi,2024-07-23,Referral
+CUST01647,Female,43,Hyderabad,Telangana,2024-10-28,Email
+CUST01648,Male,41,Kolkata,West Bengal,2025-09-16,Paid Search
+CUST01649,Female,36,Lucknow,Uttar Pradesh,2025-09-21,Organic Search
+CUST01650,Female,44,Jaipur,Rajasthan,2024-10-11,Organic Search
+CUST01651,Female,18,Mumbai,Maharashtra,2024-08-28,Organic Search
+CUST01652,Male,30,Bengaluru,Karnataka,2025-01-22,Referral
+CUST01653,Female,30,Bengaluru,Karnataka,2025-10-27,Email
+CUST01654,Male,43,Pune,Maharashtra,2025-12-13,Email
+CUST01655,Male,47,Mumbai,Maharashtra,2024-06-14,Referral
+CUST01656,Female,20,Delhi,Delhi,2024-05-16,Organic Search
+CUST01657,Male,46,Jaipur,Rajasthan,2025-05-30,Email
+CUST01658,Female,22,Jaipur,Rajasthan,2024-08-08,Paid Search
+CUST01659,Female,23,Jaipur,Rajasthan,2024-05-25,Paid Search
+CUST01660,Female,31,Delhi,Delhi,2024-01-23,Referral
+CUST01661,Male,30,Kolkata,West Bengal,2024-10-21,Organic Search
+CUST01662,Female,19,Kolkata,West Bengal,2024-10-13,Affiliate
+CUST01663,Male,39,Mumbai,Maharashtra,2025-02-15,Email
+CUST01664,Female,39,Pune,Maharashtra,2024-05-26,Referral
+CUST01665,Male,42,Pune,Maharashtra,2025-06-05,Referral
+CUST01666,Female,29,Hyderabad,Telangana,2025-05-11,Paid Search
+CUST01667,Female,33,Ahmedabad,Gujarat,2024-12-03,Organic Search
+CUST01668,Female,33,Kolkata,West Bengal,2024-05-12,Affiliate
+CUST01669,Male,48,Pune,Maharashtra,2025-01-05,Social Media
+CUST01670,Female,18,Ahmedabad,Gujarat,2025-05-07,Email
+CUST01671,Non-Binary,24,Ahmedabad,Gujarat,2024-09-29,Organic Search
+CUST01672,Male,33,Pune,Maharashtra,2024-07-11,Paid Search
+CUST01673,Non-Binary,23,Delhi,Delhi,2025-01-04,Paid Search
+CUST01674,Female,31,Ahmedabad,Gujarat,2024-09-16,Referral
+CUST01675,Male,32,Ahmedabad,Gujarat,2024-10-19,Referral
+CUST01676,Male,27,Lucknow,Uttar Pradesh,2024-09-11,Email
+CUST01677,Male,34,Mumbai,Maharashtra,2024-08-09,Paid Search
+CUST01678,Non-Binary,39,Chennai,Tamil Nadu,2025-06-07,Social Media
+CUST01679,Male,31,Lucknow,Uttar Pradesh,2024-12-01,Organic Search
+CUST01680,Male,29,Pune,Maharashtra,2024-12-06,Paid Search
+CUST01681,Male,32,Lucknow,Uttar Pradesh,2025-04-21,Paid Search
+CUST01682,Female,33,Bengaluru,Karnataka,2024-09-20,Social Media
+CUST01683,Male,18,Bengaluru,Karnataka,2024-03-14,Social Media
+CUST01684,Male,37,Ahmedabad,Gujarat,2025-09-14,Paid Search
+CUST01685,Male,29,Hyderabad,Telangana,2024-02-10,Social Media
+CUST01686,Male,44,Pune,Maharashtra,2025-02-21,Affiliate
+CUST01687,Female,38,Chennai,Tamil Nadu,2024-07-13,Organic Search
+CUST01688,Female,44,Chennai,Tamil Nadu,2024-06-05,Paid Search
+CUST01689,Female,24,Lucknow,Uttar Pradesh,2024-01-31,Referral
+CUST01690,Male,30,Bengaluru,Karnataka,2025-10-19,Referral
+CUST01691,Female,22,Ahmedabad,Gujarat,2024-11-09,Affiliate
+CUST01692,Male,27,Jaipur,Rajasthan,2024-09-07,Organic Search
+CUST01693,Male,44,Kolkata,West Bengal,2025-06-25,Social Media
+CUST01694,Male,46,Hyderabad,Telangana,2024-01-29,Email
+CUST01695,Female,23,Mumbai,Maharashtra,2025-02-16,Paid Search
+CUST01696,Male,29,Kolkata,West Bengal,2024-12-27,Paid Search
+CUST01697,Female,32,Chennai,Tamil Nadu,2025-02-08,Email
+CUST01698,Male,38,Mumbai,Maharashtra,2024-03-31,Organic Search
+CUST01699,Female,18,Hyderabad,Telangana,2025-11-26,Referral
+CUST01700,Female,19,Lucknow,Uttar Pradesh,2024-06-23,Affiliate
+CUST01701,Female,37,Delhi,Delhi,2025-05-10,Organic Search
+CUST01702,Male,18,Mumbai,Maharashtra,2025-06-29,Referral
+CUST01703,Female,29,Kolkata,West Bengal,2024-09-08,Social Media
+CUST01704,Male,34,Mumbai,Maharashtra,2024-04-05,Affiliate
+CUST01705,Male,37,Lucknow,Uttar Pradesh,2024-08-04,Email
+CUST01706,Male,32,Jaipur,Rajasthan,2025-08-12,Email
+CUST01707,Female,30,Lucknow,Uttar Pradesh,2025-10-23,Organic Search
+CUST01708,Female,41,Lucknow,Uttar Pradesh,2025-11-14,Referral
+CUST01709,Female,36,Delhi,Delhi,2024-06-14,Email
+CUST01710,Female,27,Delhi,Delhi,2025-03-18,Social Media
+CUST01711,Male,33,Hyderabad,Telangana,2024-04-20,Social Media
+CUST01712,Female,36,Chennai,Tamil Nadu,2025-06-02,Organic Search
+CUST01713,Female,48,Jaipur,Rajasthan,2024-10-30,Affiliate
+CUST01714,Female,40,Ahmedabad,Gujarat,2025-06-04,Organic Search
+CUST01715,Male,44,Kolkata,West Bengal,2025-05-15,Paid Search
+CUST01716,Female,28,Jaipur,Rajasthan,2025-12-25,Email
+CUST01717,Male,28,Kolkata,West Bengal,2024-12-22,Email
+CUST01718,Female,31,Hyderabad,Telangana,2024-09-06,Email
+CUST01719,Non-Binary,32,Chennai,Tamil Nadu,2025-01-19,Social Media
+CUST01720,Male,24,Pune,Maharashtra,2024-04-28,Organic Search
+CUST01721,Female,44,Bengaluru,Karnataka,2024-03-22,Social Media
+CUST01722,Female,41,Ahmedabad,Gujarat,2025-01-13,Organic Search
+CUST01723,Female,30,Kolkata,West Bengal,2025-08-25,Email
+CUST01724,Female,39,Ahmedabad,Gujarat,2025-01-24,Social Media
+CUST01725,Female,35,Pune,Maharashtra,2025-07-24,Paid Search
+CUST01726,Male,39,Ahmedabad,Gujarat,2024-05-09,Organic Search
+CUST01727,Male,21,Lucknow,Uttar Pradesh,2024-11-24,Paid Search
+CUST01728,Female,32,Pune,Maharashtra,2025-03-23,Affiliate
+CUST01729,Male,32,Chennai,Tamil Nadu,2024-09-10,Referral
+CUST01730,Female,39,Mumbai,Maharashtra,2024-01-11,Organic Search
+CUST01731,Non-Binary,27,Ahmedabad,Gujarat,2024-02-23,Organic Search
+CUST01732,Female,18,Lucknow,Uttar Pradesh,2025-11-08,Paid Search
+CUST01733,Male,23,Kolkata,West Bengal,2025-03-17,Organic Search
+CUST01734,Male,32,Jaipur,Rajasthan,2024-07-12,Email
+CUST01735,Female,34,Jaipur,Rajasthan,2024-07-07,Social Media
+CUST01736,Female,48,Ahmedabad,Gujarat,2024-01-29,Organic Search
+CUST01737,Female,38,Pune,Maharashtra,2025-11-20,Referral
+CUST01738,Male,34,Bengaluru,Karnataka,2024-03-20,Paid Search
+CUST01739,Male,33,Bengaluru,Karnataka,2025-07-08,Organic Search
+CUST01740,Male,43,Delhi,Delhi,2024-06-24,Social Media
+CUST01741,Male,28,Chennai,Tamil Nadu,2024-09-02,Organic Search
+CUST01742,Male,32,Ahmedabad,Gujarat,2024-07-18,Social Media
+CUST01743,Male,23,Chennai,Tamil Nadu,2025-08-24,Affiliate
+CUST01744,Male,46,Bengaluru,Karnataka,2024-01-24,Email
+CUST01745,Male,37,Delhi,Delhi,2024-09-14,Paid Search
+CUST01746,Female,27,Lucknow,Uttar Pradesh,2024-07-22,Social Media
+CUST01747,Male,32,Lucknow,Uttar Pradesh,2024-07-18,Organic Search
+CUST01748,Female,38,Hyderabad,Telangana,2024-05-20,Social Media
+CUST01749,Female,31,Jaipur,Rajasthan,2025-10-28,Paid Search
+CUST01750,Male,28,Ahmedabad,Gujarat,2024-10-03,Social Media
+CUST01751,Female,27,Lucknow,Uttar Pradesh,2024-11-01,Organic Search
+CUST01752,Female,36,Jaipur,Rajasthan,2024-10-08,Email
+CUST01753,Female,30,Kolkata,West Bengal,2025-12-16,Email
+CUST01754,Male,29,Hyderabad,Telangana,2024-09-04,Paid Search
+CUST01755,Male,21,Kolkata,West Bengal,2024-09-06,Referral
+CUST01756,Female,34,Hyderabad,Telangana,2024-08-27,Organic Search
+CUST01757,Female,31,Hyderabad,Telangana,2024-08-26,Referral
+CUST01758,Female,30,Kolkata,West Bengal,2024-03-06,Paid Search
+CUST01759,Male,35,Pune,Maharashtra,2025-03-17,Organic Search
+CUST01760,Female,40,Pune,Maharashtra,2024-01-19,Referral
+CUST01761,Male,39,Hyderabad,Telangana,2024-06-13,Social Media
+CUST01762,Male,38,Chennai,Tamil Nadu,2024-05-27,Social Media
+CUST01763,Female,31,Bengaluru,Karnataka,2024-07-31,Social Media
+CUST01764,Male,28,Kolkata,West Bengal,2025-07-06,Organic Search
+CUST01765,Male,24,Pune,Maharashtra,2025-03-13,Organic Search
+CUST01766,Male,28,Lucknow,Uttar Pradesh,2025-12-24,Social Media
+CUST01767,Female,33,Pune,Maharashtra,2024-09-13,Social Media
+CUST01768,Male,26,Chennai,Tamil Nadu,2025-11-08,Organic Search
+CUST01769,Male,34,Bengaluru,Karnataka,2024-02-02,Paid Search
+CUST01770,Male,24,Mumbai,Maharashtra,2025-01-03,Social Media
+CUST01771,Non-Binary,18,Hyderabad,Telangana,2025-08-06,Social Media
+CUST01772,Male,40,Hyderabad,Telangana,2025-01-23,Affiliate
+CUST01773,Male,29,Hyderabad,Telangana,2025-11-12,Paid Search
+CUST01774,Male,25,Hyderabad,Telangana,2024-08-17,Social Media
+CUST01775,Female,23,Ahmedabad,Gujarat,2024-01-25,Social Media
+CUST01776,Female,37,Mumbai,Maharashtra,2025-07-18,Paid Search
+CUST01777,Female,45,Hyderabad,Telangana,2024-02-19,Organic Search
+CUST01778,Male,29,Mumbai,Maharashtra,2025-07-12,Organic Search
+CUST01779,Female,31,Hyderabad,Telangana,2025-06-19,Affiliate
+CUST01780,Male,43,Kolkata,West Bengal,2025-09-08,Organic Search
+CUST01781,Female,18,Bengaluru,Karnataka,2024-12-15,Social Media
+CUST01782,Female,51,Hyderabad,Telangana,2025-10-15,Social Media
+CUST01783,Male,55,Bengaluru,Karnataka,2024-05-03,Paid Search
+CUST01784,Female,18,Lucknow,Uttar Pradesh,2024-11-13,Affiliate
+CUST01785,Male,32,Ahmedabad,Gujarat,2024-03-29,Referral
+CUST01786,Female,27,Delhi,Delhi,2025-07-13,Organic Search
+CUST01787,Male,31,Mumbai,Maharashtra,2025-06-05,Referral
+CUST01788,Female,29,Bengaluru,Karnataka,2025-08-11,Social Media
+CUST01789,Non-Binary,40,Chennai,Tamil Nadu,2025-07-11,Paid Search
+CUST01790,Male,32,Ahmedabad,Gujarat,2024-08-13,Referral
+CUST01791,Female,25,Pune,Maharashtra,2024-02-19,Referral
+CUST01792,Female,31,Jaipur,Rajasthan,2025-11-09,Paid Search
+CUST01793,Female,38,Hyderabad,Telangana,2024-12-25,Email
+CUST01794,Male,22,Delhi,Delhi,2024-03-09,Social Media
+CUST01795,Male,18,Chennai,Tamil Nadu,2025-11-07,Social Media
+CUST01796,Female,51,Delhi,Delhi,2025-12-26,Organic Search
+CUST01797,Female,27,Lucknow,Uttar Pradesh,2024-11-21,Paid Search
+CUST01798,Male,32,Mumbai,Maharashtra,2025-07-16,Social Media
+CUST01799,Male,29,Chennai,Tamil Nadu,2024-01-27,Social Media
+CUST01800,Male,38,Pune,Maharashtra,2024-03-09,Social Media
+CUST01801,Male,49,Bengaluru,Karnataka,2024-07-20,Referral
+CUST01802,Male,38,Chennai,Tamil Nadu,2025-04-24,Paid Search
+CUST01803,Non-Binary,19,Chennai,Tamil Nadu,2024-04-07,Referral
+CUST01804,Female,21,Delhi,Delhi,2024-01-25,Affiliate
+CUST01805,Female,29,Mumbai,Maharashtra,2025-05-03,Referral
+CUST01806,Female,31,Bengaluru,Karnataka,2025-07-16,Referral
+CUST01807,Male,18,Bengaluru,Karnataka,2025-06-23,Email
+CUST01808,Female,40,Chennai,Tamil Nadu,2025-08-06,Organic Search
+CUST01809,Male,23,Bengaluru,Karnataka,2025-08-09,Referral
+CUST01810,Male,46,Lucknow,Uttar Pradesh,2025-03-15,Email
+CUST01811,Male,49,Delhi,Delhi,2025-01-14,Social Media
+CUST01812,Male,31,Kolkata,West Bengal,2025-09-17,Organic Search
+CUST01813,Female,37,Kolkata,West Bengal,2024-09-11,Email
+CUST01814,Male,22,Chennai,Tamil Nadu,2024-03-12,Organic Search
+CUST01815,Female,39,Jaipur,Rajasthan,2025-07-02,Paid Search
+CUST01816,Male,29,Mumbai,Maharashtra,2024-07-20,Organic Search
+CUST01817,Male,23,Delhi,Delhi,2025-12-15,Social Media
+CUST01818,Male,30,Delhi,Delhi,2024-10-29,Paid Search
+CUST01819,Male,29,Mumbai,Maharashtra,2025-09-13,Social Media
+CUST01820,Female,30,Delhi,Delhi,2024-01-31,Email
+CUST01821,Male,42,Hyderabad,Telangana,2025-04-26,Social Media
+CUST01822,Male,26,Ahmedabad,Gujarat,2024-11-23,Social Media
+CUST01823,Male,49,Hyderabad,Telangana,2024-12-03,Email
+CUST01824,Female,21,Jaipur,Rajasthan,2024-07-12,Affiliate
+CUST01825,Female,48,Ahmedabad,Gujarat,2025-12-09,Organic Search
+CUST01826,Male,24,Lucknow,Uttar Pradesh,2024-10-13,Organic Search
+CUST01827,Female,33,Mumbai,Maharashtra,2025-09-12,Social Media
+CUST01828,Male,29,Lucknow,Uttar Pradesh,2024-11-06,Affiliate
+CUST01829,Male,30,Kolkata,West Bengal,2024-02-05,Social Media
+CUST01830,Male,40,Lucknow,Uttar Pradesh,2025-10-03,Organic Search
+CUST01831,Female,46,Hyderabad,Telangana,2024-05-15,Referral
+CUST01832,Male,44,Lucknow,Uttar Pradesh,2024-07-16,Referral
+CUST01833,Female,29,Pune,Maharashtra,2025-09-20,Social Media
+CUST01834,Male,35,Bengaluru,Karnataka,2025-10-14,Affiliate
+CUST01835,Male,26,Chennai,Tamil Nadu,2025-10-31,Referral
+CUST01836,Female,24,Mumbai,Maharashtra,2024-11-06,Referral
+CUST01837,Female,23,Lucknow,Uttar Pradesh,2025-07-06,Referral
+CUST01838,Female,29,Hyderabad,Telangana,2024-08-27,Referral
+CUST01839,Male,35,Delhi,Delhi,2025-06-24,Social Media
+CUST01840,Male,18,Pune,Maharashtra,2025-01-01,Social Media
+CUST01841,Female,33,Chennai,Tamil Nadu,2024-02-07,Referral
+CUST01842,Female,47,Bengaluru,Karnataka,2024-10-31,Social Media
+CUST01843,Male,43,Jaipur,Rajasthan,2024-12-07,Social Media
+CUST01844,Female,28,Jaipur,Rajasthan,2024-07-06,Organic Search
+CUST01845,Male,20,Ahmedabad,Gujarat,2024-09-30,Referral
+CUST01846,Male,37,Kolkata,West Bengal,2025-01-01,Social Media
+CUST01847,Male,18,Chennai,Tamil Nadu,2024-02-06,Paid Search
+CUST01848,Male,43,Pune,Maharashtra,2024-04-20,Paid Search
+CUST01849,Male,31,Pune,Maharashtra,2025-07-13,Organic Search
+CUST01850,Male,49,Mumbai,Maharashtra,2024-09-13,Email
+CUST01851,Female,18,Bengaluru,Karnataka,2025-03-20,Affiliate
+CUST01852,Female,41,Delhi,Delhi,2025-02-17,Social Media
+CUST01853,Male,32,Chennai,Tamil Nadu,2025-02-06,Paid Search
+CUST01854,Female,30,Mumbai,Maharashtra,2024-10-28,Referral
+CUST01855,Male,21,Mumbai,Maharashtra,2024-12-18,Social Media
+CUST01856,Male,38,Jaipur,Rajasthan,2025-08-24,Email
+CUST01857,Male,39,Hyderabad,Telangana,2025-12-05,Organic Search
+CUST01858,Female,49,Pune,Maharashtra,2024-07-06,Organic Search
+CUST01859,Male,42,Pune,Maharashtra,2025-05-03,Social Media
+CUST01860,Male,28,Ahmedabad,Gujarat,2025-12-08,Organic Search
+CUST01861,Female,24,Ahmedabad,Gujarat,2024-01-06,Social Media
+CUST01862,Male,21,Delhi,Delhi,2025-07-26,Referral
+CUST01863,Male,46,Jaipur,Rajasthan,2024-12-28,Organic Search
+CUST01864,Non-Binary,26,Hyderabad,Telangana,2025-12-07,Social Media
+CUST01865,Male,46,Jaipur,Rajasthan,2025-02-26,Referral
+CUST01866,Female,38,Chennai,Tamil Nadu,2025-09-03,Affiliate
+CUST01867,Male,36,Mumbai,Maharashtra,2024-05-01,Social Media
+CUST01868,Male,30,Ahmedabad,Gujarat,2024-04-13,Organic Search
+CUST01869,Female,39,Bengaluru,Karnataka,2025-11-07,Social Media
+CUST01870,Female,33,Ahmedabad,Gujarat,2025-01-19,Social Media
+CUST01871,Female,30,Bengaluru,Karnataka,2025-02-11,Referral
+CUST01872,Female,39,Delhi,Delhi,2024-05-04,Social Media
+CUST01873,Male,32,Kolkata,West Bengal,2024-06-14,Paid Search
+CUST01874,Female,26,Lucknow,Uttar Pradesh,2025-08-20,Referral
+CUST01875,Male,38,Chennai,Tamil Nadu,2024-08-09,Social Media
+CUST01876,Female,32,Mumbai,Maharashtra,2025-03-02,Organic Search
+CUST01877,Male,37,Delhi,Delhi,2024-08-19,Social Media
+CUST01878,Female,29,Jaipur,Rajasthan,2024-07-11,Email
+CUST01879,Male,22,Ahmedabad,Gujarat,2024-05-01,Referral
+CUST01880,Female,49,Mumbai,Maharashtra,2025-11-09,Paid Search
+CUST01881,Male,47,Hyderabad,Telangana,2025-11-17,Referral
+CUST01882,Female,41,Delhi,Delhi,2024-03-25,Paid Search
+CUST01883,Female,30,Mumbai,Maharashtra,2024-09-14,Social Media
+CUST01884,Male,30,Jaipur,Rajasthan,2025-02-15,Social Media
+CUST01885,Male,45,Kolkata,West Bengal,2024-10-06,Organic Search
+CUST01886,Male,30,Mumbai,Maharashtra,2025-06-10,Paid Search
+CUST01887,Female,27,Kolkata,West Bengal,2024-07-08,Email
+CUST01888,Female,50,Chennai,Tamil Nadu,2024-02-12,Paid Search
+CUST01889,Male,33,Bengaluru,Karnataka,2024-09-02,Affiliate
+CUST01890,Male,49,Chennai,Tamil Nadu,2025-03-12,Referral
+CUST01891,Female,20,Mumbai,Maharashtra,2024-05-11,Social Media
+CUST01892,Male,38,Delhi,Delhi,2025-08-18,Organic Search
+CUST01893,Male,52,Jaipur,Rajasthan,2024-01-09,Organic Search
+CUST01894,Male,33,Ahmedabad,Gujarat,2024-02-19,Organic Search
+CUST01895,Female,31,Mumbai,Maharashtra,2025-01-06,Social Media
+CUST01896,Female,22,Jaipur,Rajasthan,2025-01-08,Email
+CUST01897,Female,43,Pune,Maharashtra,2024-08-03,Email
+CUST01898,Male,26,Jaipur,Rajasthan,2024-07-07,Organic Search
+CUST01899,Female,32,Ahmedabad,Gujarat,2024-02-20,Paid Search
+CUST01900,Male,22,Hyderabad,Telangana,2025-04-28,Organic Search
+CUST01901,Male,47,Pune,Maharashtra,2024-10-03,Email
+CUST01902,Male,43,Pune,Maharashtra,2024-03-27,Organic Search
+CUST01903,Female,33,Ahmedabad,Gujarat,2024-10-18,Organic Search
+CUST01904,Female,23,Delhi,Delhi,2025-11-15,Social Media
+CUST01905,Female,47,Hyderabad,Telangana,2024-07-09,Social Media
+CUST01906,Male,30,Delhi,Delhi,2025-10-15,Organic Search
+CUST01907,Male,23,Delhi,Delhi,2024-07-07,Referral
+CUST01908,Female,18,Mumbai,Maharashtra,2024-05-15,Organic Search
+CUST01909,Male,27,Bengaluru,Karnataka,2024-07-09,Organic Search
+CUST01910,Female,20,Lucknow,Uttar Pradesh,2024-08-23,Organic Search
+CUST01911,Female,27,Bengaluru,Karnataka,2024-03-29,Paid Search
+CUST01912,Female,40,Jaipur,Rajasthan,2025-03-04,Email
+CUST01913,Male,30,Bengaluru,Karnataka,2024-08-31,Social Media
+CUST01914,Female,36,Ahmedabad,Gujarat,2025-06-08,Referral
+CUST01915,Female,26,Hyderabad,Telangana,2024-12-24,Paid Search
+CUST01916,Male,34,Pune,Maharashtra,2024-11-19,Referral
+CUST01917,Male,50,Delhi,Delhi,2024-12-09,Email
+CUST01918,Female,30,Chennai,Tamil Nadu,2024-04-24,Paid Search
+CUST01919,Female,36,Chennai,Tamil Nadu,2025-06-04,Email
+CUST01920,Male,19,Pune,Maharashtra,2024-03-17,Social Media
+CUST01921,Female,47,Hyderabad,Telangana,2025-06-10,Referral
+CUST01922,Female,29,Pune,Maharashtra,2025-12-30,Paid Search
+CUST01923,Male,42,Jaipur,Rajasthan,2025-07-11,Social Media
+CUST01924,Female,32,Chennai,Tamil Nadu,2024-11-28,Social Media
+CUST01925,Male,39,Hyderabad,Telangana,2024-08-17,Email
+CUST01926,Female,39,Mumbai,Maharashtra,2025-09-28,Email
+CUST01927,Female,29,Hyderabad,Telangana,2024-07-06,Paid Search
+CUST01928,Female,43,Mumbai,Maharashtra,2024-12-18,Email
+CUST01929,Female,26,Mumbai,Maharashtra,2025-07-16,Email
+CUST01930,Female,40,Lucknow,Uttar Pradesh,2025-11-04,Social Media
+CUST01931,Female,29,Bengaluru,Karnataka,2025-11-03,Organic Search
+CUST01932,Male,36,Chennai,Tamil Nadu,2024-03-05,Organic Search
+CUST01933,Male,29,Jaipur,Rajasthan,2025-10-17,Organic Search
+CUST01934,Female,33,Lucknow,Uttar Pradesh,2024-03-24,Organic Search
+CUST01935,Male,23,Mumbai,Maharashtra,2025-03-02,Email
+CUST01936,Male,35,Mumbai,Maharashtra,2025-11-09,Organic Search
+CUST01937,Male,33,Hyderabad,Telangana,2025-04-23,Referral
+CUST01938,Female,28,Pune,Maharashtra,2025-11-22,Social Media
+CUST01939,Female,33,Lucknow,Uttar Pradesh,2024-09-08,Social Media
+CUST01940,Female,34,Delhi,Delhi,2024-08-17,Organic Search
+CUST01941,Female,27,Mumbai,Maharashtra,2024-08-26,Social Media
+CUST01942,Female,32,Delhi,Delhi,2024-09-16,Social Media
+CUST01943,Male,24,Jaipur,Rajasthan,2025-05-13,Social Media
+CUST01944,Male,54,Bengaluru,Karnataka,2024-11-26,Organic Search
+CUST01945,Female,43,Hyderabad,Telangana,2025-06-22,Referral
+CUST01946,Female,35,Mumbai,Maharashtra,2024-10-30,Organic Search
+CUST01947,Female,44,Mumbai,Maharashtra,2024-08-12,Social Media
+CUST01948,Male,18,Lucknow,Uttar Pradesh,2024-05-18,Paid Search
+CUST01949,Male,18,Bengaluru,Karnataka,2025-02-06,Paid Search
+CUST01950,Female,29,Hyderabad,Telangana,2025-10-17,Affiliate
+CUST01951,Male,21,Lucknow,Uttar Pradesh,2025-09-19,Organic Search
+CUST01952,Non-Binary,31,Kolkata,West Bengal,2024-07-03,Email
+CUST01953,Male,35,Bengaluru,Karnataka,2024-12-14,Email
+CUST01954,Male,41,Chennai,Tamil Nadu,2025-05-29,Paid Search
+CUST01955,Male,23,Lucknow,Uttar Pradesh,2025-03-23,Paid Search
+CUST01956,Female,37,Chennai,Tamil Nadu,2024-02-19,Organic Search
+CUST01957,Female,33,Pune,Maharashtra,2025-03-07,Email
+CUST01958,Male,36,Pune,Maharashtra,2024-01-29,Social Media
+CUST01959,Female,28,Kolkata,West Bengal,2024-03-26,Organic Search
+CUST01960,Male,45,Mumbai,Maharashtra,2025-04-22,Social Media
+CUST01961,Female,32,Jaipur,Rajasthan,2024-03-15,Organic Search
+CUST01962,Female,49,Lucknow,Uttar Pradesh,2024-09-04,Social Media
+CUST01963,Female,26,Mumbai,Maharashtra,2025-03-05,Social Media
+CUST01964,Non-Binary,40,Jaipur,Rajasthan,2025-04-23,Organic Search
+CUST01965,Female,32,Jaipur,Rajasthan,2024-11-21,Affiliate
+CUST01966,Female,30,Ahmedabad,Gujarat,2024-03-09,Paid Search
+CUST01967,Female,39,Hyderabad,Telangana,2025-08-06,Social Media
+CUST01968,Male,30,Chennai,Tamil Nadu,2025-11-24,Social Media
+CUST01969,Non-Binary,18,Jaipur,Rajasthan,2025-10-10,Email
+CUST01970,Female,18,Mumbai,Maharashtra,2025-06-30,Social Media
+CUST01971,Male,44,Jaipur,Rajasthan,2024-10-20,Email
+CUST01972,Female,44,Lucknow,Uttar Pradesh,2025-10-01,Paid Search
+CUST01973,Male,50,Kolkata,West Bengal,2024-12-22,Affiliate
+CUST01974,Female,33,Hyderabad,Telangana,2024-04-09,Organic Search
+CUST01975,Male,21,Pune,Maharashtra,2025-09-12,Referral
+CUST01976,Male,29,Bengaluru,Karnataka,2024-08-21,Organic Search
+CUST01977,Male,33,Lucknow,Uttar Pradesh,2025-11-16,Email
+CUST01978,Female,24,Hyderabad,Telangana,2024-09-25,Email
+CUST01979,Male,48,Bengaluru,Karnataka,2025-09-26,Social Media
+CUST01980,Non-Binary,53,Ahmedabad,Gujarat,2025-01-27,Social Media
+CUST01981,Female,37,Kolkata,West Bengal,2024-12-07,Social Media
+CUST01982,Male,33,Kolkata,West Bengal,2024-08-04,Paid Search
+CUST01983,Male,21,Bengaluru,Karnataka,2025-09-02,Referral
+CUST01984,Female,47,Ahmedabad,Gujarat,2024-02-14,Referral
+CUST01985,Male,34,Kolkata,West Bengal,2024-12-08,Social Media
+CUST01986,Female,30,Ahmedabad,Gujarat,2024-09-26,Organic Search
+CUST01987,Male,37,Jaipur,Rajasthan,2025-01-31,Email
+CUST01988,Female,28,Delhi,Delhi,2024-07-04,Organic Search
+CUST01989,Female,34,Delhi,Delhi,2025-04-30,Social Media
+CUST01990,Male,20,Lucknow,Uttar Pradesh,2024-10-08,Organic Search
+CUST01991,Male,43,Pune,Maharashtra,2024-05-17,Organic Search
+CUST01992,Male,32,Chennai,Tamil Nadu,2024-05-23,Organic Search
+CUST01993,Non-Binary,43,Delhi,Delhi,2025-05-23,Paid Search
+CUST01994,Female,31,Kolkata,West Bengal,2024-07-10,Social Media
+CUST01995,Female,32,Ahmedabad,Gujarat,2024-08-12,Social Media
+CUST01996,Female,22,Bengaluru,Karnataka,2025-04-02,Referral
+CUST01997,Male,40,Pune,Maharashtra,2024-08-28,Referral
+CUST01998,Male,25,Lucknow,Uttar Pradesh,2024-10-10,Organic Search
+CUST01999,Male,29,Delhi,Delhi,2024-06-27,Organic Search
+CUST02000,Male,33,Delhi,Delhi,2024-09-09,Social Media
+CUST02001,Female,34,Jaipur,Rajasthan,2025-05-20,Social Media
+CUST02002,Female,18,Bengaluru,Karnataka,2025-01-24,Social Media
+CUST02003,Male,31,Hyderabad,Telangana,2025-12-29,Organic Search
+CUST02004,Female,40,Chennai,Tamil Nadu,2025-07-17,Affiliate
+CUST02005,Female,30,Ahmedabad,Gujarat,2024-01-13,Organic Search
+CUST02006,Female,31,Mumbai,Maharashtra,2024-10-03,Social Media
+CUST02007,Female,34,Chennai,Tamil Nadu,2024-07-30,Organic Search
+CUST02008,Female,32,Mumbai,Maharashtra,2025-03-04,Social Media
+CUST02009,Male,24,Ahmedabad,Gujarat,2024-07-12,Paid Search
+CUST02010,Female,33,Kolkata,West Bengal,2025-12-06,Referral
+CUST02011,Male,42,Chennai,Tamil Nadu,2024-08-06,Organic Search
+CUST02012,Male,24,Hyderabad,Telangana,2025-01-16,Social Media
+CUST02013,Male,30,Mumbai,Maharashtra,2024-03-30,Organic Search
+CUST02014,Female,21,Lucknow,Uttar Pradesh,2025-10-26,Referral
+CUST02015,Female,41,Kolkata,West Bengal,2025-10-27,Organic Search
+CUST02016,Female,32,Hyderabad,Telangana,2025-08-02,Organic Search
+CUST02017,Female,25,Chennai,Tamil Nadu,2024-09-13,Referral
+CUST02018,Female,34,Ahmedabad,Gujarat,2024-02-12,Organic Search
+CUST02019,Male,22,Ahmedabad,Gujarat,2025-06-03,Organic Search
+CUST02020,Female,24,Chennai,Tamil Nadu,2024-11-09,Affiliate
+CUST02021,Female,20,Hyderabad,Telangana,2025-12-23,Affiliate
+CUST02022,Female,23,Kolkata,West Bengal,2025-05-24,Affiliate
+CUST02023,Male,45,Kolkata,West Bengal,2025-01-28,Paid Search
+CUST02024,Male,26,Pune,Maharashtra,2025-12-21,Social Media
+CUST02025,Male,37,Bengaluru,Karnataka,2025-08-07,Referral
+CUST02026,Male,25,Chennai,Tamil Nadu,2024-11-30,Organic Search
+CUST02027,Male,40,Kolkata,West Bengal,2024-01-14,Referral
+CUST02028,Male,24,Lucknow,Uttar Pradesh,2024-03-08,Organic Search
+CUST02029,Female,33,Pune,Maharashtra,2024-11-19,Email
+CUST02030,Male,33,Hyderabad,Telangana,2025-02-14,Social Media
+CUST02031,Male,54,Pune,Maharashtra,2024-01-23,Social Media
+CUST02032,Female,39,Mumbai,Maharashtra,2024-04-02,Social Media
+CUST02033,Male,28,Bengaluru,Karnataka,2025-05-29,Organic Search
+CUST02034,Male,39,Kolkata,West Bengal,2025-07-02,Paid Search
+CUST02035,Male,52,Lucknow,Uttar Pradesh,2024-01-22,Referral
+CUST02036,Female,18,Jaipur,Rajasthan,2025-01-05,Social Media
+CUST02037,Male,25,Pune,Maharashtra,2024-02-29,Social Media
+CUST02038,Male,31,Bengaluru,Karnataka,2025-06-12,Organic Search
+CUST02039,Female,29,Lucknow,Uttar Pradesh,2025-08-31,Referral
+CUST02040,Female,30,Chennai,Tamil Nadu,2025-09-26,Paid Search
+CUST02041,Female,21,Delhi,Delhi,2025-03-12,Organic Search
+CUST02042,Female,46,Jaipur,Rajasthan,2025-04-04,Email
+CUST02043,Non-Binary,20,Ahmedabad,Gujarat,2025-11-07,Social Media
+CUST02044,Male,31,Ahmedabad,Gujarat,2025-03-23,Social Media
+CUST02045,Female,42,Delhi,Delhi,2024-11-21,Email
+CUST02046,Female,33,Lucknow,Uttar Pradesh,2025-07-04,Paid Search
+CUST02047,Non-Binary,24,Chennai,Tamil Nadu,2025-03-07,Email
+CUST02048,Female,21,Pune,Maharashtra,2025-09-06,Referral
+CUST02049,Male,31,Ahmedabad,Gujarat,2025-01-18,Social Media
+CUST02050,Female,26,Kolkata,West Bengal,2025-09-26,Organic Search
+CUST02051,Female,35,Mumbai,Maharashtra,2024-02-02,Organic Search
+CUST02052,Male,20,Hyderabad,Telangana,2024-01-27,Paid Search
+CUST02053,Female,40,Hyderabad,Telangana,2024-03-13,Organic Search
+CUST02054,Male,34,Lucknow,Uttar Pradesh,2025-02-10,Organic Search
+CUST02055,Female,35,Ahmedabad,Gujarat,2025-06-01,Social Media
+CUST02056,Male,46,Hyderabad,Telangana,2024-06-06,Referral
+CUST02057,Male,29,Ahmedabad,Gujarat,2024-04-23,Organic Search
+CUST02058,Male,26,Ahmedabad,Gujarat,2025-09-20,Referral
+CUST02059,Female,28,Hyderabad,Telangana,2025-07-01,Email
+CUST02060,Male,31,Chennai,Tamil Nadu,2025-04-18,Referral
+CUST02061,Non-Binary,32,Jaipur,Rajasthan,2024-12-22,Referral
+CUST02062,Female,26,Pune,Maharashtra,2024-11-02,Referral
+CUST02063,Female,18,Mumbai,Maharashtra,2024-01-15,Organic Search
+CUST02064,Male,28,Ahmedabad,Gujarat,2024-05-17,Paid Search
+CUST02065,Female,36,Pune,Maharashtra,2025-10-16,Email
+CUST02066,Male,34,Pune,Maharashtra,2024-09-04,Referral
+CUST02067,Male,44,Ahmedabad,Gujarat,2025-05-29,Referral
+CUST02068,Female,51,Lucknow,Uttar Pradesh,2025-05-28,Email
+CUST02069,Male,40,Hyderabad,Telangana,2024-08-13,Organic Search
+CUST02070,Male,45,Chennai,Tamil Nadu,2024-05-29,Paid Search
+CUST02071,Female,40,Mumbai,Maharashtra,2025-05-19,Social Media
+CUST02072,Male,48,Kolkata,West Bengal,2024-03-09,Organic Search
+CUST02073,Female,50,Chennai,Tamil Nadu,2024-12-27,Social Media
+CUST02074,Female,42,Hyderabad,Telangana,2025-10-10,Affiliate
+CUST02075,Male,39,Kolkata,West Bengal,2025-06-03,Social Media
+CUST02076,Female,31,Chennai,Tamil Nadu,2025-07-11,Paid Search
+CUST02077,Male,33,Chennai,Tamil Nadu,2024-03-01,Referral
+CUST02078,Female,30,Chennai,Tamil Nadu,2024-05-25,Organic Search
+CUST02079,Male,39,Delhi,Delhi,2024-07-19,Email
+CUST02080,Female,27,Mumbai,Maharashtra,2024-08-01,Organic Search
+CUST02081,Male,31,Jaipur,Rajasthan,2024-05-21,Affiliate
+CUST02082,Male,18,Bengaluru,Karnataka,2025-12-10,Social Media
+CUST02083,Male,49,Hyderabad,Telangana,2024-04-30,Paid Search
+CUST02084,Non-Binary,31,Kolkata,West Bengal,2025-05-31,Social Media
+CUST02085,Male,37,Mumbai,Maharashtra,2025-03-04,Organic Search
+CUST02086,Male,46,Kolkata,West Bengal,2025-03-21,Social Media
+CUST02087,Male,36,Ahmedabad,Gujarat,2024-06-05,Affiliate
+CUST02088,Male,46,Kolkata,West Bengal,2024-08-12,Affiliate
+CUST02089,Male,22,Hyderabad,Telangana,2025-03-18,Organic Search
+CUST02090,Male,55,Bengaluru,Karnataka,2024-08-06,Referral
+CUST02091,Female,43,Jaipur,Rajasthan,2025-05-21,Affiliate
+CUST02092,Male,35,Hyderabad,Telangana,2024-01-29,Affiliate
+CUST02093,Male,46,Jaipur,Rajasthan,2024-02-23,Paid Search
+CUST02094,Female,22,Mumbai,Maharashtra,2025-06-15,Organic Search
+CUST02095,Female,30,Mumbai,Maharashtra,2025-03-26,Email
+CUST02096,Non-Binary,46,Ahmedabad,Gujarat,2024-02-01,Paid Search
+CUST02097,Female,18,Lucknow,Uttar Pradesh,2025-10-18,Paid Search
+CUST02098,Female,38,Jaipur,Rajasthan,2024-01-04,Referral
+CUST02099,Female,38,Ahmedabad,Gujarat,2025-11-28,Paid Search
+CUST02100,Female,51,Delhi,Delhi,2025-06-16,Affiliate
+CUST02101,Male,19,Lucknow,Uttar Pradesh,2025-12-22,Organic Search
+CUST02102,Male,47,Kolkata,West Bengal,2025-11-23,Referral
+CUST02103,Non-Binary,28,Mumbai,Maharashtra,2024-08-16,Email
+CUST02104,Male,29,Mumbai,Maharashtra,2025-07-06,Email
+CUST02105,Male,22,Jaipur,Rajasthan,2024-06-02,Email
+CUST02106,Female,23,Delhi,Delhi,2024-12-10,Email
+CUST02107,Male,37,Ahmedabad,Gujarat,2024-06-24,Paid Search
+CUST02108,Female,23,Mumbai,Maharashtra,2024-12-20,Email
+CUST02109,Female,40,Delhi,Delhi,2025-09-28,Email
+CUST02110,Non-Binary,27,Delhi,Delhi,2024-11-14,Social Media
+CUST02111,Male,22,Delhi,Delhi,2024-03-08,Paid Search
+CUST02112,Female,28,Kolkata,West Bengal,2024-08-24,Organic Search
+CUST02113,Male,36,Lucknow,Uttar Pradesh,2025-07-28,Social Media
+CUST02114,Female,31,Lucknow,Uttar Pradesh,2025-01-15,Referral
+CUST02115,Female,33,Ahmedabad,Gujarat,2025-02-12,Paid Search
+CUST02116,Female,39,Delhi,Delhi,2024-11-10,Paid Search
+CUST02117,Female,43,Lucknow,Uttar Pradesh,2024-08-01,Social Media
+CUST02118,Male,30,Pune,Maharashtra,2025-03-12,Organic Search
+CUST02119,Female,24,Pune,Maharashtra,2025-04-07,Email
+CUST02120,Male,34,Ahmedabad,Gujarat,2025-10-17,Paid Search
+CUST02121,Female,37,Ahmedabad,Gujarat,2025-03-26,Organic Search
+CUST02122,Male,20,Lucknow,Uttar Pradesh,2025-12-27,Organic Search
+CUST02123,Male,25,Pune,Maharashtra,2025-08-26,Affiliate
+CUST02124,Male,27,Kolkata,West Bengal,2024-02-27,Affiliate
+CUST02125,Female,31,Ahmedabad,Gujarat,2024-10-13,Organic Search
+CUST02126,Male,26,Delhi,Delhi,2024-10-07,Organic Search
+CUST02127,Male,39,Hyderabad,Telangana,2024-01-03,Social Media
+CUST02128,Female,19,Kolkata,West Bengal,2024-05-11,Organic Search
+CUST02129,Female,19,Bengaluru,Karnataka,2025-07-10,Referral
+CUST02130,Female,30,Hyderabad,Telangana,2024-09-14,Organic Search
+CUST02131,Female,31,Ahmedabad,Gujarat,2024-04-17,Social Media
+CUST02132,Female,20,Lucknow,Uttar Pradesh,2024-07-28,Paid Search
+CUST02133,Female,28,Pune,Maharashtra,2024-07-19,Social Media
+CUST02134,Female,29,Hyderabad,Telangana,2024-05-07,Paid Search
+CUST02135,Male,29,Chennai,Tamil Nadu,2024-03-14,Organic Search
+CUST02136,Female,34,Kolkata,West Bengal,2025-07-11,Organic Search
+CUST02137,Female,27,Pune,Maharashtra,2025-08-24,Organic Search
+CUST02138,Male,46,Bengaluru,Karnataka,2024-12-28,Organic Search
+CUST02139,Female,37,Pune,Maharashtra,2025-03-25,Email
+CUST02140,Female,26,Chennai,Tamil Nadu,2025-11-02,Paid Search
+CUST02141,Female,34,Ahmedabad,Gujarat,2025-09-07,Paid Search
+CUST02142,Female,34,Jaipur,Rajasthan,2024-01-24,Organic Search
+CUST02143,Male,44,Lucknow,Uttar Pradesh,2025-11-26,Referral
+CUST02144,Female,28,Kolkata,West Bengal,2024-02-18,Email
+CUST02145,Female,40,Hyderabad,Telangana,2024-01-20,Referral
+CUST02146,Non-Binary,33,Chennai,Tamil Nadu,2024-10-21,Social Media
+CUST02147,Male,46,Mumbai,Maharashtra,2025-06-28,Affiliate
+CUST02148,Female,45,Lucknow,Uttar Pradesh,2024-02-28,Paid Search
+CUST02149,Female,35,Jaipur,Rajasthan,2024-08-01,Affiliate
+CUST02150,Female,31,Jaipur,Rajasthan,2024-07-10,Affiliate
+CUST02151,Male,38,Hyderabad,Telangana,2024-10-17,Organic Search
+CUST02152,Male,31,Hyderabad,Telangana,2025-12-20,Social Media
+CUST02153,Female,48,Jaipur,Rajasthan,2024-08-29,Paid Search
+CUST02154,Female,34,Pune,Maharashtra,2024-06-01,Organic Search
+CUST02155,Female,29,Ahmedabad,Gujarat,2024-03-30,Affiliate
+CUST02156,Male,29,Chennai,Tamil Nadu,2024-05-24,Organic Search
+CUST02157,Male,22,Chennai,Tamil Nadu,2024-04-07,Referral
+CUST02158,Female,38,Kolkata,West Bengal,2025-02-22,Email
+CUST02159,Male,26,Jaipur,Rajasthan,2024-11-02,Social Media
+CUST02160,Female,43,Hyderabad,Telangana,2024-12-29,Paid Search
+CUST02161,Male,21,Jaipur,Rajasthan,2025-08-30,Social Media
+CUST02162,Male,34,Delhi,Delhi,2025-02-27,Affiliate
+CUST02163,Female,43,Chennai,Tamil Nadu,2024-04-23,Organic Search
+CUST02164,Female,18,Lucknow,Uttar Pradesh,2024-10-02,Paid Search
+CUST02165,Male,51,Lucknow,Uttar Pradesh,2024-08-16,Social Media
+CUST02166,Female,29,Lucknow,Uttar Pradesh,2025-08-26,Email
+CUST02167,Male,34,Hyderabad,Telangana,2024-08-12,Paid Search
+CUST02168,Female,38,Jaipur,Rajasthan,2024-04-11,Paid Search
+CUST02169,Male,40,Lucknow,Uttar Pradesh,2025-06-21,Email
+CUST02170,Female,35,Lucknow,Uttar Pradesh,2024-11-08,Organic Search
+CUST02171,Female,42,Bengaluru,Karnataka,2024-03-10,Organic Search
+CUST02172,Female,38,Ahmedabad,Gujarat,2025-05-18,Social Media
+CUST02173,Female,49,Lucknow,Uttar Pradesh,2024-06-02,Organic Search
+CUST02174,Female,38,Ahmedabad,Gujarat,2025-09-25,Organic Search
+CUST02175,Male,51,Delhi,Delhi,2025-08-30,Social Media
+CUST02176,Female,41,Ahmedabad,Gujarat,2024-09-26,Social Media
+CUST02177,Female,18,Mumbai,Maharashtra,2025-02-09,Social Media
+CUST02178,Female,56,Chennai,Tamil Nadu,2025-02-18,Paid Search
+CUST02179,Female,28,Kolkata,West Bengal,2025-04-22,Social Media
+CUST02180,Male,46,Chennai,Tamil Nadu,2024-02-20,Social Media
+CUST02181,Male,33,Kolkata,West Bengal,2024-08-25,Affiliate
+CUST02182,Female,43,Delhi,Delhi,2024-05-04,Affiliate
+CUST02183,Male,27,Kolkata,West Bengal,2025-05-24,Referral
+CUST02184,Male,39,Kolkata,West Bengal,2024-02-20,Email
+CUST02185,Non-Binary,31,Kolkata,West Bengal,2025-01-12,Affiliate
+CUST02186,Female,47,Delhi,Delhi,2025-06-15,Organic Search
+CUST02187,Female,37,Hyderabad,Telangana,2025-11-23,Email
+CUST02188,Female,41,Delhi,Delhi,2024-07-29,Email
+CUST02189,Male,18,Chennai,Tamil Nadu,2024-01-06,Paid Search
+CUST02190,Male,32,Pune,Maharashtra,2025-06-12,Organic Search
+CUST02191,Male,37,Hyderabad,Telangana,2024-01-02,Social Media
+CUST02192,Female,35,Chennai,Tamil Nadu,2024-02-18,Paid Search
+CUST02193,Male,42,Delhi,Delhi,2025-12-24,Referral
+CUST02194,Male,30,Delhi,Delhi,2025-09-21,Social Media
+CUST02195,Female,33,Kolkata,West Bengal,2025-05-31,Organic Search
+CUST02196,Male,44,Jaipur,Rajasthan,2025-09-01,Organic Search
+CUST02197,Female,18,Delhi,Delhi,2024-02-25,Email
+CUST02198,Male,38,Jaipur,Rajasthan,2024-03-05,Organic Search
+CUST02199,Male,30,Pune,Maharashtra,2024-08-07,Referral
+CUST02200,Male,25,Mumbai,Maharashtra,2024-01-18,Paid Search
+CUST02201,Non-Binary,36,Hyderabad,Telangana,2025-10-10,Social Media
+CUST02202,Female,44,Bengaluru,Karnataka,2024-02-11,Social Media
+CUST02203,Female,42,Bengaluru,Karnataka,2025-02-01,Paid Search
+CUST02204,Female,32,Hyderabad,Telangana,2025-09-15,Social Media
+CUST02205,Female,41,Chennai,Tamil Nadu,2025-06-20,Referral
+CUST02206,Female,41,Ahmedabad,Gujarat,2024-06-20,Organic Search
+CUST02207,Female,32,Mumbai,Maharashtra,2024-12-09,Paid Search
+CUST02208,Female,27,Jaipur,Rajasthan,2025-02-04,Referral
+CUST02209,Female,27,Delhi,Delhi,2025-07-14,Referral
+CUST02210,Female,41,Mumbai,Maharashtra,2024-11-07,Social Media
+CUST02211,Male,33,Kolkata,West Bengal,2024-07-27,Referral
+CUST02212,Female,24,Ahmedabad,Gujarat,2025-08-03,Organic Search
+CUST02213,Male,18,Kolkata,West Bengal,2025-10-09,Organic Search
+CUST02214,Male,40,Mumbai,Maharashtra,2024-12-22,Social Media
+CUST02215,Male,28,Mumbai,Maharashtra,2024-01-21,Referral
+CUST02216,Female,36,Hyderabad,Telangana,2024-12-31,Affiliate
+CUST02217,Female,44,Chennai,Tamil Nadu,2025-10-11,Organic Search
+CUST02218,Male,21,Lucknow,Uttar Pradesh,2025-12-23,Social Media
+CUST02219,Male,33,Delhi,Delhi,2024-10-19,Referral
+CUST02220,Female,31,Mumbai,Maharashtra,2024-04-19,Organic Search
+CUST02221,Female,36,Lucknow,Uttar Pradesh,2025-02-21,Social Media
+CUST02222,Male,44,Mumbai,Maharashtra,2025-08-29,Social Media
+CUST02223,Female,21,Bengaluru,Karnataka,2025-11-20,Organic Search
+CUST02224,Male,38,Chennai,Tamil Nadu,2024-02-07,Paid Search
+CUST02225,Female,42,Chennai,Tamil Nadu,2024-07-31,Organic Search
+CUST02226,Female,31,Kolkata,West Bengal,2024-12-14,Email
+CUST02227,Male,32,Jaipur,Rajasthan,2024-03-12,Organic Search
+CUST02228,Female,37,Lucknow,Uttar Pradesh,2025-10-09,Organic Search
+CUST02229,Male,36,Delhi,Delhi,2024-03-22,Organic Search
+CUST02230,Female,38,Lucknow,Uttar Pradesh,2025-04-30,Organic Search
+CUST02231,Female,38,Kolkata,West Bengal,2025-11-01,Organic Search
+CUST02232,Male,24,Bengaluru,Karnataka,2025-05-15,Social Media
+CUST02233,Female,42,Lucknow,Uttar Pradesh,2025-07-11,Organic Search
+CUST02234,Female,44,Mumbai,Maharashtra,2024-07-11,Paid Search
+CUST02235,Male,35,Pune,Maharashtra,2025-08-27,Organic Search
+CUST02236,Male,20,Ahmedabad,Gujarat,2024-11-01,Paid Search
+CUST02237,Male,32,Delhi,Delhi,2024-02-14,Organic Search
+CUST02238,Female,35,Delhi,Delhi,2024-09-24,Social Media
+CUST02239,Female,23,Chennai,Tamil Nadu,2024-09-12,Referral
+CUST02240,Male,30,Jaipur,Rajasthan,2025-01-15,Referral
+CUST02241,Female,20,Delhi,Delhi,2024-07-12,Organic Search
+CUST02242,Female,38,Kolkata,West Bengal,2024-12-03,Affiliate
+CUST02243,Male,34,Chennai,Tamil Nadu,2024-11-08,Referral
+CUST02244,Female,18,Mumbai,Maharashtra,2024-08-26,Organic Search
+CUST02245,Female,36,Ahmedabad,Gujarat,2025-05-23,Social Media
+CUST02246,Female,32,Jaipur,Rajasthan,2024-08-11,Referral
+CUST02247,Female,38,Pune,Maharashtra,2025-07-13,Paid Search
+CUST02248,Male,29,Mumbai,Maharashtra,2024-07-02,Paid Search
+CUST02249,Male,26,Mumbai,Maharashtra,2025-09-23,Social Media
+CUST02250,Female,26,Chennai,Tamil Nadu,2024-09-23,Organic Search
+CUST02251,Female,28,Pune,Maharashtra,2024-01-30,Email
+CUST02252,Male,33,Pune,Maharashtra,2024-04-19,Organic Search
+CUST02253,Female,34,Delhi,Delhi,2025-08-11,Organic Search
+CUST02254,Male,31,Pune,Maharashtra,2025-09-28,Organic Search
+CUST02255,Male,29,Delhi,Delhi,2024-06-03,Paid Search
+CUST02256,Male,30,Kolkata,West Bengal,2025-03-15,Email
+CUST02257,Female,56,Ahmedabad,Gujarat,2025-02-23,Affiliate
+CUST02258,Non-Binary,26,Kolkata,West Bengal,2024-04-07,Email
+CUST02259,Female,28,Bengaluru,Karnataka,2024-11-25,Social Media
+CUST02260,Male,63,Lucknow,Uttar Pradesh,2025-05-21,Social Media
+CUST02261,Male,37,Bengaluru,Karnataka,2025-12-07,Paid Search
+CUST02262,Male,21,Lucknow,Uttar Pradesh,2025-09-10,Organic Search
+CUST02263,Male,41,Bengaluru,Karnataka,2024-03-12,Email
+CUST02264,Male,25,Pune,Maharashtra,2024-06-22,Social Media
+CUST02265,Female,41,Mumbai,Maharashtra,2024-11-14,Social Media
+CUST02266,Female,31,Bengaluru,Karnataka,2024-04-19,Social Media
+CUST02267,Male,29,Kolkata,West Bengal,2025-02-20,Affiliate
+CUST02268,Male,47,Ahmedabad,Gujarat,2024-01-07,Organic Search
+CUST02269,Female,38,Mumbai,Maharashtra,2024-03-23,Referral
+CUST02270,Male,42,Lucknow,Uttar Pradesh,2024-02-04,Referral
+CUST02271,Male,37,Hyderabad,Telangana,2024-08-03,Affiliate
+CUST02272,Female,29,Hyderabad,Telangana,2025-07-10,Organic Search
+CUST02273,Female,39,Delhi,Delhi,2024-05-09,Organic Search
+CUST02274,Female,44,Chennai,Tamil Nadu,2025-12-21,Social Media
+CUST02275,Female,34,Mumbai,Maharashtra,2024-07-15,Affiliate
+CUST02276,Female,49,Chennai,Tamil Nadu,2024-02-02,Email
+CUST02277,Female,41,Delhi,Delhi,2024-09-01,Social Media
+CUST02278,Female,35,Bengaluru,Karnataka,2025-06-30,Organic Search
+CUST02279,Female,35,Hyderabad,Telangana,2024-03-18,Organic Search
+CUST02280,Male,34,Kolkata,West Bengal,2024-02-22,Social Media
+CUST02281,Female,22,Ahmedabad,Gujarat,2025-09-12,Organic Search
+CUST02282,Non-Binary,32,Hyderabad,Telangana,2025-03-08,Social Media
+CUST02283,Male,35,Hyderabad,Telangana,2024-09-07,Affiliate
+CUST02284,Male,29,Ahmedabad,Gujarat,2025-07-05,Paid Search
+CUST02285,Non-Binary,36,Kolkata,West Bengal,2025-09-08,Paid Search
+CUST02286,Male,33,Jaipur,Rajasthan,2024-09-19,Organic Search
+CUST02287,Female,40,Lucknow,Uttar Pradesh,2025-02-13,Paid Search
+CUST02288,Male,39,Jaipur,Rajasthan,2024-01-08,Referral
+CUST02289,Female,35,Lucknow,Uttar Pradesh,2024-08-11,Paid Search
+CUST02290,Male,21,Chennai,Tamil Nadu,2025-03-10,Organic Search
+CUST02291,Male,49,Hyderabad,Telangana,2024-05-23,Organic Search
+CUST02292,Female,32,Hyderabad,Telangana,2025-12-24,Organic Search
+CUST02293,Female,32,Delhi,Delhi,2025-12-09,Social Media
+CUST02294,Male,30,Ahmedabad,Gujarat,2024-07-07,Social Media
+CUST02295,Female,29,Ahmedabad,Gujarat,2024-10-16,Social Media
+CUST02296,Female,47,Jaipur,Rajasthan,2024-05-18,Social Media
+CUST02297,Female,45,Mumbai,Maharashtra,2025-01-02,Organic Search
+CUST02298,Male,37,Chennai,Tamil Nadu,2024-03-31,Social Media
+CUST02299,Male,32,Delhi,Delhi,2024-10-12,Organic Search
+CUST02300,Male,39,Jaipur,Rajasthan,2025-02-09,Email
+CUST02301,Female,34,Delhi,Delhi,2025-03-22,Organic Search
+CUST02302,Female,31,Mumbai,Maharashtra,2025-03-11,Paid Search
+CUST02303,Female,36,Pune,Maharashtra,2024-06-10,Organic Search
+CUST02304,Female,29,Jaipur,Rajasthan,2025-08-01,Referral
+CUST02305,Male,35,Lucknow,Uttar Pradesh,2025-05-19,Organic Search
+CUST02306,Male,35,Bengaluru,Karnataka,2025-07-03,Email
+CUST02307,Female,38,Hyderabad,Telangana,2024-12-07,Organic Search
+CUST02308,Male,27,Mumbai,Maharashtra,2025-10-13,Affiliate
+CUST02309,Female,39,Hyderabad,Telangana,2024-10-11,Social Media
+CUST02310,Male,25,Pune,Maharashtra,2025-08-11,Organic Search
+CUST02311,Male,28,Delhi,Delhi,2024-05-28,Organic Search
+CUST02312,Male,28,Bengaluru,Karnataka,2024-06-29,Paid Search
+CUST02313,Male,23,Pune,Maharashtra,2025-01-19,Affiliate
+CUST02314,Male,42,Bengaluru,Karnataka,2025-02-09,Affiliate
+CUST02315,Female,24,Delhi,Delhi,2025-06-28,Organic Search
+CUST02316,Female,27,Bengaluru,Karnataka,2024-08-05,Paid Search
+CUST02317,Female,44,Bengaluru,Karnataka,2025-09-29,Organic Search
+CUST02318,Male,28,Chennai,Tamil Nadu,2024-08-28,Organic Search
+CUST02319,Male,31,Jaipur,Rajasthan,2025-01-24,Social Media
+CUST02320,Male,24,Ahmedabad,Gujarat,2025-11-11,Paid Search
+CUST02321,Male,40,Bengaluru,Karnataka,2025-01-28,Organic Search
+CUST02322,Female,41,Bengaluru,Karnataka,2025-05-12,Affiliate
+CUST02323,Male,40,Hyderabad,Telangana,2025-10-25,Referral
+CUST02324,Male,38,Kolkata,West Bengal,2025-12-12,Referral
+CUST02325,Female,34,Ahmedabad,Gujarat,2024-12-30,Organic Search
+CUST02326,Female,28,Jaipur,Rajasthan,2024-10-31,Email
+CUST02327,Female,26,Hyderabad,Telangana,2024-05-23,Social Media
+CUST02328,Female,45,Mumbai,Maharashtra,2025-01-27,Social Media
+CUST02329,Male,40,Bengaluru,Karnataka,2025-11-01,Organic Search
+CUST02330,Male,27,Mumbai,Maharashtra,2024-12-21,Email
+CUST02331,Male,33,Bengaluru,Karnataka,2024-09-11,Social Media
+CUST02332,Female,30,Jaipur,Rajasthan,2024-03-19,Affiliate
+CUST02333,Male,23,Delhi,Delhi,2024-10-11,Social Media
+CUST02334,Male,35,Jaipur,Rajasthan,2024-06-21,Affiliate
+CUST02335,Female,29,Pune,Maharashtra,2025-12-14,Referral
+CUST02336,Male,24,Pune,Maharashtra,2025-01-20,Email
+CUST02337,Female,20,Chennai,Tamil Nadu,2024-04-10,Organic Search
+CUST02338,Female,19,Jaipur,Rajasthan,2024-02-19,Organic Search
+CUST02339,Female,30,Bengaluru,Karnataka,2025-09-13,Referral
+CUST02340,Female,32,Bengaluru,Karnataka,2025-11-10,Social Media
+CUST02341,Male,25,Chennai,Tamil Nadu,2025-07-10,Social Media
+CUST02342,Female,39,Hyderabad,Telangana,2024-03-31,Referral
+CUST02343,Female,32,Pune,Maharashtra,2024-03-12,Social Media
+CUST02344,Female,38,Ahmedabad,Gujarat,2024-05-24,Referral
+CUST02345,Female,31,Pune,Maharashtra,2025-07-02,Paid Search
+CUST02346,Female,26,Delhi,Delhi,2025-07-12,Affiliate
+CUST02347,Female,34,Hyderabad,Telangana,2025-09-03,Organic Search
+CUST02348,Male,22,Ahmedabad,Gujarat,2024-03-11,Social Media
+CUST02349,Female,38,Delhi,Delhi,2024-04-21,Email
+CUST02350,Male,25,Pune,Maharashtra,2025-10-19,Paid Search
+CUST02351,Female,41,Pune,Maharashtra,2025-11-08,Paid Search
+CUST02352,Male,30,Ahmedabad,Gujarat,2025-06-13,Paid Search
+CUST02353,Male,43,Ahmedabad,Gujarat,2024-03-18,Social Media
+CUST02354,Female,23,Chennai,Tamil Nadu,2024-02-20,Paid Search
+CUST02355,Female,27,Hyderabad,Telangana,2024-02-10,Organic Search
+CUST02356,Male,36,Hyderabad,Telangana,2025-05-20,Email
+CUST02357,Female,44,Chennai,Tamil Nadu,2025-09-09,Organic Search
+CUST02358,Male,48,Delhi,Delhi,2025-04-06,Social Media
+CUST02359,Female,33,Kolkata,West Bengal,2024-07-10,Social Media
+CUST02360,Female,50,Delhi,Delhi,2025-07-06,Organic Search
+CUST02361,Male,30,Kolkata,West Bengal,2024-02-13,Organic Search
+CUST02362,Male,43,Ahmedabad,Gujarat,2025-08-27,Email
+CUST02363,Female,25,Lucknow,Uttar Pradesh,2025-10-13,Referral
+CUST02364,Male,37,Mumbai,Maharashtra,2025-06-08,Organic Search
+CUST02365,Male,18,Ahmedabad,Gujarat,2025-10-03,Affiliate
+CUST02366,Female,23,Bengaluru,Karnataka,2025-03-03,Social Media
+CUST02367,Female,37,Hyderabad,Telangana,2024-12-07,Organic Search
+CUST02368,Female,21,Mumbai,Maharashtra,2024-08-23,Referral
+CUST02369,Female,37,Mumbai,Maharashtra,2025-11-03,Social Media
+CUST02370,Male,41,Mumbai,Maharashtra,2025-05-24,Organic Search
+CUST02371,Female,28,Bengaluru,Karnataka,2024-05-19,Email
+CUST02372,Female,24,Jaipur,Rajasthan,2025-11-29,Paid Search
+CUST02373,Male,29,Bengaluru,Karnataka,2024-02-13,Paid Search
+CUST02374,Male,24,Hyderabad,Telangana,2025-03-04,Paid Search
+CUST02375,Male,32,Kolkata,West Bengal,2024-05-19,Referral
+CUST02376,Male,34,Lucknow,Uttar Pradesh,2025-04-29,Referral
+CUST02377,Female,30,Jaipur,Rajasthan,2024-10-28,Email
+CUST02378,Male,48,Mumbai,Maharashtra,2024-11-15,Organic Search
+CUST02379,Female,27,Lucknow,Uttar Pradesh,2025-05-05,Referral
+CUST02380,Female,46,Kolkata,West Bengal,2025-07-05,Social Media
+CUST02381,Female,24,Mumbai,Maharashtra,2024-10-04,Paid Search
+CUST02382,Male,34,Chennai,Tamil Nadu,2025-12-29,Organic Search
+CUST02383,Male,44,Lucknow,Uttar Pradesh,2024-12-29,Affiliate
+CUST02384,Female,43,Hyderabad,Telangana,2024-04-27,Organic Search
+CUST02385,Male,29,Mumbai,Maharashtra,2024-01-05,Social Media
+CUST02386,Male,38,Jaipur,Rajasthan,2024-05-27,Social Media
+CUST02387,Female,37,Lucknow,Uttar Pradesh,2025-05-19,Organic Search
+CUST02388,Male,28,Lucknow,Uttar Pradesh,2025-01-28,Email
+CUST02389,Female,39,Lucknow,Uttar Pradesh,2024-09-03,Affiliate
+CUST02390,Non-Binary,50,Jaipur,Rajasthan,2024-12-17,Social Media
+CUST02391,Female,37,Chennai,Tamil Nadu,2025-09-03,Referral
+CUST02392,Female,38,Mumbai,Maharashtra,2025-02-21,Social Media
+CUST02393,Female,39,Kolkata,West Bengal,2024-02-12,Referral
+CUST02394,Female,20,Delhi,Delhi,2024-02-05,Organic Search
+CUST02395,Male,37,Chennai,Tamil Nadu,2024-12-17,Social Media
+CUST02396,Male,24,Kolkata,West Bengal,2024-10-22,Paid Search
+CUST02397,Female,28,Lucknow,Uttar Pradesh,2025-09-12,Social Media
+CUST02398,Male,52,Delhi,Delhi,2025-03-01,Social Media
+CUST02399,Male,31,Delhi,Delhi,2025-07-06,Organic Search
+CUST02400,Male,26,Ahmedabad,Gujarat,2025-03-03,Email
+CUST02401,Male,43,Bengaluru,Karnataka,2024-09-09,Organic Search
+CUST02402,Female,24,Pune,Maharashtra,2025-04-24,Organic Search
+CUST02403,Female,29,Ahmedabad,Gujarat,2025-03-29,Paid Search
+CUST02404,Male,44,Pune,Maharashtra,2025-06-09,Social Media
+CUST02405,Male,33,Hyderabad,Telangana,2024-05-18,Organic Search
+CUST02406,Male,19,Jaipur,Rajasthan,2025-04-13,Social Media
+CUST02407,Male,38,Hyderabad,Telangana,2024-07-27,Referral
+CUST02408,Female,29,Ahmedabad,Gujarat,2025-07-30,Organic Search
+CUST02409,Male,47,Chennai,Tamil Nadu,2025-08-05,Email
+CUST02410,Female,28,Bengaluru,Karnataka,2025-04-01,Paid Search
+CUST02411,Female,42,Pune,Maharashtra,2025-11-22,Social Media
+CUST02412,Female,49,Bengaluru,Karnataka,2025-01-27,Organic Search
+CUST02413,Female,25,Lucknow,Uttar Pradesh,2024-01-19,Referral
+CUST02414,Male,31,Kolkata,West Bengal,2025-03-18,Affiliate
+CUST02415,Female,36,Hyderabad,Telangana,2025-07-21,Organic Search
+CUST02416,Male,25,Chennai,Tamil Nadu,2024-03-14,Organic Search
+CUST02417,Male,35,Kolkata,West Bengal,2024-03-17,Paid Search
+CUST02418,Male,31,Delhi,Delhi,2024-07-18,Organic Search
+CUST02419,Male,31,Delhi,Delhi,2025-09-08,Email
+CUST02420,Female,33,Chennai,Tamil Nadu,2025-01-20,Social Media
+CUST02421,Female,34,Delhi,Delhi,2025-12-13,Social Media
+CUST02422,Female,34,Ahmedabad,Gujarat,2025-09-29,Email
+CUST02423,Female,28,Mumbai,Maharashtra,2025-02-09,Affiliate
+CUST02424,Male,28,Jaipur,Rajasthan,2025-05-10,Affiliate
+CUST02425,Male,32,Hyderabad,Telangana,2024-08-29,Paid Search
+CUST02426,Female,33,Pune,Maharashtra,2024-03-06,Paid Search
+CUST02427,Female,29,Mumbai,Maharashtra,2024-10-18,Paid Search
+CUST02428,Male,36,Hyderabad,Telangana,2025-03-08,Paid Search
+CUST02429,Male,18,Ahmedabad,Gujarat,2024-05-13,Paid Search
+CUST02430,Female,26,Delhi,Delhi,2024-06-10,Organic Search
+CUST02431,Male,30,Mumbai,Maharashtra,2024-01-11,Paid Search
+CUST02432,Male,25,Pune,Maharashtra,2025-06-19,Social Media
+CUST02433,Male,48,Mumbai,Maharashtra,2025-10-18,Paid Search
+CUST02434,Female,33,Hyderabad,Telangana,2025-08-27,Organic Search
+CUST02435,Male,35,Chennai,Tamil Nadu,2024-10-04,Paid Search
+CUST02436,Female,29,Pune,Maharashtra,2025-03-09,Social Media
+CUST02437,Female,33,Kolkata,West Bengal,2025-12-02,Referral
+CUST02438,Male,22,Kolkata,West Bengal,2025-03-07,Referral
+CUST02439,Male,31,Jaipur,Rajasthan,2024-08-03,Organic Search
+CUST02440,Female,25,Bengaluru,Karnataka,2024-09-04,Organic Search
+CUST02441,Male,31,Hyderabad,Telangana,2025-06-14,Paid Search
+CUST02442,Female,18,Bengaluru,Karnataka,2024-11-21,Organic Search
+CUST02443,Male,23,Bengaluru,Karnataka,2025-09-03,Paid Search
+CUST02444,Non-Binary,46,Delhi,Delhi,2025-09-22,Email
+CUST02445,Male,40,Pune,Maharashtra,2024-01-27,Organic Search
+CUST02446,Male,45,Jaipur,Rajasthan,2025-06-12,Paid Search
+CUST02447,Male,45,Ahmedabad,Gujarat,2024-09-27,Referral
+CUST02448,Male,39,Kolkata,West Bengal,2025-01-14,Social Media
+CUST02449,Male,29,Ahmedabad,Gujarat,2024-07-12,Organic Search
+CUST02450,Male,24,Mumbai,Maharashtra,2024-09-25,Organic Search
+CUST02451,Female,43,Jaipur,Rajasthan,2024-08-29,Email
+CUST02452,Male,34,Jaipur,Rajasthan,2024-02-06,Organic Search
+CUST02453,Female,55,Bengaluru,Karnataka,2025-07-25,Social Media
+CUST02454,Non-Binary,30,Chennai,Tamil Nadu,2024-04-14,Affiliate
+CUST02455,Female,51,Jaipur,Rajasthan,2024-10-01,Paid Search
+CUST02456,Female,32,Chennai,Tamil Nadu,2024-05-20,Referral
+CUST02457,Male,45,Jaipur,Rajasthan,2024-04-27,Organic Search
+CUST02458,Female,48,Lucknow,Uttar Pradesh,2024-09-29,Paid Search
+CUST02459,Female,24,Chennai,Tamil Nadu,2025-11-01,Paid Search
+CUST02460,Male,29,Bengaluru,Karnataka,2025-11-20,Email
+CUST02461,Female,24,Hyderabad,Telangana,2024-10-05,Organic Search
+CUST02462,Female,22,Delhi,Delhi,2025-01-03,Organic Search
+CUST02463,Male,39,Chennai,Tamil Nadu,2025-12-20,Email
+CUST02464,Female,31,Pune,Maharashtra,2024-06-20,Organic Search
+CUST02465,Female,33,Chennai,Tamil Nadu,2025-11-20,Email
+CUST02466,Female,38,Mumbai,Maharashtra,2024-03-18,Social Media
+CUST02467,Female,18,Hyderabad,Telangana,2024-06-13,Social Media
+CUST02468,Female,45,Kolkata,West Bengal,2024-09-03,Referral
+CUST02469,Female,30,Bengaluru,Karnataka,2024-01-28,Referral
+CUST02470,Male,38,Delhi,Delhi,2025-08-18,Organic Search
+CUST02471,Male,39,Jaipur,Rajasthan,2025-09-16,Email
+CUST02472,Female,45,Bengaluru,Karnataka,2024-10-06,Email
+CUST02473,Female,32,Chennai,Tamil Nadu,2025-09-02,Email
+CUST02474,Male,18,Delhi,Delhi,2025-07-17,Social Media
+CUST02475,Male,34,Mumbai,Maharashtra,2025-08-08,Social Media
+CUST02476,Female,35,Chennai,Tamil Nadu,2025-08-08,Social Media
+CUST02477,Female,24,Pune,Maharashtra,2025-02-22,Organic Search
+CUST02478,Female,34,Mumbai,Maharashtra,2024-03-21,Social Media
+CUST02479,Male,30,Bengaluru,Karnataka,2025-11-05,Social Media
+CUST02480,Male,21,Mumbai,Maharashtra,2025-03-20,Social Media
+CUST02481,Male,39,Kolkata,West Bengal,2025-10-19,Paid Search
+CUST02482,Female,28,Jaipur,Rajasthan,2025-12-01,Social Media
+CUST02483,Female,29,Mumbai,Maharashtra,2024-05-16,Social Media
+CUST02484,Female,29,Hyderabad,Telangana,2024-10-20,Paid Search
+CUST02485,Female,44,Hyderabad,Telangana,2024-05-20,Email
+CUST02486,Female,33,Hyderabad,Telangana,2024-02-07,Referral
+CUST02487,Male,34,Delhi,Delhi,2025-12-06,Organic Search
+CUST02488,Female,29,Bengaluru,Karnataka,2025-11-05,Organic Search
+CUST02489,Male,37,Pune,Maharashtra,2025-11-11,Referral
+CUST02490,Female,45,Hyderabad,Telangana,2025-10-07,Paid Search
+CUST02491,Female,39,Hyderabad,Telangana,2025-04-18,Affiliate
+CUST02492,Male,39,Delhi,Delhi,2025-01-16,Organic Search
+CUST02493,Male,38,Lucknow,Uttar Pradesh,2025-12-24,Organic Search
+CUST02494,Female,21,Kolkata,West Bengal,2025-02-07,Paid Search
+CUST02495,Male,25,Chennai,Tamil Nadu,2025-04-13,Referral
+CUST02496,Female,31,Delhi,Delhi,2024-06-03,Email
+CUST02497,Female,26,Jaipur,Rajasthan,2025-06-29,Email
+CUST02498,Male,23,Jaipur,Rajasthan,2025-08-21,Social Media
+CUST02499,Female,18,Bengaluru,Karnataka,2025-05-10,Affiliate
+CUST02500,Male,21,Lucknow,Uttar Pradesh,2024-12-29,Organic Search
